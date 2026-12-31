@@ -1,0 +1,549 @@
+{
+ "Railroad_Spa": {
+  "Items": [
+   {
+    "Id": "IslandBikini",
+    "ItemId": "(S)1297",
+    "IsDoubleMegaSuccess": true,
+    "Condition": "{{ModId}}_RANDOM 0.005 @multAllLuck"
+   },
+   {
+    "Id": "Bikini",
+    "ItemId": "(S)1134",
+    "IsMegaSuccess": true,
+    "Condition": "{{ModId}}_RANDOM 0.03 @multAllLuck"
+   }
+  ]
+ },
+ "Town_Fountain": {
+  "Items": [
+   {
+    "Id": "HarveyWeapon",
+    "ItemId": "(W)37",
+    "Condition": "{{ModId}}_RANDOM 0.001 @multAllLuck",
+    "IsDoubleMegaSuccess": true
+   },
+   {
+    "Id": "RandomFish",
+    "ItemId": "LOCATION_FISH Here 0 100 5",
+    "Condition": "{{ModId}}_RANDOM 0.2 @addAllLuck"
+   },
+   {
+    "Id": "RandomArtifact",
+    "ItemId": "RANDOM_ARTIFACT_FOR_DIG_SPOT",
+    "Condition": "{{ModId}}_RANDOM 0.1 @addAllLuck"
+   }
+  ]
+ },
+ "Mountain_Robins": {
+  "Items": [
+   {
+    "Id": "SebastianWeapon",
+    "ItemId": "(W)41",
+    "Condition": "{{ModId}}_RANDOM 0.001 @multAllLuck",
+    "IsDoubleMegaSuccess": true
+   },
+   {
+    "Id": "MaruWeapon",
+    "ItemId": "(W)36",
+    "Condition": "{{ModId}}_RANDOM 0.001 @multAllLuck",
+    "IsDoubleMegaSuccess": true
+   },
+   {
+    "Id": "ExpertCraftingMaterials",
+    "RandomItemId": [
+     "(O)787",
+     "(O)848",
+     "(O)910"
+    ],
+    "Condition": "{{ModId}}_RANDOM 0.02 @multAllLuck",
+    "IsMegaSuccess": true
+   },
+   {
+    "Id": "AdvancedCraftingMaterials",
+    "RandomItemId": [
+     "(O)709",
+     "(O)382",
+     "(O)338"
+    ],
+    "Condition": "{{ModId}}_RANDOM 0.1 @multAllLuck"
+   },
+   {
+    "Id": "BasicCraftingMaterials",
+    "RandomItemId": [
+     "(O)388",
+     "(O)390",
+     "(O)330"
+    ],
+    "Condition": "{{ModId}}_RANDOM 0.3 @addAllLuck",
+    "MinStack": 1,
+    "MaxStack": 5
+   }
+  ]
+ },
+ "Mountain_AdventurersGuild": {
+  "Items": [
+   {
+    "Id": "GalaxySoul",
+    "ItemId": "(O)896",
+    "Condition": "{{ModId}}_RANDOM 0.005 @multAllLuck",
+    "IsDoubleMegaSuccess": true
+   },
+   {
+    "Id": "GoodRandomWeapon",
+    "RandomItemId": [
+     "(W)2",
+     "(W)45",
+     "(W)28"
+    ],
+    "Condition": "{{ModId}}_RANDOM 0.02 @multAllLuck",
+    "IsMegaSuccess": true
+   },
+   {
+    "Id": "DecentRandomWeapon",
+    "RandomItemId": [
+     "(W)10",
+     "(W)51",
+     "(W)46"
+    ],
+    "Condition": "{{ModId}}_RANDOM 0.06 @multAllLuck"
+   },
+   {
+    "Id": "BasicRandomWeapon",
+    "RandomItemId": [
+     "(W)0",
+     "(W)11",
+     "(W)12",
+     "(W)16",
+     "(W)17",
+     "(W)22",
+     "(W)31",
+     "(W)24"
+    ],
+    "Condition": "{{ModId}}_RANDOM 0.1 @addAllLuck"
+   }
+  ]
+ },
+ "SeedShop_Store": {
+  "Items": [
+   {
+    "Id": "AbbyWeapon",
+    "ItemId": "(W)40",
+    "Condition": "{{ModId}}_RANDOM 0.001 @multAllLuck",
+    "IsDoubleMegaSuccess": true
+   },
+   {
+    "Id": "ItemSoldByPlayer",
+    "ItemId": "ITEMS_SOLD_BY_PLAYER SeedShop",
+    "Condition": "{{ModId}}_RANDOM 0.3 @addAllLuck"
+   }
+  ]
+ },
+ "Forest_Marnie": {
+  "Items": [
+   {
+    "Id": "AutoPetter",
+    "ItemId": "(BC)272",
+    "Condition": "{{ModId}}_RANDOM 0.01 @multAllLuck",
+    "IsDoubleMegaSuccess": true
+   },
+   {
+    "Id": "GoldenEgg",
+    "ItemId": "(O)928",
+    "Condition": "{{ModId}}_RANDOM 0.009 @multAllLuck, PLAYER_HAS_MAIL Target Farm_Eternal",
+    "IsDoubleMegaSuccess": true
+   },
+   {
+    "Id": "WeirdEgg",
+    "RandomItemId": [
+     "(O)107",
+     "(O)305",
+     "(O)289"
+    ],
+    "Condition": "{{ModId}}_RANDOM 0.02 @multAllLuck",
+    "IsMegaSuccess": true
+   },
+   {
+    "Id": "RandomArtisanAnimalProduce",
+    "RandomItemId": [
+     "(O)424",
+     "(O)426",
+     "(O)428",
+     "(O)430",
+     "(O)306"
+    ],
+    "Condition": "{{ModId}}_RANDOM 0.1 @multAllLuck"
+   },
+   {
+    "Id": "RandomBasicAnimalProduce",
+    "RandomItemId": [
+     "(O)184",
+     "(O)176",
+     "(O)440",
+     "(O)442",
+     "(O)436"
+    ],
+    "Condition": "{{ModId}}_RANDOM 0.3 @addAllLuck"
+   }
+  ]
+ },
+ "BusStop": {
+  "Items": [
+   {
+    "Id": "Alcohol",
+    "RandomItemId": [
+     "(O)346",
+     "(O)303",
+     "(O)459"
+    ],
+    "Condition": "!RANDOM 0.7 @addDailyLuck, TIME 1000 1700, !IS_VISITING_ISLAND Pam"
+   },
+   {
+    "Id": "RandomArtifact",
+    "ItemId": "RANDOM_ARTIFACT_FOR_DIG_SPOT",
+    "Condition": "{{ModId}}_RANDOM 0.2 @addDailyLuck"
+   },
+   {
+    "Id": "SprinklerAttachment",
+    "RandomItemId": [
+     "(O)913",
+     "(O)915"
+    ],
+    "Condition": "{{ModId}}_RANDOM 0.01 @multAllLuck",
+    "IsMegaSuccess": true
+   }
+  ]
+ },
+ "Backwoods_Hidden": {
+  "Items": [
+   {
+    "Id": "SweetGemBerry",
+    "ItemId": "(O)417",
+    "Condition": "{{ModId}}_RANDOM 0.01",
+    "IsMegaSuccess": true
+   },
+   {
+    "Id": "BaseSeasonItem",
+    "ItemId": "RANDOM_BASE_SEASON_ITEM",
+    "Condition": "{{ModId}}_RANDOM 0.1 @addDailyLuck"
+   }
+  ]
+ },
+ "Desert_Sandy": {
+  "Items": [
+   {
+    "Id": "RandomDesertItem",
+    "RandomItemId": [
+     "(O)88",
+     "(O)90",
+     "(O)275"
+    ],
+    "Condition": "{{ModId}}_RANDOM 0.1 @addDailyLuck"
+   },
+   {
+    "Id": "MagicRockCandy",
+    "ItemId": "(O)279",
+    "Condition": "{{ModId}}_RANDOM 0.001",
+    "IsDoubleMegaSuccess": true
+   }
+  ]
+ },
+ "Forest_Wizard": {
+  "Items": [
+   {
+    "Id": "WizardGift",
+    "RandomItemId": [
+     "(O)768",
+     "(O)769",
+     "(O)422"
+    ],
+    "Condition": "{{ModId}}_RANDOM 0.1"
+   },
+   {
+    "Id": "MagicalItem",
+    "RandomItemId": [
+     "(O)852",
+     "(O)917",
+     "(O)872"
+    ],
+    "IsMegaSuccess": true,
+    "Condition": "{{ModId}}_RANDOM 0.01"
+   },
+   {
+    "Id": "LocalWarpTotem",
+    "RandomItemId": [
+     "(O)688",
+     "(O)689",
+     "(O)690"
+    ],
+    "Condition": "{{ModId}}_RANDOM 0.05"
+   }
+  ]
+ },
+ "IslandResort": {
+  "Items": [
+   {
+    "Id": "Island Resort Bar",
+    "RandomItemId": [
+     "(O)873",
+     "(O)612",
+     "(O)459",
+     "(O)907"
+    ],
+    "Condition": "{{ModId}}_RANDOM 0.2 @addDailyLuck"
+   }
+  ]
+ },
+ "Town_JojaNorth": {
+  "Items": [
+   {
+    "Id": "JojaCola",
+    "ItemId": "(O)167"
+   }
+  ]
+ },
+ "BugLand": {
+  "Items": [
+   {
+    "Id": "BugMeat",
+    "ItemId": "(O)684",
+    "Condition": "{{ModId}}_RANDOM 0.3 @addAllLuck",
+    "MaxStack": 4,
+    "CreateMultipleDebris": true
+   },
+   {
+    "Id": "BugSteak",
+    "ItemId": "(O)874",
+    "Condition": "{{ModId}}_RANDOM 0.1 @addAllLuck"
+   },
+   {
+    "Id": "Slimejack",
+    "ItemId": "(O)796",
+    "IsMegaSuccess": true,
+    "Condition": "{{ModId}}_RANDOM 0.01 @multAllLuck"
+   }
+  ]
+ },
+ "IslandN_FieldResearchStation": {
+  "Items": [
+   {
+    "Id": "RandomDonation",
+    "ItemId": "RANDOM_ITEMS @has_id_in_base_range 820 828",
+    "IsMegaSuccess": true,
+    "Condition": "{{ModId}}_RANDOM 0.01"
+   },
+   {
+    "Id": "OstrichEggIncubator",
+    "ItemId": "(BC)254",
+    "IsDoubleMegaSuccess": true,
+    "Condition": "{{ModId}}_RANDOM 0.001"
+   }
+  ]
+ },
+ "IslandSouthEastCave": {
+  "Items": [
+   {
+    "Id": "TreasureChest",
+    "ItemId": "(O)166",
+    "IsDoubleMegaSuccess": true,
+    "Condition": "{{ModId}}_RANDOM 0.003"
+   },
+   {
+    "Id": "FishingTackle",
+    "ItemId": "RANDOM_ITEMS @has_category category_tackle",
+    "IsMegaSuccess": true,
+    "Condition": "{{ModId}}_RANDOM 0.01 @multAllLuck"
+   }
+  ]
+ },
+ "WitchSwamp": {
+  "Items": [
+   {}
+  ]
+ },
+ "Woods": {
+  "Items": []
+ },
+ "Beach_Mariner": {
+  "Items": [
+   {
+    "Id": "VoidPendant",
+    "ItemId": "(O)808",
+    "Condition": "{{ModId}}_RANDOM 0.05 @multAllLuck",
+    "IsMegaSuccess": true
+   },
+   {
+    "Id": "MermaidPendant",
+    "ItemId": "(O)460",
+    "Condition": "{{ModId}}_RANDOM 0.05 @multAllLuck",
+    "IsMegaSuccess": true
+   },
+   {
+    "Id": "MagicBait",
+    "ItemId": "(O)908",
+    "Condition": "{{ModId}}_RANDOM 0.01 @multAllLuck",
+    "IsMegaSuccess": true
+   }
+  ]
+ },
+ "Club": {
+  "Items": [
+   {
+    "Id": "StatueOfEndlessFortune",
+    "ItemId": "(BC)127",
+    "Condition": "{{ModId}}_RANDOM 0.002 @multAllLuck",
+    "IsDoubleMegaSuccess": true
+   }
+  ]
+ },
+ "Forest_HatMouse": {
+  "Items": [
+   {
+    "Id": "LeahWeapon",
+    "ItemId": "(W)39",
+    "Condition": "{{ModId}}_RANDOM 0.001 @multAllLuck",
+    "IsDoubleMegaSuccess": true
+   },
+   {
+    "Id": "LeahItem",
+    "RandomItemId": [
+     "(F)1306",
+     "(F)1802"
+    ],
+    "Condition": "{{ModId}}_RANDOM 0.003 @multAllLuck",
+    "IsDoubleMegaSuccess": true
+   }
+  ]
+ },
+ "MovieTheater": {
+  "Items": [
+   {
+    "Id": "JunimoItem",
+    "RandomItemId": [
+     "(F)1733",
+     "(BC)55"
+    ],
+    "Condition": "{{ModId}}_RANDOM 0.005 @multAllLuck"
+   },
+   {
+    "Id": "RareTreasure",
+    "RandomItemId": [
+     "(O)373",
+     "(O)797",
+     "(O)166"
+    ],
+    "Condition": "{{ModId}}_RANDOM 0.005 @addAllLuck",
+    "IsMegaSuccess": true
+   }
+  ]
+ },
+ "AbandonedJojaMart": {
+  "Items": [
+   {
+    "Id": "Silver_Wine",
+    "ItemId": "(O)348",
+    "Quality": 1,
+    "IsMegaSuccess": true,
+    "Condition": "{{ModId}}_RANDOM 0.01 @addDailyLuck"
+   },
+   {
+    "Id": "Dinosaur_Mayo",
+    "ItemId": "(O)807",
+    "IsMegaSuccess": true,
+    "Condition": "{{ModId}}_RANDOM 0.01 @addDailyLuck"
+   },
+   {
+    "Id": "Ancient_Fruit",
+    "ItemId": "(O)454",
+    "Quality": 2,
+    "MinStack": 5,
+    "IsMegaSuccess": true,
+    "Condition": "{{ModId}}_RANDOM 0.01 @addDailyLuck"
+   },
+   {
+    "Id": "Void_Salmon",
+    "ItemId": "(O)795",
+    "Quality": 2,
+    "IsMegaSuccess": true,
+    "Condition": "{{ModId}}_RANDOM 0.01 @addDailyLuck"
+   },
+   {
+    "Id": "Caviar",
+    "ItemId": "(O)445",
+    "IsMegaSuccess": true,
+    "Condition": "{{ModId}}_RANDOM 0.01 @addDailyLuck"
+   },
+   {
+    "Id": "Prismatic_Shard",
+    "ItemId": "(O)74",
+    "IsDoubleMegaSuccess": true,
+    "Condition": "{{ModId}}_RANDOM 0.001 @addDailyLuck"
+   },
+   {
+    "Id": "Joja_Cola",
+    "ItemId": "(O)167",
+    "CreateMultipleDebris": true,
+    "MinStack": 10,
+    "MaxStack": 15,
+    "Condition": "{{ModId}}_RANDOM 0.05 @addDailyLuck"
+   }
+  ]
+ },
+ "CommunityCenterJoja": {
+  "Items": [
+   {
+    "Id": "Joja_Cola",
+    "ItemId": "(O)167",
+    "CreateMultipleDebris": true,
+    "MinStack": 999
+   }
+  ]
+ },
+ "QiNutRoom": {
+  "Items": [
+   {
+    "Id": "QiBigCraftable",
+    "RandomItemId": [
+     "(BC)265",
+     "(BC)275"
+    ],
+    "Condition": "{{ModId}}_RANDOM 0.02 @multAllLuck",
+    "IsDoubleMegaSuccess": true
+   },
+   {
+    "Id": "UniquePersonalItem",
+    "RandomItemId": [
+     "(F)1914",
+     "(F)1915",
+     "(F)1916",
+     "(F)1900",
+     "(F)1902",
+     "(F)1907",
+     "(F)1909"
+    ],
+    "Condition": "{{ModId}}_RANDOM 0.01 @multAllLuck",
+    "IsDoubleMegaSuccess": true
+   }
+  ]
+ },
+ "Railroad_SummitPath": {
+  "Items": [
+   {
+    "Id": "Statue",
+    "RandomItemId": [
+     "(BC)265",
+     "(BC)275",
+     "(BC)127"
+    ],
+    "Condition": "{{ModId}}_RANDOM 0.01 @addAllLuck, PLAYER_HAS_MAIL Target Farm_Eternal",
+    "IsDoubleMegaSuccess": true
+   },
+   {
+    "Id": "PrismaticShard",
+    "ItemId": "(O)74",
+    "Condition": "PLAYER_HAS_MAIL Target Farm_Eternal",
+    "IsMegaSuccess": true
+   }
+  ]
+ }
+}

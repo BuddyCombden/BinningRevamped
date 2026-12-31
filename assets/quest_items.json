@@ -1,0 +1,8 @@
+{
+  // Garbage can entries other mods add for a quest (F-COMPAT-03). While such an entry is in a can's loot table, the item is
+  // kept waiting in that can instead of being left to a daily roll, so the quest step can always be finished.
+  // EntryId: the Id of the entry in Data/GarbageCans. Mod: only checked when that mod is installed.
+  "Entries": [
+    { "Mod": "NermNermNerm.QuestableTractor", "EntryId": "QuestableTractor.AlexesOldShoe" }
+  ]
+}

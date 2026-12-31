@@ -1,0 +1,27 @@
+{
+  // Written by the BinEditor (format editor-3). Each event: Chance (0–1) per Uncommon-or-better roll in a can it affects, in every time block that
+  // overlaps Start → End (Season, Day, Time 600–2600 as the game counts it; End before Start wraps over the new year; none = never).
+  // RequireMods: all must be installed; ExcludeMods: off when any is. Regions = loot regions, Maps = location names (* wildcard), Cans = single
+  // cans (Location + X + Y, with their bins.json Id); a can is affected by any of the three; none of them = every can. Group: its loot group in loot.json.
+  "Format": "editor-3",
+  "Events": [
+    {"Id":"event_EggFestival","Name":"Egg Festival","Group":"event_EggFestival","Chance":0.5,"Start":{"Season":"spring","Day":13,"Time":600},"End":{"Season":"spring","Day":14,"Time":1800},"Regions":[],"Maps":["Town"]},
+    {"Id":"event_DesertFestival","Name":"Desert Festival","Group":"event_DesertFestival","Chance":0.35,"Start":{"Season":"spring","Day":15,"Time":1800},"End":{"Season":"spring","Day":18,"Time":1800},"Regions":[],"Maps":["Desert","Club","BusStop"]},
+    {"Id":"event_FlowerDance","Name":"Flower Dance","Group":"event_FlowerDance","Chance":0.2,"Start":{"Season":"spring","Day":24,"Time":1200},"End":{"Season":"spring","Day":26,"Time":1800},"Regions":[],"Maps":["Town","Forest","Custom_ForestWest","EastScarp_Village","Custom_Ridgeside_RidgesideVillage","Custom_SBV_SunberryVillage"]},
+    {"Id":"event_Luau","Name":"Luau","Group":"event_Luau","Chance":0.6,"Start":{"Season":"summer","Day":11,"Time":1200},"End":{"Season":"summer","Day":12,"Time":2200},"Regions":[],"Maps":["Beach","FOS_Beach1"]},
+    {"Id":"event_TroutDerby","Name":"Trout Derby garbage","Group":"event_TroutDerby","Chance":0.5,"Start":{"Season":"summer","Day":20,"Time":1000},"End":{"Season":"summer","Day":21,"Time":2400},"Regions":[],"Maps":["Forest"]},
+    {"Id":"event_MoonlightJellies","Name":"Dance of the Moonlight Jellies","Group":"event_MoonlightJellies","Chance":0.5,"Start":{"Season":"summer","Day":28,"Time":2000},"End":{"Season":"fall","Day":1,"Time":1400},"Regions":[],"Maps":["Beach","FOS_Beach1"]},
+    {"Id":"event_ValleyFair","Name":"Stardew Valley Fair","Group":"event_ValleyFair","Chance":0.35,"Start":{"Season":"fall","Day":16,"Time":600},"End":{"Season":"fall","Day":18,"Time":1800},"Regions":[],"Maps":["Town"]},
+    {"Id":"event_SpiritsEve","Name":"Spirit's Eve","Group":"event_SpiritsEve","Chance":0.3,"Start":{"Season":"fall","Day":27,"Time":1800},"End":{"Season":"fall","Day":28,"Time":2600},"Regions":[],"Maps":["Town"]},
+    {"Id":"event_FestivalOfIce","Name":"Festival of Ice","Group":"event_FestivalOfIce","Chance":0.35,"Start":{"Season":"winter","Day":8,"Time":600},"End":{"Season":"winter","Day":9,"Time":2200},"Regions":[],"Maps":["Forest"]},
+    {"Id":"event_SquidFest","Name":"Squid Fest","Group":"event_SquidFest","Chance":0.35,"Start":{"Season":"winter","Day":12,"Time":1000},"End":{"Season":"winter","Day":14,"Time":1600},"Regions":[],"Maps":["Beach","FOS_Beach1"]},
+    {"Id":"event_NightMarket","Name":"Night Market","Group":"event_NightMarket","Chance":0.5,"Start":{"Season":"winter","Day":15,"Time":2200},"End":{"Season":"winter","Day":18,"Time":2200},"Regions":[],"Maps":["Beach","FOS_Beach1"]},
+    {"Id":"event_WinterStar","Name":"Feast of the Winter Star","Group":"event_WinterStar","Chance":0.4,"Start":{"Season":"winter","Day":25,"Time":1000},"End":{"Season":"winter","Day":27,"Time":1800},"Regions":[],"Maps":["Town"]},
+    {"Id":"event_ridgesidegethering","Name":"Ridgeside Gathering","Group":"event_ridgesidegethering","Chance":0.3,"Start":{"Season":"fall","Day":20,"Time":1400},"End":{"Season":"fall","Day":21,"Time":2200},"RequireMods":["Rafseazz.RidgesideVillage"],"Regions":[],"Maps":["Custom_Ridgeside_RidgesideVillage"]},
+    {"Id":"event_twilightfestival","Name":"Twilight Festival","Group":"event_twilightfestival","Chance":0.4,"Start":{"Season":"fall","Day":26,"Time":600},"End":{"Season":"fall","Day":27,"Time":1800},"RequireMods":["SunberryTeam.SBVSMAPI"],"Regions":[],"Maps":["Custom_SBV_SunberryVillage","Custom_SBV_SunberryMountain","Custom_SBV_SunberryForest"]},
+    {"Id":"event_salmonberry","Name":"Salmonberry Season","Group":"event_salmonberry","Chance":0.03,"Start":{"Season":"spring","Day":15,"Time":2200},"End":{"Season":"spring","Day":20,"Time":2200},"Regions":["Vanilla"],"Maps":[]},
+    {"Id":"event_grape","Name":"Grape Season","Group":"event_grape","Chance":0.03,"Start":{"Season":"summer","Day":12,"Time":2200},"End":{"Season":"summer","Day":16,"Time":2200},"Regions":["Vanilla"],"Maps":[]},
+    {"Id":"event_blackberry","Name":"Blackberry Season","Group":"event_blackberry","Chance":0.03,"Start":{"Season":"fall","Day":8,"Time":2200},"End":{"Season":"fall","Day":13,"Time":2200},"Regions":["Vanilla"],"Maps":[]},
+    {"Id":"event_hazelnut","Name":"Hazelnut Season","Group":"event_hazelnut","Chance":0.01,"Start":{"Season":"fall","Day":15,"Time":2200},"End":{"Season":"fall","Day":28,"Time":2200},"Regions":["Vanilla"],"Maps":[]}
+  ]
+}

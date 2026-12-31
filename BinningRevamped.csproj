@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>BinningRevamped</AssemblyName>
+    <RootNamespace>BinningRevamped</RootNamespace>
+    <Version>0.30.2</Version>
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <EnableDefaultCompileItems>true</EnableDefaultCompileItems>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <DebugType>portable</DebugType>
+    <DisableTransitiveFrameworkReferenceDownloads>true</DisableTransitiveFrameworkReferenceDownloads>
+    <!-- Where the game lives. Override with: dotnet build -p:GamePath="D:\Games\Stardew Valley" -->
+    <GamePath Condition="'$(GamePath)' == ''">C:\Program Files (x86)\Steam\steamapps\common\Stardew Valley</GamePath>
+    <!-- Optional folder of reference-only assemblies (used when the game isn't installed on the build machine). -->
+    <RefPath Condition="'$(RefPath)' == '' And Exists('$(GamePath)\Stardew Valley.dll')">$(GamePath)</RefPath>
+    <SmapiInternal Condition="'$(SmapiInternal)' == ''">$(RefPath)\smapi-internal</SmapiInternal>
+    <SpaceCorePath Condition="'$(SpaceCorePath)' == '' And Exists('$(GamePath)\Mods\SpaceCore\SpaceCore.dll')">$(GamePath)\Mods\SpaceCore\SpaceCore.dll</SpaceCorePath>
+    <SpaceCorePath Condition="'$(SpaceCorePath)' == ''">$(MSBuildProjectDirectory)\..\..\refs\SpaceCore.dll</SpaceCorePath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Stardew Valley"><HintPath>$(RefPath)\Stardew Valley.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="StardewValley.GameData"><HintPath>$(RefPath)\StardewValley.GameData.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="StardewModdingAPI"><HintPath>$(RefPath)\StardewModdingAPI.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="MonoGame.Framework"><HintPath>$(RefPath)\MonoGame.Framework.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="xTile"><HintPath>$(RefPath)\xTile.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="0Harmony"><HintPath>$(SmapiInternal)\0Harmony.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="SMAPI.Toolkit.CoreInterfaces"><HintPath>$(SmapiInternal)\SMAPI.Toolkit.CoreInterfaces.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Newtonsoft.Json"><HintPath>$(SmapiInternal)\Newtonsoft.Json.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="SpaceCore"><HintPath>$(SpaceCorePath)</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Update="manifest.json;assets\**;i18n\**"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></None>
+  </ItemGroup>
+</Project>

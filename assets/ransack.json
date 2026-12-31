@@ -1,0 +1,390 @@
+{
+  // Ransacking (F-PROF-01): Little Thief can go through containers that are already part of the maps. Written by the Binning Revamped editor.
+  // ExcludeLocations: locations where nothing is ransacked (location names, case-insensitive).
+  // Tiles: a container is any Buildings-layer tile with this Index on the tilesheet named Sheet (no season prefix or folder). AnchorDx/AnchorDy join a big container's tiles to the one that counts. Label is for the editor.
+  // Spots: a single tile by location name and position. OwnerAbsent: only while that character is not in the location.
+  // Types: Chance = odds of finding anything (× daily luck, Master Thief); loot = Groups / Items rows in loot.json format, or SeasonalLoot per season. There is no map-level loot.
+  "ExcludeLocations": ["Farm", "Cellar", "IslandWest", "Temp", "ExteriorMuseum_Fall", "ExteriorMuseum_Spring", "ExteriorMuseum_Summer", "ExteriorMuseum_Winter", "RSVSpousePatios", "ElliottSea", "Farm_Greenhouse_Dirt", "Farm_Greenhouse_Dirt_FourCorners", "FishingGame", "Forest_FishingDerbySign", "Forest_FishingDerbySign_Revert", "Forest_RaccoonHouse", "Forest_RaccoonStump", "Island_Bridge_Broken", "Island_Bridge_Repaired", "IslandEast", "GiEX_Aquarium", "GiEX_Event_IslandSouthPast", "GiEX_Event_NorthWest", "GiEX_ForestQuarry", "GiEX_Island_TempleOutside", "GiEX_IslandSW", "GiEX_NorthWest", "Island_N_Trader", "Island_Secret", "IslandShrine", "Mountain_Shortcuts", "spousePatios", "Summit", "Custom_ClintsSpousePatio", "GESpousePatios", "Custom_AngelOfStars_BerryWoods", "ARVGarage", "BikeBeach", "Fix.Bridge", "Fix.BusStop.Sidewalk", "Fix.BusStop", "Fix.RSVCable", "Fix.Statue", "EastScarp_GoldenApplePeak", "EastScarp_PirateShip_SeaDate", "EastScarp_PirateShipReef", "EastScarp_Village_Wedding", "EastScarpVillage_PirateShip_Date", "GTCemetery", "SunsetBeach", "SunsetBeach2", "GiEX_Ship", "GiEX_QuarryPond", "TenebrousNova.EliDylan.CP_DylanDreamSea", "TenebrousNova.EliDylan.CP_DylanOcean", "TenebrousNova.EliDylan.CP_ESFlashback", "TenebrousNova.EliDylan.CP_FarawayIslet", "TenebrousNova.EliDylan.CP_OldWoods", "SenOceanCG", "EastScarp_DalesDinnerDate", "ESAlbatrossTelescope", "ESLanternRoomDayTime", "Jade_FairyCamping", "FairyPool_JasperDate", "ESZuzuWedding2", "ESZuzuWedding1", "MountEvermore_Landscape", "MtEvermore", "CVParkDog", "Rosa_SunsetPicnic", "DeepMountainsAideen", "DeepMountainsVan", "JonghyukSpousePatio", "SBVSpousePatios", "Custom_SBV_SunberryRoad", "Custom_SBV_ForestShortcut", "Custom_SBV_MoonWoods", "Custom_SBV_RipleyOrchard", "Custom_SBV_SecretForest1", "Custom_SBV_SecretForest2", "Custom_SBV_SunberryFarm", "EastScarp_DruidGrove", "VioletMoon", "VioletMoon_Blank", "EastScarp_RiverStage4", "EastScarp_RiverStage3", "EastScarp_RiverStage2", "EastScarp_RiverStage1", "EastScarp_HectorForest", "Custom_Ridgeside_EmberNight", "Custom_Ridgeside_JuneNPC_ResortDate", "Custom_Ridgeside_PrincessVilleDate", "Custom_Ridgeside_Ridge_KennethDate_OFF", "Custom_Ridgeside_Ridge_KennethDate_ON", "Custom_Ridgeside_RidgeForest", "Custom_Ridgeside_RidgePond", "Custom_Ridgeside_RidgeFalls", "Custom_Ridgeside_RidgesideVillage_CookOff", "Custom_Ridgeside_RidgesideVillage_Event", "Custom_Ridgeside_RidgesideVillage_Fashion", "Custom_Ridgeside_RSVCliff_AlissaDate", "Custom_Ridgeside_RSVCliff_FayeDate", "Custom_Ridgeside_RSVCorineDate", "Custom_Ridgeside_RSVEvacuationCenter", "Custom_Ridgeside_RSVSpiritRealm", "Custom_Ridgeside_RSVTheRide", "Custom_Ridgeside_RSVTheRide_static", "Custom_Ridgeside_RSVGathering", "Backwoods_Staircase", "Custom_Countryside_BusStop_Bus", "Custom_Countryside_BusStop_NoBus", "Custom_Countryside_ClaireHouse", "Custom_DinoIsland_South", "Custom_FakeEnchantedGrove", "Custom_ForestWestOld", "Custom_GoGoatRanch", "Custom_GrandpasShedOutside", "Custom_GrampletonSuburbsOutskirts", "Custom_JunimoWoods", "Custom_LanceSecretWarp", "Custom_SpriteSpring2", "Custom_SVESummit", "Custom_VictorSummit", "Forest-SewerClean", "Mountain-BridgeFixed", "Town-TrashGone", "Town-DogHouse", "Lumisteria.SereneMeadow_ForestMeadow", "Custom_Ts.SecretWoodsExtraArea2", "Custom_Ts.SecretWoodsExtraArea", "Canyon_south", "Canyon_flood", "Canyon_final", "CC_Yoput_SpousePatio", "Koda_patio", "Sub_enter", "Sub_horizon", "Taro_Entrance", "Turtle_Cove_party", "Turtle_Cove", "Kaho_patio", "Cove_exit", "Custom_PlantResearch", "Custom_LiQingFeng_Spouse_Area", "Custom_ChenXiaoMing_Spouse_Area", "Custom_RedPandaBazaar.ButterflyNight", "Custom_RedPandaBazaar.SpringFair", "Custom_RedPandaBazaar.SpringFair.Year2", "Tarniyar.CP.WalkToDesert_Ghost_Town", "Tarniyar.CP.WalkToDesert_Meadow", "Tarniyar.CP.WalkToDesert_Winding_Road", "Tarniyar.CP.WalkToDesert_Interchange", "Tarniyar.CP.WalkToDesert_Forest_Road", "Lumisteria_MtVapius_TemporaryForestWedding", "Lumisteria.MtVapius_Clearing", "Lumisteria.MtVapius_Cliff", "Lumisteria.MtVapius_FaycombeMeadow", "Lumisteria.MtVapius_Faycombe", "Lumisteria.MtVapius_FaycombeOrchard", "Lumisteria.MtVapius_ForestCaveMarsh", "Lumisteria.MtVapius_ForestCaveMarshCliffs", "Lumisteria.MtVapius_ForestJunimoClearing", "Lumisteria.MtVapius_ForestTrailShortcut", "Lumisteria.MtVapius_ForestTrailSinuous", "Lumisteria.MtVapius_ForestTrailLong", "Lumisteria.MtVapius_ForestTrailWoodland", "Lumisteria.MtVapius_ForestTrailPond", "Lumisteria.MtVapius_Lodge", "Lumisteria.MtVapius_NaturalReserve", "Lumisteria.MtVapius_Orchard", "Lumisteria.MtVapius_TrainStation", "Lumisteria.MtVapius_ForestCaveMoonPond", "Lumisteria.MtVapius_ForestCaveVoidGrove", "Lumisteria.MtVapius_ForestCaveWinterRift", "Lumisteria.MtVapius_ForestCaveWinterRiftCircle", "Lumisteria.MtVapius_ForestCrystalLake", "Custom_DTZ_PlaneSky", "Custom_DTZ_ResortSouthWest", "Custom_DTZ_ResortCentral", "Custom_DTZ_ZuzuBlockParty", "Custom_DTZ_ResortSouth", "EastScarpVillage_PirateShip", "Custom_SeaCape", "Custom_CapeStardewcabinfixed", "EastScarp_KatarynaBackyard"],
+  "AllowLocations": ["Custom_SBV_CrystalCave", "IslandSouthEastCave", "IslandSouthEastCave_pirates", "Sewer", "DH.Mine", "EastScarp_SecretCave", "Custom_Ridgeside_RSVSewers", "Custom_TownEast", "Custom_DTZ_ZuzuCitySewerTunnel"],
+  "Reach": {"Default":1,"Locations":{}},
+  "IgnoreActions": ["Message","TownMailbox"],
+  "RansackIdleDropBoxes": true,
+  "BlockedSpots": [
+    {"Location":"Custom_SBV_SunberryForest","X":7,"Y":27},
+    {"Location":"EastScarp_KatarynaBackyard","X":36,"Y":6},
+    {"Location":"Custom_Ridgeside_RSVSewers","X":21,"Y":6},
+    {"Location":"Custom_Ridgeside_RSVSewers","X":21,"Y":5},
+    {"Location":"Custom_Ridgeside_RSVSewers","X":22,"Y":5},
+    {"Location":"Custom_Ridgeside_RSVSewers","X":24,"Y":4},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":133,"Y":112},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":94,"Y":121},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":87,"Y":122},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":88,"Y":122},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":79,"Y":126},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":80,"Y":126},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":81,"Y":126},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":52,"Y":126},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":52,"Y":124},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":52,"Y":122},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":53,"Y":113},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":53,"Y":112},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":52,"Y":111},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":52,"Y":108},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":5,"Y":98},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":5,"Y":96},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":5,"Y":94},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":27,"Y":72},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":29,"Y":71},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":27,"Y":73},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":33,"Y":85},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":33,"Y":86},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":34,"Y":87},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":26,"Y":22},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":19,"Y":21},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":39,"Y":35},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":92,"Y":7},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":88,"Y":7},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":87,"Y":7},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":75,"Y":73},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":102,"Y":85},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":139,"Y":60},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":137,"Y":60},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":137,"Y":62},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":153,"Y":29},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":154,"Y":29},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":155,"Y":29},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":156,"Y":29},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":157,"Y":29},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":161,"Y":29},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":162,"Y":29},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":163,"Y":29},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":164,"Y":29},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":165,"Y":29},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":168,"Y":29},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":169,"Y":29},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":150,"Y":29},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":145,"Y":29},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":138,"Y":29},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":137,"Y":29},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":139,"Y":29},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":111,"Y":28},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":109,"Y":28},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":102,"Y":28},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":104,"Y":28},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":107,"Y":28},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":69,"Y":59},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":67,"Y":59},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":65,"Y":59},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":14,"Y":89},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":16,"Y":89},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":79,"Y":117},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":80,"Y":115},
+    {"Location":"Custom_Ridgeside_RidgesideVillage","X":73,"Y":117},
+    {"Location":"Railroad","X":20,"Y":57},
+    {"Location":"Railroad","X":18,"Y":57},
+    {"Location":"Railroad","X":13,"Y":57},
+    {"Location":"Railroad","X":7,"Y":57},
+    {"Location":"Railroad","X":36,"Y":52},
+    {"Location":"Forest","X":66,"Y":63},
+    {"Location":"Town","X":59,"Y":56},
+    {"Location":"Town","X":66,"Y":50},
+    {"Location":"Town","X":66,"Y":46},
+    {"Location":"Town","X":64,"Y":44},
+    {"Location":"Town","X":87,"Y":49},
+    {"Location":"Town","X":89,"Y":49},
+    {"Location":"Town","X":100,"Y":51},
+    {"Location":"Town","X":93,"Y":51},
+    {"Location":"Town","X":91,"Y":51},
+    {"Location":"Town","X":37,"Y":15},
+    {"Location":"Town","X":41,"Y":15},
+    {"Location":"Town","X":39,"Y":13},
+    {"Location":"Town","X":37,"Y":13},
+    {"Location":"Town","X":41,"Y":13},
+    {"Location":"Town","X":25,"Y":81},
+    {"Location":"Town","X":23,"Y":81},
+    {"Location":"Town","X":21,"Y":81},
+    {"Location":"Town","X":19,"Y":81},
+    {"Location":"Town","X":11,"Y":78},
+    {"Location":"Town","X":10,"Y":78},
+    {"Location":"Town","X":9,"Y":78},
+    {"Location":"Town","X":12,"Y":78},
+    {"Location":"Town","X":8,"Y":78},
+    {"Location":"Town","X":0,"Y":114},
+    {"Location":"Town","X":51,"Y":57},
+    {"Location":"Town","X":0,"Y":89},
+    {"Location":"Town","X":39,"Y":57},
+    {"Location":"Town","X":45,"Y":66},
+    {"Location":"Town","X":41,"Y":66},
+    {"Location":"Tarniyar.CP.GardenVillage_Main_Shops","X":53,"Y":11},
+    {"Location":"Tarniyar.CP.GardenVillage_Main_Shops","X":53,"Y":12},
+    {"Location":"Tarniyar.CP.GardenVillage_Main_Shops","X":52,"Y":12},
+    {"Location":"Custom_DTZ_ZuzuCityFreeway1","X":5,"Y":5},
+    {"Location":"Custom_DTZ_ZuzuCityFreeway1","X":3,"Y":5},
+    {"Location":"Custom_DTZ_ZuzuCityFreeway1","X":4,"Y":6},
+    {"Location":"Custom_DTZ_ZuzuCityFreeway1","X":6,"Y":5},
+    {"Location":"Custom_SBV_SunberryVillage","X":42,"Y":10},
+    {"Location":"Custom_SBV_SunberryVillage","X":89,"Y":7},
+    {"Location":"Custom_SBV_SunberryVillage","X":89,"Y":8},
+    {"Location":"Town","X":41,"Y":47}
+  ],
+  "Tiles": [
+    { "Sheet": "outdoorsTileSheet", "Index": 1522, "Type": "Barrel", "Label": "Wooden Barrel" },
+    { "Sheet": "townInterior", "Index": 1354, "Type": "Barrel", "Label": "Metal Barrel" },
+    { "Sheet": "beach", "Index": 474, "Type": "Barrel", "Label": "Metal Barrel" },
+    { "Sheet": "townInterior", "Index": 1367, "Type": "Barrel", "Label": "Wooden Barrel" },
+    { "Sheet": "eastscarp", "Index": 1087, "Type": "Barrel", "Label": "Wooden Barrel" },
+    { "Sheet": "deepdark_outdoorstilesheet", "Index": 1522, "Type": "Barrel", "Label": "Wooden Barrel" },
+    { "Sheet": "outdoorstilesheet", "Index": 1522, "Type": "Barrel", "Layer": "Back3", "Label": "Wooden Barrel" },
+    { "Sheet": "outdoorsTileSheet", "Index": 1520, "Type": "LargeBarrel", "Label": "Large Barrel" },
+    { "Sheet": "outdoorsTileSheet", "Index": 1521, "Type": "LargeBarrel", "AnchorDx": -1 },
+    { "Sheet": "townInterior", "Index": 1359, "Type": "LargeBarrel", "Label": "Large Barrel" },
+    { "Sheet": "townInterior", "Index": 1360, "Type": "LargeBarrel", "AnchorDx": -1 },
+    { "Sheet": "outdoorstilesheet", "Index": 1520, "Type": "LargeBarrel", "Layer": "Back3", "Label": "Large Barrel" },
+    { "Sheet": "outdoorstilesheet", "Index": 1521, "Type": "LargeBarrel", "AnchorDx": -1, "Layer": "Back3" },
+    { "Sheet": "outdoorsTileSheet", "Index": 1205, "Type": "Crate", "Label": "Crate" },
+    { "Sheet": "beach", "Index": 330, "Type": "Crate", "Label": "Crate" },
+    { "Sheet": "outdoorstilesheet", "Index": 268, "Type": "Crate", "Label": "Crate" },
+    { "Sheet": "mod_lumisteria_tilesheetsoutdoor_decorations", "Index": 43, "Type": "Crate", "Label": "Crate" },
+    { "Sheet": "deepdark_outdoorstilesheet", "Index": 268, "Type": "Crate", "Label": "Crate" },
+    { "Sheet": "outdoorstilesheet", "Index": 268, "Type": "Crate", "Layer": "Back6", "Label": "Crate" },
+    { "Sheet": "zridgesidebuildings", "Index": 1559, "Type": "PreserveJar", "Label": "Preserves Jar" },
+    { "Sheet": "town", "Index": 250, "Type": "OreBin", "Label": "Ore Bin" },
+    { "Sheet": "towninterior", "Index": 1588, "Type": "OreBin", "Label": "Ore Bin 2" },
+    { "Sheet": "towninterior", "Index": 1620, "Type": "OreBin", "AnchorDy": -1 },
+    { "Sheet": "sbv_mine_quarryshaftvines", "Index": 195, "Type": "OreBin", "Label": "Ore Bin 3" },
+    { "Sheet": "sbv_mine_quarryshaftvines", "Index": 224, "Type": "OreBin", "AnchorDx": -1 },
+    { "Sheet": "z_extras", "Index": 490, "Type": "OreBin" },
+    { "Sheet": "town", "Index": 41, "Type": "Mailbox", "Label": "Mailbox" },
+    { "Sheet": "town", "Index": 9, "Type": "Mailbox", "AnchorDy": 1 },
+    { "Sheet": "outdoorstilesheet", "Index": 1955, "Type": "Mailbox" },
+    { "Sheet": "z_rsvinterior", "Index": 532, "Type": "Mailbox" },
+    { "Sheet": "town", "Index": 88, "Type": "PlantPot", "Label": "Plant Pot 2" },
+    { "Sheet": "townInterior", "Index": 432, "Type": "PlantPot", "Label": "Ore Bin 3" },
+    { "Sheet": "outdoorstilesheet", "Index": 148, "Type": "PlantPot" },
+    { "Sheet": "mod_lumisteria_tilesheetsoutdoor_decorations", "Index": 42, "Type": "PlantPot" },
+    { "Sheet": "town", "Index": 55, "Type": "PlantPot" },
+    { "Sheet": "zridgesidebuildings", "Index": 1552, "Type": "PlantPot" },
+    { "Sheet": "town", "Index": 1970, "Type": "Shop_Basket", "Label": "Shop_Basket" },
+    { "Sheet": "towninterior", "Index": 2096, "Type": "Shop_Basket", "Label": "Shop_Basket 2" },
+    { "Sheet": "towninterior", "Index": 2097, "Type": "Shop_Basket", "AnchorDx": -1 },
+    { "Sheet": "towninterior", "Index": 2098, "Type": "Shop_Basket" },
+    { "Sheet": "EastScarp", "Index": 1272, "Type": "FlowerTrellis", "Label": "Flower Trellis 1" },
+    { "Sheet": "EastScarp", "Index": 1273, "Type": "FlowerTrellis", "Label": "Flower Trellis 2" },
+    { "Sheet": "EastScarp", "Index": 1274, "Type": "FlowerTrellis", "Label": "Flower Trellis 3" },
+    { "Sheet": "zridgesidebuildings", "Index": 1560, "Type": "FirePit" },
+    { "Sheet": "zridgesidebuildings", "Index": 1498, "Type": "FirePit", "AnchorDy": 1 },
+    { "Sheet": "zridgesidebuildings", "Index": 1499, "Type": "FirePit", "AnchorDx": -1, "AnchorDy": 1 },
+    { "Sheet": "zridgesidebuildings", "Index": 1561, "Type": "FirePit", "AnchorDx": -1 },
+    { "Sheet": "outdoorstilesheet", "Index": 242, "Type": "FirePit" },
+    { "Sheet": "beach", "Index": 173, "Type": "FirePit", "Label": "Fire Pit 5" },
+    { "Sheet": "beach", "Index": 174, "Type": "FirePit", "AnchorDx": -1 },
+    { "Sheet": "beach", "Index": 190, "Type": "FirePit", "AnchorDy": -1 },
+    { "Sheet": "beach", "Index": 191, "Type": "FirePit", "AnchorDx": -1, "AnchorDy": -1 },
+    { "Sheet": "outdoorstilesheet", "Index": 269, "Type": "Haybale", "Label": "Haybale 1" },
+    { "Sheet": "outdoorsTileSheet", "Index": 245, "Type": "Haybale", "Label": "Haybale 2" },
+    { "Sheet": "outdoorsTileSheet", "Index": 246, "Type": "Haybale", "AnchorDx": -1 },
+    { "Sheet": "z_extras", "Index": 482, "Type": "Woodpile", "Label": "Woodpile" },
+    { "Sheet": "z_extras", "Index": 483, "Type": "Woodpile", "AnchorDx": 1 },
+    { "Sheet": "towninterior", "Index": 896, "Type": "Woodpile" },
+    { "Sheet": "z_extras", "Index": 484, "Type": "Woodpile" },
+    { "Sheet": "fishingderbytiles", "Index": 52, "Type": "CardboardBox", "Layer": "Front", "Label": "Cardboard Box" },
+    { "Sheet": "towninterior", "Index": 2147, "Type": "CardboardBox" },
+    { "Sheet": "town", "Index": 1969, "Type": "CardboardBox" },
+    { "Sheet": "island_tilesheet_2", "Index": 112, "Type": "IslandBoxesBarrels", "Label": "Island Boxes & Barrels 1" },
+    { "Sheet": "island_tilesheet_2", "Index": 110, "Type": "IslandBoxesBarrels", "Label": "Island Boxes & Barrels 2" },
+    { "Sheet": "island_tilesheet_2", "Index": 111, "Type": "IslandBoxesBarrels", "AnchorDx": -1 },
+    { "Sheet": "island_tilesheet_2", "Index": 45, "Type": "IslandBoxesBarrels", "Label": "Island Boxes & Barrels 3" },
+    { "Sheet": "outdoorstilesheet", "Index": 1723, "Type": "Bones", "Label": "Bones 1" },
+    { "Sheet": "outdoorstilesheet", "Index": 1722, "Type": "Bones", "Label": "Bones 2" },
+    { "Sheet": "outdoorstilesheet", "Index": 1699, "Type": "Bones", "Label": "Bones 3" },
+    { "Sheet": "outdoorstilesheet", "Index": 1723, "Type": "Bones", "Layer": "Back2" },
+    { "Sheet": "outdoorstilesheet", "Index": 1699, "Type": "Bones", "Layer": "Back2" },
+    { "Sheet": "sewertiles", "Index": 71, "Type": "LargeVase", "Label": "Large Vase 1" },
+    { "Sheet": "sewertiles", "Index": 7, "Type": "LargeVase", "Label": "Large Vase 2" },
+    { "Sheet": "town", "Index": 321, "Type": "Grave", "Label": "Grave 1" },
+    { "Sheet": "town", "Index": 320, "Type": "Grave", "Label": "Grave 2" },
+    { "Sheet": "town", "Index": 384, "Type": "Grave", "Label": "Grave 3" },
+    { "Sheet": "z_extras", "Index": 477, "Type": "Grave" },
+    { "Sheet": "z_extras", "Index": 478, "Type": "Grave" },
+    { "Sheet": "z_extras", "Index": 476, "Type": "Grave" },
+    { "Sheet": "z_extras", "Index": 451, "Type": "Grave", "AnchorDy": 1 },
+    { "Sheet": "z_extras", "Index": 475, "Type": "Grave" },
+    { "Sheet": "z_extras", "Index": 450, "Type": "Grave", "AnchorDy": 1 },
+    { "Sheet": "sewertiles", "Index": 84, "Type": "Chest" },
+    { "Sheet": "zridgesidebuildings", "Index": 118, "Type": "Chest", "Label": "Chest 2" },
+    { "Sheet": "zridgesidebuildings", "Index": 119, "Type": "Chest", "AnchorDx": -1 },
+    { "Sheet": "outdoorstilesheet", "Index": 387, "Type": "ShippingBin", "Label": "Shipping Bin 1" },
+    { "Sheet": "outdoorstilesheet", "Index": 388, "Type": "ShippingBin", "AnchorDx": -1 },
+    { "Sheet": "zridgesidebuildings", "Index": 1810, "Type": "ShippingBin", "Label": "Shipping Bin 2" },
+    { "Sheet": "zridgesidebuildings", "Index": 1811, "Type": "ShippingBin", "AnchorDx": -1 },
+    { "Sheet": "z_extras", "Index": 479, "Type": "ShippingBin", "Label": "Shipping Bin 3" },
+    { "Sheet": "z_extras", "Index": 480, "Type": "ShippingBin", "AnchorDx": -1 },
+    { "Sheet": "zridgesidebuildings", "Index": 1558, "Type": "Keg", "Label": "Keg" },
+    { "Sheet": "z_extras", "Index": 481, "Type": "Keg" },
+    { "Sheet": "zridgesidebuildings", "Index": 1557, "Type": "Apiary", "Label": "Apiary" },
+    { "Sheet": "z_extras", "Index": 497, "Type": "Apiary" },
+    { "Sheet": "zridgesidebuildings", "Index": 2359, "Type": "Mill_Bin", "Label": "Mill_Bin" },
+    { "Sheet": "zridgesidebuildings", "Index": 2297, "Type": "Mill_Bin", "AnchorDy": 1 },
+    { "Sheet": "zridgesidebuildings", "Index": 2298, "Type": "Mill_Bin", "AnchorDx": -1, "AnchorDy": 1 },
+    { "Sheet": "zridgesidebuildings", "Index": 2360, "Type": "Mill_Bin", "AnchorDx": -1 }
+  ],
+  "Spots": [ ],
+  "CustomSpots": {
+    "Custom_PomegranateTree": {"Name":"Cherry Pluot Tree","Chance":0.25,"Seasons":["spring"],"Severity":"High","Groups":["pg_j7ho"],"Items":[],"Positions":[{"Location":"Custom_Ridgeside_RidgesideVillage","X":24,"Y":112},{"Location":"Custom_Ridgeside_RidgesideVillage","X":24,"Y":109},{"Location":"Custom_Ridgeside_RidgesideVillage","X":24,"Y":115}]},
+    "Custom_MountainPlumcotTrees": {"Name":"Mountain Plumcot Tree","Chance":0.25,"Seasons":["spring"],"Severity":"High","Groups":["pg_1aai"],"Items":[],"Positions":[{"Location":"Custom_Ridgeside_RidgesideVillage","X":28,"Y":115},{"Location":"Custom_Ridgeside_RidgesideVillage","X":28,"Y":112},{"Location":"Custom_Ridgeside_RidgesideVillage","X":28,"Y":109}]},
+    "Custom_CherryTrees": {"Name":"Cherry Tree","Chance":0.25,"Seasons":["spring"],"Severity":"High","Groups":["pg_1aaj"],"Items":[],"Positions":[{"Location":"Custom_Ridgeside_RidgesideVillage","X":16,"Y":109},{"Location":"Custom_Ridgeside_RidgesideVillage","X":12,"Y":109},{"Location":"Custom_Ridgeside_RidgesideVillage","X":8,"Y":109},{"Location":"Custom_Ridgeside_RidgesideVillage","X":21,"Y":33},{"Location":"Custom_Ridgeside_RidgesideVillage","X":15,"Y":21},{"Location":"Custom_Ridgeside_RidgesideVillage","X":43,"Y":30}]},
+    "Custom_ApricotTrees": {"Name":"Apricot Tree","Chance":0.25,"Seasons":["spring"],"Severity":"High","Groups":["pg_79ht"],"Items":[],"Positions":[{"Location":"Custom_Ridgeside_RidgesideVillage","X":16,"Y":112},{"Location":"Custom_Ridgeside_RidgesideVillage","X":12,"Y":112},{"Location":"Custom_Ridgeside_RidgesideVillage","X":8,"Y":112}]},
+    "Custom_OrangeTrees": {"Name":"Orange Tree","Chance":0.25,"Seasons":["summer"],"Severity":"High","Groups":["pg_79hu"],"Items":[],"Positions":[{"Location":"Custom_Ridgeside_RidgesideVillage","X":16,"Y":115},{"Location":"Custom_Ridgeside_RidgesideVillage","X":12,"Y":115},{"Location":"Custom_Ridgeside_RidgesideVillage","X":8,"Y":115},{"Location":"Custom_Ridgeside_RidgesideVillage","X":15,"Y":33},{"Location":"Custom_Ridgeside_RidgesideVillage","X":43,"Y":23}]},
+    "Custom_PeachTrees": {"Name":"Peach Tree","Chance":0.25,"Seasons":["summer"],"Severity":"High","Groups":["pg_79hv"],"Items":[],"Positions":[{"Location":"Custom_Ridgeside_RidgesideVillage","X":8,"Y":118},{"Location":"Custom_Ridgeside_RidgesideVillage","X":12,"Y":118},{"Location":"Custom_Ridgeside_RidgesideVillage","X":16,"Y":118}]},
+    "Custom_DesertTangeloTrees": {"Name":"Desert Tangelo Tree","Chance":0.25,"Seasons":["summer"],"Severity":"High","Groups":["pg_79hw"],"Items":[],"Positions":[{"Location":"Custom_Ridgeside_RidgesideVillage","X":20,"Y":121},{"Location":"Custom_Ridgeside_RidgesideVillage","X":24,"Y":121},{"Location":"Custom_Ridgeside_RidgesideVillage","X":20,"Y":124},{"Location":"Custom_Ridgeside_RidgesideVillage","X":24,"Y":124}]},
+    "Custom_TropiUgliTrees": {"Name":"Tropi Ugli Tree","Chance":0.25,"Seasons":["summer"],"Severity":"High","Groups":["pg_79hx"],"Items":[],"Positions":[{"Location":"Custom_Ridgeside_RidgesideVillage","X":8,"Y":124},{"Location":"Custom_Ridgeside_RidgesideVillage","X":12,"Y":124},{"Location":"Custom_Ridgeside_RidgesideVillage","X":16,"Y":124}]},
+    "Custom_ParadiseRagpurTrees": {"Name":"Paradise Ragpur Tree","Chance":0.5,"Seasons":["summer"],"Severity":"High","Groups":["pg_79hy"],"Items":[],"Positions":[{"Location":"Custom_Ridgeside_RidgesideVillage","X":8,"Y":121},{"Location":"Custom_Ridgeside_RidgesideVillage","X":12,"Y":121},{"Location":"Custom_Ridgeside_RidgesideVillage","X":16,"Y":121}]},
+    "Custom_HighlandJostaberryTrees": {"Name":"Highland Jostaberry Tree","Chance":0.25,"Seasons":["fall"],"Severity":"High","Groups":["pg_79hz"],"Items":[],"Positions":[{"Location":"Custom_Ridgeside_RidgesideVillage","X":32,"Y":115},{"Location":"Custom_Ridgeside_RidgesideVillage","X":36,"Y":115},{"Location":"Custom_Ridgeside_RidgesideVillage","X":40,"Y":115},{"Location":"Custom_Ridgeside_RidgesideVillage","X":44,"Y":115},{"Location":"Custom_Ridgeside_RidgesideVillage","X":48,"Y":115}]},
+    "Custom_EmberBloodlimeTrees": {"Name":"Ember Bloodlime Tree","Chance":0.25,"Seasons":["fall"],"Severity":"High","Groups":["pg_79i0"],"Items":[],"Positions":[{"Location":"Custom_Ridgeside_RidgesideVillage","X":32,"Y":112},{"Location":"Custom_Ridgeside_RidgesideVillage","X":36,"Y":112},{"Location":"Custom_Ridgeside_RidgesideVillage","X":40,"Y":112},{"Location":"Custom_Ridgeside_RidgesideVillage","X":44,"Y":112},{"Location":"Custom_Ridgeside_RidgesideVillage","X":48,"Y":112}]},
+    "Custom_PomegranateTrees": {"Name":"Pomegranate Tree","Chance":0.5,"Seasons":["fall"],"Severity":"High","Groups":["pg_79i1"],"Items":[],"Positions":[{"Location":"Custom_Ridgeside_RidgesideVillage","X":28,"Y":121},{"Location":"Custom_Ridgeside_RidgesideVillage","X":32,"Y":121},{"Location":"Custom_Ridgeside_RidgesideVillage","X":28,"Y":124},{"Location":"Custom_Ridgeside_RidgesideVillage","X":32,"Y":124},{"Location":"Custom_Ridgeside_RidgesideVillage","X":29,"Y":19},{"Location":"Custom_Ridgeside_RidgesideVillage","X":17,"Y":20},{"Location":"Custom_Ridgeside_RidgesideVillage","X":18,"Y":35},{"Location":"Custom_Ridgeside_RidgesideVillage","X":40,"Y":36}]},
+    "Custom_AppleTrees": {"Name":"Apple Tree","Chance":0.5,"Seasons":["fall"],"Severity":"High","Groups":["pg_79i2"],"Items":[],"Positions":[{"Location":"Custom_Ridgeside_RidgesideVillage","X":36,"Y":121},{"Location":"Custom_Ridgeside_RidgesideVillage","X":40,"Y":121},{"Location":"Custom_Ridgeside_RidgesideVillage","X":36,"Y":124},{"Location":"Custom_Ridgeside_RidgesideVillage","X":40,"Y":124}]},
+    "Custom_LimeTrees": {"Name":"Northern Limequat Tree","Chance":0.5,"Seasons":["fall"],"Severity":"High","Groups":["pg_79i3"],"Items":[],"Positions":[{"Location":"Custom_Ridgeside_RidgesideVillage","X":44,"Y":121},{"Location":"Custom_Ridgeside_RidgesideVillage","X":48,"Y":121},{"Location":"Custom_Ridgeside_RidgesideVillage","X":44,"Y":124},{"Location":"Custom_Ridgeside_RidgesideVillage","X":48,"Y":124}]},
+    "Custom_CornStalks": {"Name":"RSV Misc Crops 1","Chance":0.33,"Seasons":["spring","summer","fall"],"Severity":"High","RequireMods":["Rafseazz.RSVCP"],"SeasonalLoot":{"spring":{"Groups":["pg_79i4","pg_79i5"],"Items":[]},"summer":{"Groups":["pg_79i5","pg_79i6"],"Items":[]},"fall":{"Groups":["pg_79i5","pg_79i6"],"Items":[]}},"Positions":[{"Location":"Custom_Ridgeside_RidgesideVillage","X":23,"Y":102,"Tiles":[[1,0]]},{"Location":"Custom_Ridgeside_RidgesideVillage","X":25,"Y":102,"Tiles":[[1,0]]},{"Location":"Custom_Ridgeside_RidgesideVillage","X":27,"Y":102,"Tiles":[[1,0]]},{"Location":"Custom_Ridgeside_RidgesideVillage","X":26,"Y":24,"Tiles":[[1,0],[2,0],[0,1],[1,1]]},{"Location":"Custom_Ridgeside_RidgesideVillage","X":29,"Y":24,"Tiles":[[1,0],[0,1],[1,1]]},{"Location":"Custom_Ridgeside_RidgesideVillage","X":29,"Y":26,"Tiles":[[1,0],[-1,1],[0,1],[1,1]]},{"Location":"Custom_Ridgeside_RidgesideVillage","X":26,"Y":26,"Tiles":[[1,0],[0,1],[1,1]]}]},
+    "Custom_MiscCrops": {"Name":"RSV Misc Crops 2","Chance":0.33,"Seasons":["spring","summer","fall"],"Severity":"High","RequireMods":["Rafseazz.RSVCP"],"SeasonalLoot":{"spring":{"Groups":["pg_79i5","pg_79i9"],"Items":[]},"summer":{"Groups":["pg_79i5","pg_79i8"],"Items":[]},"fall":{"Groups":["pg_79i5","pg_79i7"],"Items":[]}},"Positions":[{"Location":"Custom_Ridgeside_RidgesideVillage","X":13,"Y":98,"Tiles":[[1,0],[0,1],[1,1]]},{"Location":"Custom_Ridgeside_RidgesideVillage","X":13,"Y":96,"Tiles":[[1,0],[0,1],[1,1]]},{"Location":"Custom_Ridgeside_RidgesideVillage","X":13,"Y":94,"Tiles":[[1,0],[0,1],[1,1]]},{"Location":"Custom_Ridgeside_RidgesideVillage","X":13,"Y":92,"Tiles":[[1,0],[0,1],[1,1]]}]},
+    "Custom_FruitPatch": {"Name":"RSV Fruit Patch","Chance":0.25,"Seasons":["spring","summer","fall"],"Severity":"High","RequireMods":["Rafseazz.RSVCP"],"SeasonalLoot":{"spring":{"Groups":["pg_79ia","pg_79i5"],"Items":[]},"summer":{"Groups":["pg_79ib","pg_79i5"],"Items":[]},"fall":{"Groups":["pg_79ic","pg_79i5"],"Items":[]}},"Positions":[{"Location":"Custom_Ridgeside_RidgesideVillage","X":19,"Y":59,"Tiles":[[1,0],[2,0],[3,0],[0,1],[1,1],[2,1],[3,1],[0,2],[1,2],[2,2],[3,2]]},{"Location":"Custom_Ridgeside_RidgesideVillage","X":19,"Y":57,"Tiles":[[1,0],[2,0],[3,0],[0,1],[1,1],[2,1],[3,1]]},{"Location":"Custom_Ridgeside_RidgesideVillage","X":19,"Y":54,"Tiles":[[1,0],[2,0],[0,1],[1,1],[2,1],[0,2],[1,2],[2,2],[3,2]]}]},
+    "Custom_MiscCrops2": {"Name":"RSV Misc Crops 3","Chance":0.33,"Seasons":["spring","summer","fall"],"Severity":"High","RequireMods":["Rafseazz.RSVCP"],"SeasonalLoot":{"spring":{"Groups":["pg_79id","pg_79i5"],"Items":[]},"summer":{"Groups":["pg_79ie","pg_79i5"],"Items":[]},"fall":{"Groups":["pg_79if","pg_79i5"],"Items":[]}},"Positions":[{"Location":"Custom_Ridgeside_RidgesideVillage","X":35,"Y":24,"Tiles":[[1,0],[2,0],[3,0],[0,1],[1,1],[2,1]]},{"Location":"Custom_Ridgeside_RidgesideVillage","X":39,"Y":24,"Tiles":[[1,0],[2,0],[-1,1],[0,1],[1,1],[2,1]]},{"Location":"Custom_Ridgeside_RidgesideVillage","X":38,"Y":26,"Tiles":[[1,0],[2,0],[3,0],[1,1],[2,1],[3,1]]},{"Location":"Custom_Ridgeside_RidgesideVillage","X":35,"Y":26,"Tiles":[[1,0],[2,0],[0,1],[1,1],[2,1]]}]},
+    "Custom_MiscCrops3": {"Name":"RSV Misc Crops 4","Chance":0.25,"Seasons":["spring","summer","fall"],"Severity":"High","RequireMods":["Rafseazz.RSVCP"],"SeasonalLoot":{"spring":{"Groups":["pg_79i5","pg_79ig"],"Items":[]},"summer":{"Groups":["pg_79i5","pg_79i8"],"Items":[]},"fall":{"Groups":["pg_79i5","pg_79ih"],"Items":[]}},"Positions":[{"Location":"Custom_Ridgeside_RidgesideVillage","X":17,"Y":23,"Tiles":[[1,0],[0,1],[1,1],[0,2],[1,2],[0,3],[1,3],[1,4]]},{"Location":"Custom_Ridgeside_RidgesideVillage","X":17,"Y":27,"Tiles":[[0,1],[1,1],[0,2],[1,2],[0,3],[1,3],[0,4],[1,4]]},{"Location":"Custom_Ridgeside_RidgesideVillage","X":15,"Y":27,"Tiles":[[0,1],[0,2],[1,2],[0,3],[1,3],[0,4],[1,4]]},{"Location":"Custom_Ridgeside_RidgesideVillage","X":15,"Y":23,"Tiles":[[1,0],[0,1],[1,1],[0,2],[1,2],[0,3],[1,3]]}]},
+    "Custom_SunburyFarmland": {"Name":"Sunbury Farmland","Chance":0.25,"Seasons":["spring","summer","fall"],"Severity":"High","RequireMods":["skellady.SBVCP"],"ExcludeMods":["Clara.Ripley"],"SeasonalLoot":{"spring":{"Groups":["pg_79i5","pg_79i4","pg_79id","pg_79ig","pg_79i9"],"Items":[]},"summer":{"Groups":["pg_79i5","pg_79ib","pg_f266","pg_f267","pg_f268"],"Items":[]},"fall":{"Groups":["pg_79i5","pg_79i6","pg_79if","pg_79ic","pg_f265"],"Items":[]}},"Positions":[{"Location":"Custom_SBV_SunberryVillage","X":17,"Y":93,"Tiles":[[2,0],[3,0],[1,1],[2,1],[1,2],[2,2]]},{"Location":"Custom_SBV_SunberryVillage","X":14,"Y":93,"Tiles":[[1,0],[2,0],[0,1],[2,1],[0,2],[1,2],[2,2]]},{"Location":"Custom_SBV_SunberryVillage","X":9,"Y":93,"Tiles":[[2,0],[3,0],[1,1],[3,1],[1,2],[2,2]]},{"Location":"Custom_SBV_SunberryVillage","X":5,"Y":93,"Tiles":[[1,0],[3,0],[0,1],[1,1],[3,1],[1,2],[3,2]]},{"Location":"Custom_SBV_SunberryVillage","X":20,"Y":86,"Tiles":[[1,0],[-1,1],[0,1],[-1,2],[0,2],[1,2]]},{"Location":"Custom_SBV_SunberryVillage","X":19,"Y":83,"Tiles":[[1,0],[0,1],[2,1],[0,2],[1,2]]}]},
+    "Custom_SunburyFlowers1": {"Name":"Sunbury Flowers 1","Chance":0.5,"Seasons":["spring","summer","fall","winter"],"Severity":"High","RequireMods":["skellady.SBVCP"],"SeasonalLoot":{"spring":{"Groups":["lg_id4f"],"Items":[]},"summer":{"Groups":["lg_id4r"],"Items":[]},"fall":{"Groups":["lg_id4m"],"Items":[]},"winter":{"Groups":["lg_id4j"],"Items":[]}},"Positions":[{"Location":"Custom_SBV_SunberryVillage","X":28,"Y":52,"Tiles":[[1,0],[2,0]]},{"Location":"Custom_SBV_SunberryVillage","X":28,"Y":56,"Tiles":[[1,0],[2,0]]}]},
+    "Custom_SunburyFlowers2": {"Name":"Sunbury Flowers 2","Chance":0.5,"Seasons":["spring","summer","fall","winter"],"Severity":"High","RequireMods":["skellady.SBVCP"],"SeasonalLoot":{"spring":{"Groups":["lg_id4i"],"Items":[]},"summer":{"Groups":["lg_id4k"],"Items":[]},"fall":{"Groups":["lg_id4l"],"Items":[]},"winter":{"Groups":["lg_id4j"],"Items":[]}},"Positions":[{"Location":"Custom_SBV_SunberryVillage","X":33,"Y":52,"Tiles":[[1,0],[2,0]]}]},
+    "Custom_SunburyFlowers3": {"Name":"Sunbury Flowers 3","Chance":0.5,"Seasons":["spring","summer","fall","winter"],"Severity":"High","RequireMods":["skellady.SBVCP"],"SeasonalLoot":{"spring":{"Groups":["lg_id4s"],"Items":[]},"summer":{"Groups":["lg_id4t"],"Items":[]},"fall":{"Groups":["lg_id4u"],"Items":[]},"winter":{"Groups":["lg_id4j"],"Items":[]}},"Positions":[{"Location":"Custom_SBV_SunberryVillage","X":33,"Y":54,"Tiles":[[1,0],[2,0]]}]},
+    "Custom_RipleyFlowers1": {"Name":"Ripley Flowers 1","Chance":0.5,"Seasons":["spring","summer","fall","winter"],"Severity":"High","RequireMods":["Clara.Ripley"],"SeasonalLoot":{"spring":{"Groups":["lg_id4f"],"Items":[]},"summer":{"Groups":["lg_id4r"],"Items":[]},"fall":{"Groups":["lg_id4m"],"Items":[]},"winter":{"Groups":["lg_id4j"],"Items":[]}},"Positions":[{"Location":"Custom_SBV_SunberryVillage","X":19,"Y":80,"Tiles":[[1,0],[2,0],[0,1],[1,1],[2,1]]},{"Location":"Custom_SBV_SunberryVillage","X":19,"Y":85,"Tiles":[[1,0],[2,0],[0,2],[1,2],[2,2],[0,4],[1,4],[2,4]]}]},
+    "Custom_RipleyFlowers2": {"Name":"Ripley Flowers 2","Chance":0.5,"Seasons":["spring","summer","fall","winter"],"Severity":"High","RequireMods":["Clara.Ripley"],"SeasonalLoot":{"spring":{"Groups":["lg_id4i"],"Items":[]},"summer":{"Groups":["lg_id4k"],"Items":[]},"fall":{"Groups":["lg_id4l"],"Items":[]},"winter":{"Groups":["lg_id4j"],"Items":[]}},"Positions":[{"Location":"Custom_SBV_SunberryVillage","X":19,"Y":79,"Tiles":[[1,0],[2,0],[0,3],[1,3],[2,3]]},{"Location":"Custom_SBV_SunberryVillage","X":19,"Y":86,"Tiles":[[1,0],[2,0],[0,2],[1,2],[2,2]]}]},
+    "Custom_RipleyFlowers3": {"Name":"Ripley Flowers 3","Chance":0.5,"Seasons":["spring","summer","fall","winter"],"Severity":"High","RequireMods":["Clara.Ripley"],"SeasonalLoot":{"spring":{"Groups":["lg_id4s"],"Items":[]},"summer":{"Groups":["lg_id4t"],"Items":[]},"fall":{"Groups":["lg_id4u"],"Items":[]},"winter":{"Groups":["lg_id4j"],"Items":[]}},"Positions":[{"Location":"Custom_SBV_SunberryVillage","X":12,"Y":75,"Tiles":[[1,0],[2,0],[9,0],[10,0],[11,0]]},{"Location":"Custom_SBV_SunberryVillage","X":9,"Y":94,"Tiles":[[1,0],[2,0],[3,0],[4,0],[5,0],[6,0],[7,0],[8,0],[9,0],[10,0],[11,0],[12,0],[13,0],[14,0],[15,0],[16,0],[17,0]]}]},
+    "Custom_RipleyCrops1": {"Name":"Ripley Crops 1","Chance":0.5,"Seasons":["spring","summer","fall"],"Severity":"High","RequireMods":["Clara.Ripley"],"SeasonalLoot":{"spring":{"Groups":["pg_79id"],"Items":[]},"summer":{"Groups":["pg_79ib"],"Items":[]},"fall":{"Groups":["pg_79if"],"Items":[]}},"Positions":[{"Location":"Custom_SBV_SunberryVillage","X":23,"Y":88,"Tiles":[[1,0],[2,0],[0,1],[1,1],[2,1],[0,2],[1,2],[2,2]]},{"Location":"Custom_SBV_SunberryVillage","X":26,"Y":88,"Tiles":[[1,0],[2,0],[3,0],[4,0],[0,1],[1,1],[2,1],[3,1],[4,1],[0,2],[1,2],[2,2],[3,2],[4,2]]}]},
+    "Custom_RipleyCrops2": {"Name":"Ripley Crops 2","Chance":0.5,"Seasons":["spring","summer","fall"],"Severity":"High","RequireMods":["Clara.Ripley"],"SeasonalLoot":{"spring":{"Groups":["lg_id4g"],"Items":[]},"summer":{"Groups":["pg_f268"],"Items":[]},"fall":{"Groups":["pg_79i7"],"Items":[]}},"Positions":[{"Location":"Custom_SBV_SunberryVillage","X":12,"Y":85,"Tiles":[[1,0],[3,0],[0,1],[1,1],[2,1],[3,1],[0,2],[1,2],[2,2],[3,2],[0,3],[1,3],[2,3],[3,3],[0,4],[1,4],[2,4]]}]},
+    "Custom_RipleyCrops": {"Name":"Ripley Crops 3","Chance":0.5,"Seasons":["spring","summer","fall"],"Severity":"High","RequireMods":["Clara.Ripley"],"SeasonalLoot":{"spring":{"Groups":["lg_id4h"],"Items":[]},"summer":{"Groups":["lg_id4m"],"Items":[]},"fall":{"Groups":["lg_id4n"],"Items":[]}},"Positions":[{"Location":"Custom_SBV_SunberryVillage","X":12,"Y":82,"Tiles":[[1,0],[2,0],[0,1],[1,1],[2,1],[3,1],[0,2],[1,2],[2,2],[3,2],[2,3]]}]},
+    "Custom_RipleyCrops4": {"Name":"Ripley Crops 4","Chance":0.33,"Seasons":["spring","summer","fall"],"Days":{"fall":[14,28]},"Severity":"High","RequireMods":["Clara.Ripley"],"SeasonalLoot":{"spring":{"Groups":["pg_79ig"],"Items":[]},"summer":{"Groups":["pg_79i8"],"Items":[]},"fall":{"Groups":["pg_id4o","pg_79i5"],"Items":[]}},"Positions":[{"Location":"Custom_SBV_SunberryVillage","X":12,"Y":79,"Tiles":[[1,0],[2,0],[3,0],[0,1],[1,1],[2,1],[3,1],[0,2],[1,2],[2,2],[3,2],[3,3]]}]},
+    "Custom_RipleyCrops5": {"Name":"Ripley Crops 5","Chance":0.5,"Seasons":["spring","summer","fall"],"Severity":"High","RequireMods":["Clara.Ripley"],"SeasonalLoot":{"spring":{"Groups":["pg_79ia"],"Items":[]},"summer":{"Groups":["pg_f267"],"Items":[]},"fall":{"Groups":["pg_id4p"],"Items":[]}},"Positions":[{"Location":"Custom_SBV_SunberryVillage","X":9,"Y":95,"Tiles":[[1,0],[2,0],[3,0],[4,0],[5,0],[1,1],[2,1],[3,1],[4,1],[5,1]]}]},
+    "Custom_RipleyCrops7": {"Name":"Ripley Crops 7","Chance":0.5,"Seasons":["spring","summer","fall"],"Severity":"High","RequireMods":["Clara.Ripley"],"SeasonalLoot":{"spring":{"Groups":["lg_id4e"],"Items":[]},"summer":{"Groups":["pg_79i6"],"Items":[]},"fall":{"Groups":["lg_id4q"],"Items":[]}},"Positions":[{"Location":"Custom_SBV_SunberryVillage","X":21,"Y":95,"Tiles":[[1,0],[2,0],[3,0],[4,0],[5,0],[0,1],[1,1],[2,1],[3,1],[4,1]]}]},
+    "Custom_RipleyCrops6": {"Name":"Ripley Crops 6","Chance":0.5,"Seasons":["spring","summer","fall"],"Severity":"High","RequireMods":["Clara.Ripley"],"SeasonalLoot":{"spring":{"Groups":["pg_79i4"],"Items":[]},"summer":{"Groups":["pg_f266"],"Items":[]},"fall":{"Groups":["pg_79ih"],"Items":[]}},"Positions":[{"Location":"Custom_SBV_SunberryVillage","X":15,"Y":95,"Tiles":[[1,0],[2,0],[3,0],[4,0],[5,0],[0,1],[1,1],[2,1],[3,1],[4,1],[5,1]]}]},
+    "Custom_SophiaVineyard": {"Name":"Sophia Vineyard","Chance":0.33,"Seasons":["summer","fall"],"Severity":"High","RequireMods":["FlashShifter.StardewValleyExpandedCP"],"Groups":["lg_id4q"],"Items":[],"Positions":[{"Location":"Custom_BlueMoonVineyard","X":31,"Y":42,"Tiles":[[1,0],[2,0],[3,0],[4,0],[5,0],[6,0],[7,0],[8,0],[9,0],[10,0],[11,0],[12,0],[0,2],[1,2],[2,2],[3,2],[4,2],[5,2],[6,2],[7,2],[8,2],[9,2],[10,2],[11,2],[12,2]]},{"Location":"Custom_BlueMoonVineyard","X":31,"Y":38,"Tiles":[[1,0],[2,0],[3,0],[4,0],[5,0],[6,0],[7,0],[8,0],[9,0],[10,0],[11,0],[12,0],[0,2],[1,2],[2,2],[3,2],[4,2],[5,2],[6,2],[7,2],[8,2],[9,2],[10,2],[11,2],[12,2]]},{"Location":"Custom_BlueMoonVineyard","X":31,"Y":34,"Tiles":[[1,0],[2,0],[3,0],[4,0],[5,0],[6,0],[7,0],[8,0],[9,0],[10,0],[11,0],[12,0],[0,2],[1,2],[2,2],[3,2],[4,2],[5,2],[6,2],[7,2],[8,2],[9,2],[10,2],[11,2],[12,2]]},{"Location":"Custom_BlueMoonVineyard","X":13,"Y":34,"Tiles":[[1,0],[2,0],[3,0],[4,0],[5,0],[6,0],[7,0],[8,0],[9,0],[10,0],[11,0],[12,0],[0,2],[1,2],[2,2],[3,2],[4,2],[5,2],[6,2],[7,2],[8,2],[9,2],[10,2],[11,2],[12,2]]},{"Location":"Custom_BlueMoonVineyard","X":13,"Y":38,"Tiles":[[1,0],[2,0],[3,0],[4,0],[5,0],[6,0],[7,0],[8,0],[9,0],[10,0],[11,0],[12,0],[0,2],[1,2],[2,2],[3,2],[4,2],[5,2],[6,2],[7,2],[8,2],[9,2],[10,2],[11,2],[12,2]]},{"Location":"Custom_BlueMoonVineyard","X":13,"Y":42,"Tiles":[[1,0],[2,0],[3,0],[4,0],[5,0],[6,0],[7,0],[8,0],[9,0],[10,0],[11,0],[12,0],[0,2],[1,2],[2,2],[3,2],[4,2],[5,2],[6,2],[7,2],[8,2],[9,2],[10,2],[11,2],[12,2]]}]},
+    "Custom_GrampletonSuburbs_Crops": {"Name":"GrampletonSuburbs_Crops","Chance":0.5,"Seasons":["spring","summer","fall"],"Severity":"High","RequireMods":["FlashShifter.StardewValleyExpandedCP"],"SeasonalLoot":{"spring":{"Groups":["pg_id4p"],"Items":[]},"summer":{"Groups":["pg_id4p"],"Items":[]},"fall":{"Groups":["pg_f265"],"Items":[]}},"Positions":[{"Location":"Custom_GrampletonSuburbs","X":42,"Y":35,"Tiles":[[2,0],[4,0],[6,0],[0,1],[2,1],[4,1],[6,1],[0,2],[2,2],[4,2],[6,2]]},{"Location":"Custom_GrampletonSuburbs","X":42,"Y":32,"Tiles":[[2,0],[4,0],[6,0],[0,1],[2,1],[4,1],[6,1],[0,2],[2,2],[4,2],[6,2]]},{"Location":"Custom_GrampletonSuburbs","X":42,"Y":29,"Tiles":[[2,0],[4,0],[0,1],[2,1],[4,1],[6,1],[0,2],[2,2],[4,2],[6,2]]}]},
+    "Custom_SVE_Railroad_Crops1": {"Name":"SVE_Railroad_Trellis","Chance":0.5,"Seasons":["spring","summer","fall"],"Days":{"spring":[7,28],"summer":[7,28],"fall":[7,28]},"Severity":"High","RequireMods":["FlashShifter.StardewValleyExpandedCP"],"SeasonalLoot":{"spring":{"Groups":["pg_79i4"],"Items":[]},"summer":{"Groups":["lg_30k5"],"Items":[]},"fall":{"Groups":["lg_id4q"],"Items":[]}},"Positions":[{"Location":"Railroad","X":51,"Y":47,"Tiles":[[1,0],[2,0],[3,0],[5,0],[6,0],[0,1],[1,1],[2,1],[3,1],[4,1],[5,1],[6,1],[0,2],[1,2],[2,2],[3,2],[4,2],[5,2],[6,2]]},{"Location":"Railroad","X":58,"Y":47,"Tiles":[[1,0],[2,0],[3,0],[5,0],[6,0],[0,1],[1,1],[2,1],[3,1],[4,1],[5,1],[6,1],[0,2],[1,2],[2,2],[3,2],[4,2],[5,2],[6,2]]}]},
+    "Custom_SVE_Railroad_Crops2": {"Name":"SVE_Railroad_Crops1","Chance":0.5,"Seasons":["spring","summer","fall"],"Days":{"spring":[6,28],"summer":[6,28],"fall":[6,28]},"Severity":"High","RequireMods":["FlashShifter.StardewValleyExpandedCP"],"SeasonalLoot":{"spring":{"Groups":["pg_79i5","pg_79ig"],"Items":[]},"summer":{"Groups":["pg_79i5","pg_79i6"],"Items":[]},"fall":{"Groups":["pg_79i5","pg_79i6"],"Items":[]}},"Positions":[{"Location":"Railroad","X":41,"Y":52,"Tiles":[[1,0],[2,0],[3,0],[4,0],[5,0],[6,0],[0,1],[1,1],[2,1],[3,1],[4,1],[5,1],[6,1],[0,2],[1,2],[2,2],[3,2],[4,2],[5,2],[6,2],[0,3],[1,3],[2,3],[3,3],[4,3],[5,3],[6,3]]},{"Location":"Railroad","X":41,"Y":56,"Tiles":[[1,0],[2,0],[3,0],[4,0],[5,0],[6,0],[0,1],[1,1],[2,1],[3,1],[4,1],[5,1],[6,1],[0,2],[1,2],[2,2],[3,2],[4,2],[5,2],[6,2],[0,3],[1,3],[2,3],[3,3],[4,3],[5,3],[6,3]]}]},
+    "Custom_SVE_Railroad_Crops3": {"Name":"SVE_Railroad_Crops2","Chance":0.5,"Seasons":["spring","summer","fall"],"Days":{"spring":[6,28],"summer":[6,28],"fall":[6,28]},"Severity":"High","RequireMods":["FlashShifter.StardewValleyExpandedCP"],"SeasonalLoot":{"spring":{"Groups":["pg_79i5","pg_79id"],"Items":[]},"summer":{"Groups":["pg_79i5","pg_79ib"],"Items":[]},"fall":{"Groups":["pg_79if","pg_79i5"],"Items":[]}},"Positions":[{"Location":"Railroad","X":50,"Y":53,"Tiles":[[1,0],[2,0],[3,0],[4,0],[5,0],[6,0],[0,1],[1,1],[2,1],[3,1],[4,1],[5,1],[6,1],[0,2],[1,2],[2,2],[3,2],[4,2],[5,2],[6,2]]},{"Location":"Railroad","X":50,"Y":56,"Tiles":[[1,0],[2,0],[3,0],[4,0],[5,0],[6,0],[0,1],[1,1],[2,1],[3,1],[4,1],[5,1],[6,1],[0,2],[1,2],[2,2],[3,2],[4,2],[5,2],[6,2],[0,3],[1,3],[2,3],[3,3],[4,3],[5,3],[6,3]]}]},
+    "Custom_SVE_Railroad_Crops4": {"Name":"SVE_Railroad_Crops3","Chance":0.5,"Seasons":["spring","summer","fall"],"Days":{"spring":[6,28],"summer":[6,28],"fall":[6,28]},"Severity":"High","RequireMods":["FlashShifter.StardewValleyExpandedCP"],"SeasonalLoot":{"spring":{"Groups":["pg_79i5","pg_79i9"],"Items":[]},"summer":{"Groups":["pg_79i5","pg_79ie"],"Items":[]},"fall":{"Groups":["pg_79ih","pg_79i5"],"Items":[]}},"Positions":[{"Location":"Railroad","X":59,"Y":53,"Tiles":[[1,0],[2,0],[3,0],[4,0],[5,0],[6,0],[0,1],[1,1],[2,1],[3,1],[4,1],[5,1],[6,1],[0,2],[1,2],[2,2],[3,2],[4,2],[5,2],[6,2]]},{"Location":"Railroad","X":59,"Y":56,"Tiles":[[1,0],[2,0],[3,0],[4,0],[5,0],[6,0],[0,1],[1,1],[2,1],[3,1],[4,1],[5,1],[6,1],[0,2],[1,2],[2,2],[3,2],[4,2],[5,2],[6,2],[0,3],[1,3],[2,3],[3,3],[4,3],[5,3],[6,3]]}]},
+    "Custom_SVE_Forest_Crops1": {"Name":"SVE_Forest_Crops1","Chance":0.5,"Seasons":["spring","summer","fall"],"Days":{"spring":[6,28],"summer":[6,28],"fall":[6,28]},"Severity":"High","RequireMods":["FlashShifter.StardewValleyExpandedCP"],"SeasonalLoot":{"spring":{"Groups":["pg_79i5","pg_79id"],"Items":[]},"summer":{"Groups":["pg_79i5","pg_79ib"],"Items":[]},"fall":{"Groups":["pg_79i5","pg_79if"],"Items":[]}},"Positions":[{"Location":"Forest","X":52,"Y":22,"Tiles":[[1,0],[2,0],[3,0],[0,1],[1,1],[2,1],[3,1],[0,2],[1,2],[2,2],[3,2],[0,3],[1,3],[2,3],[3,3],[4,3],[0,4],[1,4],[2,4],[3,4],[4,4]]},{"Location":"Forest","X":56,"Y":22,"Tiles":[[1,0],[2,0],[3,0],[4,0],[0,1],[1,1],[2,1],[3,1],[4,1],[1,2],[2,2],[3,2],[4,2],[1,3],[2,3],[3,3],[4,3],[1,4],[2,4],[3,4],[4,4]]}]},
+    "Custom_SVE_Forest_Crops2": {"Name":"SVE_Forest_Crops2","Chance":0.5,"Seasons":["spring","summer","fall"],"Days":{"spring":[6,28],"summer":[6,28],"fall":[6,28]},"Severity":"High","RequireMods":["FlashShifter.StardewValleyExpandedCP"],"SeasonalLoot":{"spring":{"Groups":["pg_79i5","lg_id4q"],"Items":[]},"summer":{"Groups":["pg_79i5","lg_30k5"],"Items":[]},"fall":{"Groups":["pg_79i5","lg_id4q"],"Items":[]}},"Positions":[{"Location":"Forest","X":80,"Y":20,"Tiles":[[1,0],[2,0],[5,0],[6,0],[7,0]]},{"Location":"Forest","X":59,"Y":69,"Tiles":[[1,0],[2,0],[3,0],[4,0],[5,0],[6,0],[0,1],[1,1],[2,1],[3,1],[4,1],[5,1],[6,1]]}]},
+    "Custom_SVE_Forest_Crops3": {"Name":"SVE_Forest_Crops3","Chance":0.5,"Seasons":["spring","summer","fall"],"Days":{"spring":[6,28],"summer":[6,28],"fall":[6,28]},"Severity":"High","RequireMods":["FlashShifter.StardewValleyExpandedCP"],"SeasonalLoot":{"spring":{"Groups":["pg_79i5","pg_79i9"],"Items":[]},"summer":{"Groups":["pg_79i5","pg_79ie"],"Items":[]},"fall":{"Groups":["pg_79i5","pg_79ih"],"Items":[]}},"Positions":[{"Location":"Forest","X":110,"Y":37,"Tiles":[[1,0],[2,0],[0,1],[1,1],[2,1]]}]},
+    "Custom_SVE_Forest_Crops4": {"Name":"SVE_Forest_Crops4","Chance":0.5,"Seasons":["spring","summer","fall"],"Days":{"spring":[6,28],"summer":[6,28],"fall":[6,28]},"Severity":"High","RequireMods":["FlashShifter.StardewValleyExpandedCP"],"SeasonalLoot":{"spring":{"Groups":["pg_79i5","pg_79ia"],"Items":[]},"summer":{"Groups":["pg_79i5","pg_f267"],"Items":[]},"fall":{"Groups":["pg_79i5","pg_79i7"],"Items":[]}},"Positions":[{"Location":"Forest","X":71,"Y":63,"Tiles":[[1,0],[2,0],[3,0],[4,0],[5,0],[0,1],[1,1],[2,1],[3,1],[4,1],[5,1],[0,2],[1,2],[2,2],[3,2],[4,2],[0,3],[1,3],[2,3],[3,3],[4,3]]},{"Location":"Forest","X":77,"Y":63,"Tiles":[[1,0],[2,0],[3,0],[4,0],[0,1],[1,1],[2,1],[3,1],[4,1],[-1,2],[0,2],[1,2],[2,2],[3,2],[4,2],[-1,3],[0,3],[1,3],[2,3],[3,3],[4,3]]}]},
+    "Custom_SVE_Forest_Crops5": {"Name":"SVE_Forest_Crops5","Chance":0.5,"Seasons":["spring","summer","fall"],"Days":{"spring":[6,28],"summer":[6,28],"fall":[6,28]},"Severity":"High","RequireMods":["FlashShifter.StardewValleyExpandedCP"],"SeasonalLoot":{"spring":{"Groups":["pg_79i5","pg_79ig"],"Items":[]},"summer":{"Groups":["pg_79i5","pg_79i6"],"Items":[]},"fall":{"Groups":["pg_79i5","pg_79i6"],"Items":[]}},"Positions":[{"Location":"Forest","X":77,"Y":67,"Tiles":[[1,0],[2,0],[3,0],[4,0],[-1,1],[0,1],[1,1],[2,1],[3,1],[4,1],[0,2],[1,2],[2,2],[3,2],[4,2],[0,3],[1,3],[2,3],[3,3],[4,3]]},{"Location":"Forest","X":71,"Y":67,"Tiles":[[1,0],[2,0],[3,0],[4,0],[0,1],[1,1],[2,1],[3,1],[4,1],[0,2],[1,2],[2,2],[3,2],[4,2],[5,2],[0,3],[1,3],[2,3],[3,3],[4,3],[5,3]]}]},
+    "Custom_SVE_Forest_Crops6": {"Name":"SVE_Forest_Crops6","Chance":0.5,"Seasons":["fall"],"Severity":"High","RequireMods":["FlashShifter.StardewValleyExpandedCP"],"Groups":["pg_30k6","pg_79i5"],"Items":[],"Positions":[{"Location":"Forest","X":2,"Y":20,"Tiles":[[1,0],[2,0],[0,1],[1,1],[2,1],[0,2],[1,2],[2,2]]}]},
+    "Custom_SVE_Town_Trellis": {"Name":"SVE_Town_Trellis","Chance":0.5,"Seasons":["spring","summer","fall"],"Days":{"spring":[7,28],"summer":[7,28],"fall":[7,28]},"Severity":"High","RequireMods":["FlashShifter.StardewValleyExpandedCP"],"SeasonalLoot":{"spring":{"Groups":["pg_79i4"],"Items":[]},"summer":{"Groups":["lg_30k5"],"Items":[]},"fall":{"Groups":["lg_id4q"],"Items":[]}},"Positions":[{"Location":"Town","X":95,"Y":105,"Tiles":[[1,0],[2,0],[3,0],[4,0],[5,0]]},{"Location":"Town","X":104,"Y":105,"Tiles":[[1,0],[2,0],[3,0],[4,0],[5,0]]}]},
+    "Custom_SVE_Town_Crops1": {"Name":"SVE_Town_Crops1","Chance":0.5,"Seasons":["spring","summer","fall"],"Days":{"spring":[5,28],"summer":[5,28],"fall":[5,28]},"Severity":"High","RequireMods":["FlashShifter.StardewValleyExpandedCP"],"SeasonalLoot":{"spring":{"Groups":["pg_79i5","lg_id4g","pg_79id","pg_79i9"],"Items":[]},"summer":{"Groups":["pg_79i5","pg_79ib","pg_f266","pg_79ie"],"Items":[]},"fall":{"Groups":["pg_79i5","pg_79ih","pg_79if","pg_79ic"],"Items":[]}},"Positions":[{"Location":"Town","X":96,"Y":101,"Tiles":[[1,0],[2,0],[3,0],[4,0],[0,1],[1,1],[2,1],[3,1],[4,1],[0,2],[1,2],[2,2],[3,2],[4,2]]}]},
+    "Custom_SVE_Town_Crops2": {"Name":"SVE_Town_Crops2","Chance":0.5,"Seasons":["spring","summer","fall"],"Days":{"spring":[5,28],"summer":[5,28],"fall":[5,28]},"Severity":"High","RequireMods":["FlashShifter.StardewValleyExpandedCP"],"SeasonalLoot":{"spring":{"Groups":["pg_79i5","pg_79ia","pg_79ig","lg_486u"],"Items":[]},"summer":{"Groups":["pg_79i5","lg_id4m","pg_f267","pg_79i6"],"Items":[]},"fall":{"Groups":["pg_79i5","pg_79i6","lg_id4m","pg_79i7"],"Items":[]}},"Positions":[{"Location":"Town","X":104,"Y":101,"Tiles":[[1,0],[2,0],[3,0],[4,0],[0,1],[1,1],[2,1],[3,1],[4,1],[0,2],[1,2],[2,2],[3,2],[4,2]]}]},
+    "Custom_SVE_Town_Evelyn": {"Name":"SVE_Town_Evelyn","Chance":0.5,"Seasons":["spring","summer","fall"],"Days":{"spring":[5,28],"summer":[5,28],"fall":[5,28]},"Severity":"High","RequireMods":["FlashShifter.StardewValleyExpandedCP"],"SeasonalLoot":{"spring":{"Groups":["pg_79i5","pg_79ia","pg_id4p","pg_79id","pg_79ig"],"Items":[]},"summer":{"Groups":["pg_79i5","pg_id4p","pg_f267","pg_79i6","pg_79ib"],"Items":[]},"fall":{"Groups":["pg_79i5","pg_79i6","pg_79i7","pg_f265","pg_79if"],"Items":[]}},"Positions":[{"Location":"Town","X":52,"Y":56,"Tiles":[[1,0],[2,0],[3,0],[0,1],[1,1],[2,1],[3,1],[0,2],[1,2],[2,2],[3,2]]}]},
+    "Custom_SVE_Town_Pierre1": {"Name":"SVE_Town_Pierre1","Chance":0.5,"Seasons":["spring","summer","fall"],"Days":{"spring":[6,28],"summer":[6,28],"fall":[6,28]},"Severity":"High","RequireMods":["FlashShifter.StardewValleyExpandedCP"],"SeasonalLoot":{"spring":{"Groups":["pg_79i5","pg_79i4","pg_79ig","pg_79i9","pg_79id","pg_79ia","lg_id4g","lg_486u","lg_id4e","pg_id4p"],"Items":[]},"summer":{"Groups":["pg_79i5","pg_79i8","lg_30k5","pg_f267","pg_79i6","pg_79ib","pg_79ie","pg_f266","lg_id4m","pg_id4p"],"Items":[]},"fall":{"Groups":["pg_79i5","lg_id4q","pg_79ic","pg_79i6","pg_79if","pg_79i7","pg_79ih","lg_id4m","pg_f265","lg_486v"],"Items":[]}},"Positions":[{"Location":"Town","X":27,"Y":46,"Tiles":[[1,0],[2,0],[3,0],[4,0],[5,0],[6,0],[7,0],[0,1],[1,1],[2,1],[3,1],[4,1],[5,1],[6,1],[7,1],[0,2],[1,2],[2,2],[3,2],[4,2],[5,2],[6,2],[7,2]]},{"Location":"Town","X":27,"Y":49,"Tiles":[[1,0],[2,0],[3,0],[4,0],[5,0],[6,0],[7,0],[0,1],[1,1],[2,1],[3,1],[4,1],[5,1],[6,1],[7,1],[0,2],[1,2],[2,2],[3,2],[4,2],[5,2],[6,2],[7,2]]}]}
+  },
+  "Types": {
+    "Barrel": { "Chance": 0.2, "Groups": ["ransack_Barrel", "ransack_LargeBarrel", "pg_79i5"], "Items": [
+
+    ] },
+    "LargeBarrel": { "Chance": 0.25, "Groups": ["ransack_LargeBarrel", "pg_abu7"], "Items": [
+
+    ] },
+    "Crate": { "Chance": 0.2, "Groups": ["ransack_Crate", "pg_abu7", "pg_4alw"], "Items": [
+
+    ] },
+    "PreserveJar": { "Chance": 0.25, "Severity": "High", "SeasonalLoot": {
+      "spring": { "Groups": ["ransack_PreserveJar"], "Items": [
+
+      ] },
+      "summer": { "Groups": ["pg_4ama"], "Items": [
+
+      ] },
+      "fall": { "Groups": ["pg_4amb"], "Items": [
+
+      ] },
+      "winter": { "Groups": ["pg_4amc"], "Items": [
+
+      ] }
+    } },
+    "OreBin": { "Chance": 0.35, "Severity": "High", "Groups": ["ransack_OreBin"], "Items": [
+
+    ] },
+    "Mailbox": { "Chance": 0.6, "Severity": "High", "Groups": ["ransack_Mailbox"], "Items": [
+
+    ] },
+    "PlantPot": { "Chance": 0.4, "Severity": "Low", "Groups": ["ransack_PlantPot"], "Items": [
+
+    ] },
+    "Shop_Basket": { "Chance": 0.6, "Severity": "High", "Groups": ["pg_abu8"], "Items": [
+
+    ] },
+    "FlowerTrellis": { "Chance": 0.8, "Severity": "High", "Groups": ["pg_4am4"], "Items": [
+
+    ] },
+    "FirePit": { "Chance": 0.5, "Severity": "Low", "Groups": ["pg_4alv"], "Items": [
+
+    ] },
+    "Haybale": { "Chance": 0.5, "Groups": ["lg_8crl"], "Items": [
+
+    ] },
+    "Woodpile": { "Chance": 0.5, "Severity": "Low", "Groups": ["pg_4alw"], "Items": [
+
+    ] },
+    "CardboardBox": { "Chance": 0.6, "Groups": ["pg_abu5", "pg_abu6"], "Items": [
+
+    ] },
+    "IslandBoxesBarrels": { "Chance": 0.5, "Severity": "High", "Groups": ["pg_hua5"], "Items": [
+
+    ] },
+    "Bones": { "Chance": 0.5, "Severity": "Low", "Groups": ["pg_4alx"], "Items": [
+
+    ] },
+    "LargeVase": { "Chance": 0.3, "Groups": ["pg_hua6"], "Items": [
+
+    ] },
+    "Grave": { "Chance": 0.5, "Severity": "High", "Groups": ["pg_2ukf", "pg_4alx"], "Items": [
+
+    ] },
+    "Chest": { "Chance": 0.8, "Severity": "High", "Groups": ["pg_2ukg"], "Items": [
+
+    ] },
+    "ShippingBin": { "Chance": 0.8, "Severity": "High", "Groups": ["pg_4am2"], "Items": [
+
+    ] },
+    "Keg": { "Chance": 0.25, "Severity": "High", "SeasonalLoot": {
+      "spring": { "Groups": ["pg_4am3"], "Items": [
+
+      ] },
+      "summer": { "Groups": ["pg_4am5"], "Items": [
+
+      ] },
+      "fall": { "Groups": ["pg_4am6"], "Items": [
+
+      ] },
+      "winter": { "Groups": ["pg_4am7"], "Items": [
+
+      ] }
+    } },
+    "Apiary": { "Chance": 0.25, "Severity": "High", "Seasons": ["spring", "summer", "fall"], "SeasonalLoot": {
+      "spring": { "Groups": ["pg_4aly"], "Items": [
+
+      ] },
+      "summer": { "Groups": ["pg_4am8"], "Items": [
+
+      ] },
+      "fall": { "Groups": ["pg_4am9"], "Items": [
+
+      ] }
+    } },
+    "Mill_Bin": { "Chance": 0.5, "Severity": "High", "Seasons": ["spring", "summer", "fall"], "SeasonalLoot": {
+      "spring": { "Groups": ["pg_4am1"], "Items": [
+
+      ] },
+      "summer": { "Groups": ["pg_4am0"], "Items": [
+
+      ] },
+      "fall": { "Groups": ["pg_4alz"], "Items": [
+
+      ] }
+    } }
+  }
+}

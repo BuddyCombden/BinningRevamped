@@ -1,0 +1,43 @@
+{
+ "Size": [
+  20,
+  16
+ ],
+ "Entry": [
+  7,
+  13
+ ],
+ "FurnitureSheet": "TileSheets/furniture_3",
+ "FurnitureColumns": 13,
+ "FurnitureRows": 27,
+ "Statue": [
+  13,
+  3
+ ],
+ "Junimos": [],
+ "Scraper": [
+  4,
+  8
+ ],
+ "Journal": [
+  13,
+  11
+ ],
+ "Tiles": [],
+ "Alcove": [
+  11,
+  0
+ ],
+ "Grabber": [
+  11,
+  4
+ ],
+ "Stats": [
+  15,
+  4
+ ],
+ "ScraperSparkle": [
+  4,
+  7.3125
+ ]
+}

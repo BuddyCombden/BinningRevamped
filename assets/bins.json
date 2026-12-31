@@ -1,0 +1,2641 @@
+{
+ "Jimothy": {
+  "Targets": {
+   "Vanilla": "Town",
+   "Ridgeside": "Custom_Ridgeside_RidgesideVillage",
+   "Sunberry": "Custom_SBV_SunberryVillage",
+   "CapeStardew": "Custom_CapeStardew",
+   "SVE": "Town",
+   "[CP] Additional Farm Cave": null,
+   "Always Raining in the Valley": null,
+   "Berry Woods": null,
+   "Central Station content": "Pathoschild.CentralStation_CentralStation",
+   "Customizable Slime Hutch": null,
+   "Downhill Project": "Town",
+   "Downhill Project NPCs": null,
+   "[CP] Downtown Zuzu": "Custom_DTZ_ZuzuCity1",
+   "East Scarp: Locations": "EastScarp_Village",
+   "East Scarp: NPCs": null,
+   "GI Extra locations - ContentPatcher": null,
+   "Immersive Farm 2 Remastered": null,
+   "Lumisteria Serene Meadow": null,
+   "Lurking in the Dark": null,
+   "MineTreasureFrameworkCP": null,
+   "NightMarketExpansion": null,
+   "Northwestcoast": null,
+   "[CP] River Extension For Crab Pod": null,
+   "Rose and the Alchemist - NPCs for Sunberry Village": null,
+   "[CP] Secret Woods Extra Area": null,
+   "Solarium at the Spa Revisited": null,
+   "Stardew Aquarium [CP]": null,
+   "Sword & Sorcery [CP]": null,
+   "TDIT - Portraits for Vendors": null,
+   "Trolley Expansion": "Town",
+   "Lumisteria - Visit Mount Vapius": "Lumisteria.MtVapius_Hamlet",
+   "[CP] Walk to the Desert Redux": null,
+   "Adventurer's Guild Expanded for 1.6": null,
+   "[CP] Clint Reforged": null,
+   "Fish of Stardew - AztecViper": "Town",
+   "[CP] Garden Village Redux": "Tarniyar.CP.GardenVillage_Main_Shops",
+   "Sunberry NPC - Jonghyuk & Spanner": null,
+   "[CP] Toothless Pet by strawhatwem": "Town",
+   "Red Panda Bazaar": "Custom_RedPandaBazaar",
+   "Eli & Dylan": null,
+   "Sunberry NPC - Lani": null,
+   "Leilani": null,
+   "Ripley": null
+  },
+  "Farms": {
+   "Farm": "Vanilla",
+   "Farm_Combat": "Vanilla",
+   "Farm_Fishing": "Vanilla",
+   "Farm_Foraging": "Vanilla",
+   "Farm_FourCorners": "Vanilla",
+   "Farm_Island": "Vanilla",
+   "Farm_Mining": "Vanilla",
+   "Farm_Ranching": "Vanilla",
+   "Custom_CapeStardew": "CapeStardew",
+   "Custom_CapeStardewBoatShore": "CapeStardew",
+   "Custom_CapeStardewDockCustom": "CapeStardew",
+   "Custom_DTZ_Forest2": "[CP] Downtown Zuzu",
+   "EastScarp_MeadowFarm": "East Scarp: Locations",
+   "Custom_Northwestcoast": "Northwestcoast",
+   "Custom_Ridgeside_SummitFarm": "Ridgeside",
+   "Custom_Ts.SecretWoodsExtraArea3": "[CP] Secret Woods Extra Area",
+   "Custom_Garden": "SVE",
+   "Custom_GrampletonFields_Small": "SVE",
+   "Custom_TownEast": "SVE"
+  },
+  "DefaultRegion": "Vanilla"
+ },
+ "AllowLocations": [
+  "IslandSouthEastCave_pirates",
+  "Sewer",
+  "Custom_Ridgeside_RSVSewers",
+  "Club",
+  "Custom_DTZ_ZuzuCitySewerTunnel",
+  "Pathoschild.CentralStation_CentralStation",
+  "IslandSouthEastCave",
+  "MovieTheater",
+  "AbandonedJojaMart",
+  "WitchSwamp",
+  "buddy.BinningRevamped_DumpsterCave"
+ ],
+ "BlockLocations": [
+  "ExteriorMuseum_Winter",
+  "ExteriorMuseum_Summer",
+  "ExteriorMuseum_Spring",
+  "ExteriorMuseum_Fall",
+  "RSVSpousePatios",
+  "ElliottSea",
+  "Farm_Greenhouse_Dirt",
+  "Farm_Greenhouse_Dirt_FourCorners",
+  "FishingGame",
+  "Forest_FishingDerbySign",
+  "Forest_FishingDerbySign_Revert",
+  "Forest_RaccoonHouse",
+  "Forest_RaccoonStump",
+  "Island_Bridge_Broken",
+  "Island_Bridge_Repaired",
+  "IslandEast",
+  "GiEX_Aquarium",
+  "GiEX_Event_IslandSouthPast",
+  "GiEX_Event_NorthWest",
+  "GiEX_Island_TempleOutside",
+  "GiEX_IslandSW",
+  "GiEX_NorthWest",
+  "Island_N_Trader",
+  "Island_Secret",
+  "IslandShrine",
+  "Mountain_Shortcuts",
+  "spousePatios",
+  "Summit",
+  "Custom_ClintsSpousePatio",
+  "GESpousePatios",
+  "ARVGarage",
+  "BikeBeach",
+  "Fix.Bridge",
+  "Fix.BusStop.Sidewalk",
+  "Fix.BusStop",
+  "Fix.RSVCable",
+  "Fix.Statue",
+  "EastScarp_FairyPool",
+  "EastScarp_GoldenApplePeak",
+  "EastScarp_PirateShip_SeaDate",
+  "EastScarp_PirateShipReef",
+  "EastScarp_Village_Wedding",
+  "EastScarpVillage_PirateShip_Date",
+  "GTCemetery",
+  "SunsetBeach",
+  "SunsetBeach2",
+  "GiEX_Ship",
+  "TenebrousNova.EliDylan.CP_DylanDreamSea",
+  "TenebrousNova.EliDylan.CP_DylanOcean",
+  "TenebrousNova.EliDylan.CP_ESFlashback",
+  "TenebrousNova.EliDylan.CP_FarawayIslet",
+  "TenebrousNova.EliDylan.CP_OldWoods",
+  "SenOceanCG",
+  "EastScarp_DalesDinnerDate",
+  "ESAlbatrossTelescope",
+  "ESLanternRoomDayTime",
+  "Jade_FairyCamping",
+  "FairyPool_JasperDate",
+  "ESZuzuWedding1",
+  "ESZuzuWedding2",
+  "MountEvermore_Landscape",
+  "MtEvermore",
+  "CVParkDog",
+  "Rosa_SunsetPicnic",
+  "DeepMountainsVan",
+  "DeepMountainsAideen",
+  "JonghyukSpousePatio",
+  "SBVSpousePatios",
+  "Custom_SBV_ForestShortcut",
+  "Custom_SBV_MoonWoods",
+  "Custom_SBV_RipleyOrchard",
+  "Custom_SBV_SecretForest1",
+  "Custom_SBV_SecretForest2",
+  "EastScarp_DruidGrove",
+  "VioletMoon",
+  "VioletMoon_Blank",
+  "EastScarp_RiverStage4",
+  "EastScarp_RiverStage3",
+  "EastScarp_RiverStage2",
+  "EastScarp_RiverStage1",
+  "EastScarp_HectorForest",
+  "Custom_Ridgeside_EmberNight",
+  "Custom_Ridgeside_JuneNPC_ResortDate",
+  "Custom_Ridgeside_PrincessVilleDate",
+  "Custom_Ridgeside_Ridge_KennethDate_OFF",
+  "Custom_Ridgeside_Ridge_KennethDate_ON",
+  "Custom_Ridgeside_RidgeForest",
+  "Custom_Ridgeside_RidgePond",
+  "Custom_Ridgeside_RidgeFalls",
+  "Custom_Ridgeside_RidgesideVillage_CookOff",
+  "Custom_Ridgeside_RidgesideVillage_Event",
+  "Custom_Ridgeside_RidgesideVillage_Fashion",
+  "Custom_Ridgeside_RSVCliff_AlissaDate",
+  "Custom_Ridgeside_RSVCliff_FayeDate",
+  "Custom_Ridgeside_RSVCorineDate",
+  "Custom_Ridgeside_RSVEvacuationCenter",
+  "Custom_Ridgeside_RSVSpiritRealm",
+  "Custom_Ridgeside_RSVTheRide",
+  "Custom_Ridgeside_RSVTheRide_static",
+  "Custom_Ridgeside_RSVGathering",
+  "Backwoods_Staircase",
+  "Custom_Countryside_BusStop_Bus",
+  "Custom_Countryside_BusStop_NoBus",
+  "Custom_Countryside_ClaireHouse",
+  "Custom_DinoIsland_South",
+  "Custom_FakeEnchantedGrove",
+  "Custom_ForestWestOld",
+  "Custom_GoGoatRanch",
+  "Custom_GrampletonSuburbsOutskirts",
+  "Custom_JunimoWoods",
+  "Custom_LanceSecretWarp",
+  "Custom_SpriteSpring2",
+  "Custom_SVESummit",
+  "Custom_VictorSummit",
+  "Forest-SewerClean",
+  "Mountain-BridgeFixed",
+  "Town-TrashGone",
+  "Town-DogHouse",
+  "Custom_Ts.SecretWoodsExtraArea2",
+  "Canyon_south",
+  "CC_Yoput_SpousePatio",
+  "Koda_patio",
+  "Sub_enter",
+  "Sub_horizon",
+  "Taro_Entrance",
+  "Turtle_Cove_party",
+  "Turtle_Cove",
+  "Kaho_patio",
+  "Cove_exit",
+  "Custom_PlantResearch",
+  "Custom_LiQingFeng_Spouse_Area",
+  "Custom_ChenXiaoMing_Spouse_Area",
+  "Custom_RedPandaBazaar.ButterflyNight",
+  "Custom_RedPandaBazaar.SpringFair",
+  "Custom_RedPandaBazaar.SpringFair.Year2",
+  "Tarniyar.CP.WalkToDesert_Ghost_Town",
+  "Tarniyar.CP.WalkToDesert_Meadow",
+  "Tarniyar.CP.WalkToDesert_Winding_Road",
+  "Tarniyar.CP.WalkToDesert_Interchange",
+  "Tarniyar.CP.WalkToDesert_Forest_Road",
+  "Lumisteria_MtVapius_TemporaryForestWedding",
+  "Lumisteria.MtVapius_Clearing",
+  "Lumisteria.MtVapius_Cliff",
+  "Lumisteria.MtVapius_ForestJunimoClearing",
+  "Lumisteria.MtVapius_ForestTrailShortcut",
+  "Lumisteria.MtVapius_ForestTrailSinuous",
+  "Lumisteria.MtVapius_ForestTrailLong",
+  "Lumisteria.MtVapius_ForestTrailWoodland",
+  "Lumisteria.MtVapius_ForestTrailPond",
+  "Lumisteria.MtVapius_Orchard",
+  "Lumisteria.MtVapius_ForestCaveMarsh",
+  "Lumisteria.MtVapius_ForestCaveMarshCliffs",
+  "Lumisteria.MtVapius_ForestCaveMoonPond",
+  "Lumisteria.MtVapius_FaycombeMeadow",
+  "Lumisteria.MtVapius_ForestCaveWinterRiftCircle",
+  "Lumisteria.MtVapius_ForestCrystalLake",
+  "Custom_DTZ_PlaneSky",
+  "Custom_DTZ_ZuzuBlockParty",
+  "EastScarpVillage_PirateShip",
+  "Custom_CapeStardewDockCustom",
+  "Custom_SeaCape",
+  "Custom_CapeStardewcabinfixed",
+  "Custom_CapeStardewBoatShore",
+  "EastScarp_KatarynaBackyard"
+ ],
+ "Bins": [
+  {
+   "Id": "Railroad_Spa",
+   "Asset": "Maps/Railroad",
+   "X": 5,
+   "Y": 56,
+   "Tier": "Default",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "NotMods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_park"
+   ]
+  },
+  {
+   "Id": "Railroad_Spa",
+   "Asset": "Maps/Railroad",
+   "X": 5,
+   "Y": 57,
+   "Tier": "Default",
+   "LootRegion": "SVE",
+   "Source": "Revamped",
+   "Style": "Metal",
+   "Mods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_park"
+   ]
+  },
+  {
+   "Id": "Town_Pierre",
+   "Asset": "Maps/Town",
+   "X": 44,
+   "Y": 47,
+   "Tier": "Copper",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "LootGroups": [
+    "loot_park",
+    "loot_grocer",
+    "loot_abigail"
+   ],
+   "TrashGroups": [
+    "trash_park"
+   ]
+  },
+  {
+   "Id": "Mountain_Robins",
+   "Asset": "Maps/Mountain",
+   "X": 20,
+   "Y": 26,
+   "Tier": "Default",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "Style": "Metal",
+   "LootGroups": [
+    "loot_Robin"
+   ],
+   "TrashGroups": [
+    "trash_residential"
+   ]
+  },
+  {
+   "Id": "Mountain_AdventurersGuild",
+   "Asset": "Maps/Mountain",
+   "X": 80,
+   "Y": 9,
+   "Tier": "Default",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "Style": "Metal",
+   "NotMods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_Guild"
+   ],
+   "TrashGroups": [
+    "trash_guild"
+   ]
+  },
+  {
+   "Id": "SVE_Mountain_AdventurersGuild",
+   "Asset": "Maps/Custom_AdventurerSummit",
+   "X": 29,
+   "Y": 14,
+   "Tier": "Iron",
+   "LootRegion": "SVE",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "Mods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_Guild"
+   ],
+   "TrashGroups": [
+    "trash_guild"
+   ]
+  },
+  {
+   "Id": "Forest_Marnie",
+   "Asset": "Maps/Forest",
+   "X": 84,
+   "Y": 16,
+   "Tier": "Copper",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "NotMods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_Ranch",
+    "loot_shane"
+   ],
+   "TrashGroups": [
+    "trash_ranch"
+   ]
+  },
+  {
+   "Id": "Forest_Marnie",
+   "Asset": "Maps/Forest",
+   "X": 87,
+   "Y": 23,
+   "Tier": "Default",
+   "LootRegion": "SVE",
+   "Source": "Revamped",
+   "Style": "Metal",
+   "Mods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_Ranch",
+    "loot_shane"
+   ],
+   "TrashGroups": [
+    "trash_ranch"
+   ]
+  },
+  {
+   "Id": "BusStop",
+   "Asset": "Maps/BusStop",
+   "X": 13,
+   "Y": 12,
+   "Tier": "Default",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "Style": "Metal",
+   "LootGroups": [
+    "loot_railroad"
+   ],
+   "TrashGroups": [
+    "trash_urban"
+   ]
+  },
+  {
+   "Id": "Backwoods_Hidden",
+   "Asset": "Maps/Backwoods",
+   "X": 27,
+   "Y": 27,
+   "Tier": "Copper",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "LootGroups": [
+    "loot_forest"
+   ],
+   "TrashGroups": [
+    "trash_nature"
+   ]
+  },
+  {
+   "Id": "Desert_Sandy",
+   "Asset": "Maps/Desert",
+   "X": 11,
+   "Y": 51,
+   "Tier": "Iron",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "Style": "Metal",
+   "NotMods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_desert"
+   ],
+   "TrashGroups": [
+    "trash_shop"
+   ]
+  },
+  {
+   "Id": "Desert_Sandy",
+   "Asset": "Maps/Desert",
+   "X": 16,
+   "Y": 12,
+   "Tier": "Copper",
+   "LootRegion": "SVE",
+   "Source": "Revamped",
+   "Style": "Metal",
+   "Mods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_desert"
+   ],
+   "TrashGroups": [
+    "trash_shop"
+   ],
+   "Water": [
+    13,
+    12,
+    1
+   ]
+  },
+  {
+   "Id": "Forest_Wizard",
+   "Asset": "Maps/Forest",
+   "X": 3,
+   "Y": 34,
+   "Tier": "Copper",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "LootGroups": [
+    "loot_Wizard"
+   ]
+  },
+  {
+   "Id": "IslandResort",
+   "Asset": "Maps/Island_Resort",
+   "X": 12,
+   "Y": 8,
+   "Tier": "Copper",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "LootGroups": [
+    "loot_island",
+    "loot_restaurant",
+    "loot_resort"
+   ],
+   "TrashGroups": [
+    "trash_reseaurant"
+   ]
+  },
+  {
+   "Id": "vanilla_JojaSign",
+   "Asset": "Maps/Town",
+   "X": 88,
+   "Y": 48,
+   "Tier": "Default",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "Style": "Metal",
+   "NotMods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_joja"
+   ],
+   "TrashGroups": [
+    "trash_shop"
+   ]
+  },
+  {
+   "Id": "Town_JojaBack",
+   "Asset": "Maps/Town",
+   "X": 102,
+   "Y": 45,
+   "Tier": "Copper",
+   "LootRegion": "SVE",
+   "Source": "Revamped",
+   "Style": "Metal",
+   "Mods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_joja"
+   ],
+   "TrashGroups": [
+    "trash_shop"
+   ]
+  },
+  {
+   "Id": "IslandN_FieldResearchStation",
+   "Asset": "Maps/Island_N",
+   "X": 49,
+   "Y": 48,
+   "Tier": "Iron",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "LootGroups": [
+    "loot_island",
+    "loot_fieldresearch"
+   ]
+  },
+  {
+   "Id": "IslandSouthEastCave",
+   "Asset": "Maps/IslandSouthEastCave",
+   "X": 18,
+   "Y": 21,
+   "Tier": "Gold",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "LootGroups": [
+    "loot_island",
+    "loot_pirates"
+   ],
+   "TrashGroups": [
+    "trash_shore"
+   ]
+  },
+  {
+   "Id": "Woods",
+   "Asset": "Maps/Woods",
+   "X": 39,
+   "Y": 24,
+   "Tier": "Gold",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "NotMods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_forest"
+   ],
+   "TrashGroups": [
+    "trash_nature"
+   ]
+  },
+  {
+   "Id": "Woods",
+   "Asset": "Maps/Woods",
+   "X": 12,
+   "Y": 15,
+   "Tier": "Iron",
+   "LootRegion": "SVE",
+   "Source": "Revamped",
+   "Style": "Metal",
+   "Mods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_forest"
+   ],
+   "TrashGroups": [
+    "trash_nature"
+   ]
+  },
+  {
+   "Id": "Club",
+   "Asset": "Maps/Club",
+   "X": 17,
+   "Y": 4,
+   "Tier": "Gold",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "Style": "Metal",
+   "NotMods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_club"
+   ]
+  },
+  {
+   "Id": "Club",
+   "Asset": "Maps/Club",
+   "X": 18,
+   "Y": 5,
+   "Tier": "Prismatic",
+   "LootRegion": "SVE",
+   "Source": "Revamped",
+   "Style": "Metal",
+   "Mods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_club"
+   ]
+  },
+  {
+   "Id": "Forest_HatMouse",
+   "Asset": "Maps/Forest",
+   "X": 31,
+   "Y": 95,
+   "Tier": "Gold",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "LootGroups": [
+    "loot_forest",
+    "loot_hatmerchant"
+   ],
+   "TrashGroups": [
+    "trash_nature"
+   ]
+  },
+  {
+   "Id": "MovieTheater",
+   "Asset": "Maps/MovieTheater",
+   "X": 19,
+   "Y": 7,
+   "Tier": "Iridium",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "Style": "Metal",
+   "LootGroups": [
+    "loot_MovieTheater"
+   ],
+   "TrashGroups": [
+    "trash_consumption"
+   ]
+  },
+  {
+   "Id": "Railroad_SummitPath",
+   "Asset": "Maps/Railroad",
+   "X": 53,
+   "Y": 22,
+   "Tier": "Prismatic",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "NotMods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_mine",
+    "loot_summit"
+   ],
+   "TrashGroups": [
+    "trash_mine"
+   ]
+  },
+  {
+   "Id": "Railroad_SummitPath",
+   "Asset": "Maps/Railroad",
+   "X": 49,
+   "Y": 15,
+   "Tier": "Prismatic",
+   "LootRegion": "SVE",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "Mods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_mine",
+    "loot_summit"
+   ],
+   "TrashGroups": [
+    "trash_mine"
+   ]
+  },
+  {
+   "Id": "Town_Hospital",
+   "Asset": "Maps/Town",
+   "X": 32,
+   "Y": 56,
+   "Tier": "Default",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "Style": "Metal",
+   "LootGroups": [
+    "loot_clinic"
+   ]
+  },
+  {
+   "Id": "vanilla_Pam",
+   "Asset": "Maps/Town",
+   "X": 70,
+   "Y": 69,
+   "Tier": "Default",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "Style": "Metal",
+   "LootGroups": [
+    "loot_house",
+    "loot_penny"
+   ],
+   "TrashGroups": [
+    "trash_residential"
+   ]
+  },
+  {
+   "Id": "Town_CommunityCenter",
+   "Asset": "Maps/Town",
+   "X": 59,
+   "Y": 20,
+   "Tier": "Default",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "NotMods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_park"
+   ]
+  },
+  {
+   "Id": "Town_Playground",
+   "Asset": "Maps/Town",
+   "X": 11,
+   "Y": 15,
+   "Tier": "Copper",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "LootGroups": [
+    "loot_park"
+   ]
+  },
+  {
+   "Id": "Beach_FishShop",
+   "Asset": "Maps/Beach",
+   "X": 40,
+   "Y": 34,
+   "Tier": "Default",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "Style": "Metal",
+   "LootGroups": [
+    "loot_fishshop"
+   ],
+   "Water": [
+    40,
+    33,
+    5
+   ]
+  },
+  {
+   "Id": "Beach_Elliott",
+   "Asset": "Maps/Beach",
+   "X": 51,
+   "Y": 10,
+   "Tier": "Default",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "NotMods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_house",
+    "loot_elliot"
+   ],
+   "TrashGroups": [
+    "trash_residential"
+   ],
+   "Water": [
+    57,
+    10,
+    5
+   ]
+  },
+  {
+   "Id": "Beach_EastPier",
+   "Asset": "Maps/Beach",
+   "X": 85,
+   "Y": 38,
+   "Tier": "Copper",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "LootGroups": [
+    "loot_shore"
+   ],
+   "TrashGroups": [
+    "trash_shore"
+   ],
+   "Water": [
+    85,
+    37,
+    5
+   ]
+  },
+  {
+   "Id": "Mountain_Quarry",
+   "Asset": "Maps/Mountain",
+   "X": 119,
+   "Y": 11,
+   "Tier": "Copper",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "LootGroups": [
+    "loot_mine"
+   ],
+   "TrashGroups": [
+    "trash_mine"
+   ]
+  },
+  {
+   "Id": "Forest_Leah",
+   "Asset": "Maps/Forest",
+   "X": 109,
+   "Y": 33,
+   "Tier": "Default",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "NotMods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_house",
+    "loot_forest",
+    "loot_leah"
+   ],
+   "TrashGroups": [
+    "trash_residential",
+    "trash_nature"
+   ]
+  },
+  {
+   "Id": "Railroad_Station",
+   "Asset": "Maps/Railroad",
+   "X": 44,
+   "Y": 40,
+   "Tier": "Default",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "NotMods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_railroad"
+   ],
+   "TrashGroups": [
+    "trash_urban"
+   ]
+  },
+  {
+   "Id": "Desert_SVE_BusStop",
+   "Asset": "Maps/Desert",
+   "X": 29,
+   "Y": 23,
+   "Tier": "Copper",
+   "LootRegion": "SVE",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "Mods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_desert"
+   ],
+   "TrashGroups": [
+    "trash_urban"
+   ]
+  },
+  {
+   "Id": "Town_CommunityCenterSVE",
+   "Asset": "Maps/Town",
+   "X": 48,
+   "Y": 21,
+   "Tier": "Default",
+   "LootRegion": "SVE",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "Mods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_park"
+   ]
+  },
+  {
+   "Id": "Highlands_Outpost",
+   "Asset": "Maps/Custom_Highlands",
+   "X": 126,
+   "Y": 121,
+   "Tier": "Copper",
+   "LootRegion": "SVE",
+   "Source": "Revamped",
+   "Style": "Metal",
+   "Mods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "TrashGroups": [
+    "trash_guild"
+   ]
+  },
+  {
+   "Id": "Ridge_NinjaHouse",
+   "Asset": "Maps/Custom_Ridgeside_Ridge",
+   "X": 86,
+   "Y": 20,
+   "Tier": "Copper",
+   "LootRegion": "Ridgeside",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "Mods": [
+    "Rafseazz.RSVCP"
+   ],
+   "LootGroups": [
+    "loot_Guild"
+   ],
+   "TrashGroups": [
+    "trash_guild"
+   ],
+   "Water": [
+    86,
+    19,
+    3
+   ]
+  },
+  {
+   "Id": "SunburyVillage_PinkHouse",
+   "Asset": "Maps/Custom_SBV_SunberryVillage",
+   "X": 7,
+   "Y": 42,
+   "Tier": "Default",
+   "LootRegion": "Sunberry",
+   "Source": "Revamped",
+   "Style": "Metal",
+   "Mods": [
+    "skellady.SBVCP"
+   ],
+   "LootGroups": [
+    "loot_railroad"
+   ],
+   "TrashGroups": [
+    "trash_urban"
+   ]
+  },
+  {
+   "Id": "SunberryVillage_Hangout",
+   "Asset": "Maps/Custom_SBV_SunberryVillage",
+   "X": 64,
+   "Y": 77,
+   "Tier": "Copper",
+   "LootRegion": "Sunberry",
+   "Source": "Revamped",
+   "Style": "Metal",
+   "Mods": [
+    "skellady.SBVCP"
+   ],
+   "LootGroups": [
+    "loot_park"
+   ],
+   "TrashGroups": [
+    "trash_park"
+   ]
+  },
+  {
+   "Id": "EastScarp_Lighthouse",
+   "Asset": "Maps/EastScarp_Village",
+   "X": 76,
+   "Y": 128,
+   "Tier": "Default",
+   "LootRegion": "East Scarp: Locations",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "Mods": [
+    "Lemurkat.EastScarp"
+   ],
+   "LootGroups": [
+    "loot_shore"
+   ],
+   "TrashGroups": [
+    "trash_shore"
+   ]
+  },
+  {
+   "Id": "EastScarp_ZuzuBarb_JojaMetroMart",
+   "Asset": "Maps/EastScarp_ZuzuBurb",
+   "X": 60,
+   "Y": 14,
+   "Tier": "Default",
+   "LootRegion": "East Scarp: Locations",
+   "Source": "Revamped",
+   "Style": "Metal",
+   "Mods": [
+    "Lemurkat.EastScarp"
+   ],
+   "LootGroups": [
+    "loot_joja"
+   ],
+   "TrashGroups": [
+    "trash_consumption"
+   ]
+  },
+  {
+   "Id": "JodiAndKent",
+   "Asset": "Maps/Town",
+   "X": 13,
+   "Y": 86,
+   "Override": true,
+   "Tier": "Default",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "NotMods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_house",
+    "loot_jodi"
+   ],
+   "TrashGroups": [
+    "trash_residential"
+   ]
+  },
+  {
+   "Id": "EmilyAndHaley",
+   "Asset": "Maps/Town",
+   "X": 19,
+   "Y": 89,
+   "Override": true,
+   "Tier": "Default",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "NotMods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_house",
+    "loot_haley_emily"
+   ],
+   "TrashGroups": [
+    "trash_residential"
+   ]
+  },
+  {
+   "Id": "Mayor",
+   "Asset": "Maps/Town",
+   "X": 56,
+   "Y": 85,
+   "Override": true,
+   "Tier": "Default",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "Style": "Metal",
+   "NotMods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_house"
+   ],
+   "TrashGroups": [
+    "trash_residential"
+   ]
+  },
+  {
+   "Id": "Museum",
+   "Asset": "Maps/Town",
+   "X": 108,
+   "Y": 91,
+   "Override": true,
+   "Tier": "Default",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "NotMods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_museum"
+   ]
+  },
+  {
+   "Id": "Blacksmith",
+   "Asset": "Maps/Town",
+   "X": 97,
+   "Y": 80,
+   "Override": true,
+   "Tier": "Default",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "NotMods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_blacksmith"
+   ]
+  },
+  {
+   "Id": "Saloon",
+   "Asset": "Maps/Town",
+   "X": 47,
+   "Y": 70,
+   "Override": true,
+   "Tier": "Default",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "NotMods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_restaurant"
+   ],
+   "TrashGroups": [
+    "trash_reseaurant"
+   ]
+  },
+  {
+   "Id": "Evelyn",
+   "Asset": "Maps/Town",
+   "X": 52,
+   "Y": 63,
+   "Override": true,
+   "Tier": "Default",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "NotMods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_house",
+    "loot_alex"
+   ],
+   "TrashGroups": [
+    "trash_residential"
+   ]
+  },
+  {
+   "Id": "JojaMart",
+   "Asset": "Maps/Town",
+   "X": 110,
+   "Y": 56,
+   "Override": true,
+   "Tier": "Default",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "NotMods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_joja"
+   ],
+   "TrashGroups": [
+    "trash_shop"
+   ]
+  },
+  {
+   "Id": "vanilla_Custom_BlueMoonVineyard_26_4",
+   "Asset": "Maps/Custom_BlueMoonVineyard",
+   "X": 26,
+   "Y": 4,
+   "Removed": true,
+   "Mods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ]
+  },
+  {
+   "Id": "Sophia",
+   "Asset": "Maps/Custom_BlueMoonVineyard",
+   "X": 22,
+   "Y": 46,
+   "Override": true,
+   "Tier": "Iridium",
+   "LootRegion": "SVE",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "Mods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_sophia"
+   ]
+  },
+  {
+   "Id": "Elliott",
+   "Asset": "Maps/Beach",
+   "X": 46,
+   "Y": 7,
+   "Removed": true,
+   "Mods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ]
+  },
+  {
+   "Id": "Willy",
+   "Asset": "Maps/Beach",
+   "X": 28,
+   "Y": 30,
+   "Removed": true,
+   "Mods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ]
+  },
+  {
+   "Id": "Andy",
+   "Asset": "Maps/Forest",
+   "X": 56,
+   "Y": 70,
+   "Override": true,
+   "Tier": "Default",
+   "LootRegion": "SVE",
+   "Source": "Revamped",
+   "Mods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_andy"
+   ],
+   "Pool": "None",
+   "TrashGroups": [
+    "trash_andy"
+   ]
+  },
+  {
+   "Id": "Robin",
+   "Asset": "Maps/Mountain",
+   "X": 9,
+   "Y": 21,
+   "Removed": true,
+   "Mods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ]
+  },
+  {
+   "Id": "JojaMart",
+   "Asset": "Maps/Town",
+   "X": 101,
+   "Y": 47,
+   "Removed": true,
+   "Mods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ]
+  },
+  {
+   "Id": "Pierre",
+   "Asset": "Maps/Town",
+   "X": 46,
+   "Y": 51,
+   "Removed": true,
+   "Mods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ]
+  },
+  {
+   "Id": "SaloonHidden",
+   "Asset": "Maps/Town",
+   "X": 42,
+   "Y": 66,
+   "Removed": true,
+   "Mods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ]
+  },
+  {
+   "Id": "BlacksmithHidden",
+   "Asset": "Maps/Town",
+   "X": 92,
+   "Y": 77,
+   "Override": true,
+   "Tier": "Iron",
+   "LootRegion": "SVE",
+   "Source": "Revamped",
+   "Mods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_blacksmith"
+   ]
+  },
+  {
+   "Id": "Lemurkat.EastScarp_ToriNora",
+   "Asset": "Maps/EastScarp_Village",
+   "X": 13,
+   "Y": 62,
+   "Override": true,
+   "Tier": "Copper",
+   "LootRegion": "East Scarp: Locations",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "LootGroups": [
+    "loot_house"
+   ]
+  },
+  {
+   "Id": "Lemurkat.EastScarp_Zuzu",
+   "Asset": "Maps/EastScarp_ZuzuBurb",
+   "X": 8,
+   "Y": 12,
+   "Override": true,
+   "Tier": "Default",
+   "LootRegion": "East Scarp: Locations",
+   "Source": "Revamped",
+   "LootGroups": [
+    "loot_park"
+   ],
+   "TrashGroups": [
+    "trash_park"
+   ]
+  },
+  {
+   "Id": "Rafseazz.RSVCP_OddJobs",
+   "Asset": "Maps/Custom_Ridgeside_RidgesideVillage",
+   "X": 136,
+   "Y": 19,
+   "Override": true,
+   "Tier": "Default",
+   "LootRegion": "Ridgeside",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "Mods": [
+    "Rafseazz.RSVCP"
+   ],
+   "LootGroups": [
+    "loot_Robin"
+   ]
+  },
+  {
+   "Id": "Rafseazz.RSVCP_BloomingHillFarm",
+   "Asset": "Maps/Custom_Ridgeside_RidgesideVillage",
+   "X": 44,
+   "Y": 32,
+   "Override": true,
+   "Tier": "Copper",
+   "LootRegion": "Ridgeside",
+   "Source": "Revamped",
+   "Mods": [
+    "Rafseazz.RSVCP"
+   ],
+   "LootGroups": [
+    "loot_farm"
+   ]
+  },
+  {
+   "Id": "Rafseazz.RSVCP_Yojeong",
+   "Asset": "Maps/Custom_Ridgeside_RidgesideVillage",
+   "X": 104,
+   "Y": 63,
+   "Override": true,
+   "Tier": "Default",
+   "LootRegion": "Ridgeside",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "Mods": [
+    "Rafseazz.RSVCP"
+   ]
+  },
+  {
+   "Id": "Rafseazz.RSVCP_Rivera",
+   "Asset": "Maps/Custom_Ridgeside_RidgesideVillage",
+   "X": 80,
+   "Y": 71,
+   "Override": true,
+   "Tier": "Copper",
+   "LootRegion": "Ridgeside",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "Mods": [
+    "Rafseazz.RSVCP"
+   ]
+  },
+  {
+   "Id": "Rafseazz.RSVCP_Nightingale",
+   "Asset": "Maps/Custom_Ridgeside_RidgesideVillage",
+   "X": 24,
+   "Y": 96,
+   "Override": true,
+   "Tier": "Iron",
+   "LootRegion": "Ridgeside",
+   "Source": "Revamped",
+   "Style": "Metal",
+   "Mods": [
+    "Rafseazz.RSVCP"
+   ]
+  },
+  {
+   "Id": "Rafseazz.RSVCP_WaterResearch",
+   "Asset": "Maps/Custom_Ridgeside_RidgesideVillage",
+   "X": 104,
+   "Y": 110,
+   "Override": true,
+   "Tier": "Radioactive",
+   "LootRegion": "Ridgeside",
+   "Source": "Revamped",
+   "Mods": [
+    "Rafseazz.RSVCP"
+   ],
+   "LootGroups": [
+    "loot_fishshop"
+   ],
+   "Water": [
+    104,
+    107,
+    5
+   ]
+  },
+  {
+   "Id": "Rafseazz.RSVCP_Electricians",
+   "Asset": "Maps/Custom_Ridgeside_RSVCliff",
+   "X": 48,
+   "Y": 34,
+   "Override": true,
+   "Tier": "Default",
+   "LootRegion": "Ridgeside",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "Mods": [
+    "Rafseazz.RSVCP"
+   ],
+   "LootGroups": [
+    "loot_Robin"
+   ]
+  },
+  {
+   "Id": "skellady.SBVCP_MiyoungTrash",
+   "Asset": "Maps/Custom_SBV_SunberryVillage",
+   "X": 88,
+   "Y": 11,
+   "Override": true,
+   "Tier": "Default",
+   "LootRegion": "Sunberry",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "Mods": [
+    "skellady.SBVCP"
+   ]
+  },
+  {
+   "Id": "skellady.SBVCP_AriMarketTrash",
+   "Asset": "Maps/Custom_SBV_SunberryVillage",
+   "X": 80,
+   "Y": 46,
+   "Override": true,
+   "Tier": "Default",
+   "LootRegion": "Sunberry",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "Mods": [
+    "skellady.SBVCP"
+   ],
+   "LootGroups": [
+    "loot_grocer"
+   ]
+  },
+  {
+   "Id": "Scarlett5",
+   "Asset": "Maps/Custom_GrampletonSuburbs",
+   "X": 17,
+   "Y": 13,
+   "Override": true,
+   "Tier": "Default",
+   "LootRegion": "SVE",
+   "Source": "Revamped",
+   "Mods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_house"
+   ],
+   "Water": [
+    15,
+    13,
+    2
+   ]
+  },
+  {
+   "Id": "Scarlett1",
+   "Asset": "Maps/Custom_GrampletonSuburbs",
+   "X": 21,
+   "Y": 14,
+   "Removed": true,
+   "Mods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ]
+  },
+  {
+   "Id": "Desert_Vista",
+   "Asset": "Maps/Desert",
+   "X": 42,
+   "Y": 54,
+   "Tier": "Copper",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "NotMods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_desert"
+   ]
+  },
+  {
+   "Id": "Island_N_IslandStore",
+   "Asset": "Maps/Island_N",
+   "X": 29,
+   "Y": 73,
+   "Tier": "Default",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "LootGroups": [
+    "loot_island"
+   ]
+  },
+  {
+   "Id": "IslandSouthEastCave_pirates",
+   "Asset": "Maps/IslandSouthEastCave_pirates",
+   "X": 18,
+   "Y": 21,
+   "Tier": "Gold",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "LootGroups": [
+    "loot_island",
+    "loot_pirates"
+   ]
+  },
+  {
+   "Id": "Sewer",
+   "Asset": "Maps/Sewer",
+   "X": 20,
+   "Y": 11,
+   "Tier": "Radioactive",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "Style": "Metal",
+   "Water": [
+    11,
+    11,
+    3
+   ]
+  },
+  {
+   "Id": "Custom_CapeBusStop",
+   "Asset": "Maps/Custom_CapeBusStop",
+   "X": 35,
+   "Y": 21,
+   "Tier": "Default",
+   "LootRegion": "CapeStardew",
+   "Source": "Revamped",
+   "Style": "Metal",
+   "LootGroups": [
+    "loot_railroad"
+   ]
+  },
+  {
+   "Id": "EastScarp_DeepMountains",
+   "Asset": "Maps/EastScarp_DeepMountains",
+   "X": 25,
+   "Y": 26,
+   "Tier": "Default",
+   "LootRegion": "East Scarp: Locations",
+   "Source": "Revamped",
+   "Style": "Wood"
+  },
+  {
+   "Id": "EastScarp_Orchard",
+   "Asset": "Maps/EastScarp_Orchard",
+   "X": 21,
+   "Y": 32,
+   "Tier": "Default",
+   "LootRegion": "East Scarp: Locations",
+   "Source": "Revamped",
+   "Style": "Wood"
+  },
+  {
+   "Id": "EastScarp_ZuzuBurb_ThriftShop",
+   "Asset": "Maps/EastScarp_ZuzuBurb",
+   "X": 49,
+   "Y": 14,
+   "Tier": "Default",
+   "LootRegion": "East Scarp: Locations",
+   "Source": "Revamped",
+   "Style": "Metal",
+   "LootGroups": [
+    "loot_house"
+   ],
+   "TrashGroups": [
+    "trash_shop"
+   ]
+  },
+  {
+   "Id": "EastScarp_Village_EastBeach",
+   "Asset": "Maps/EastScarp_Village",
+   "X": 85,
+   "Y": 93,
+   "Tier": "Default",
+   "LootRegion": "East Scarp: Locations",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "LootGroups": [
+    "loot_shore"
+   ]
+  },
+  {
+   "Id": "EastScarp_MtEvermore",
+   "Asset": "Maps/EastScarp_MtEvermore",
+   "X": 46,
+   "Y": 22,
+   "Tier": "Iridium",
+   "LootRegion": "East Scarp: Locations",
+   "Source": "Revamped",
+   "Style": "Wood"
+  },
+  {
+   "Id": "SunburyVillage_SerenityInn",
+   "Asset": "Maps/Custom_SBV_SunberryVillage",
+   "X": 83,
+   "Y": 29,
+   "Tier": "Iridium",
+   "LootRegion": "Sunberry",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "LootGroups": [
+    "loot_restaurant"
+   ]
+  },
+  {
+   "Id": "SunberryForest_Alchemist",
+   "Asset": "Maps/Custom_SBV_SunberryForest",
+   "X": 53,
+   "Y": 27,
+   "Tier": "Default",
+   "LootRegion": "Sunberry",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "LootGroups": [
+    "loot_Wizard"
+   ],
+   "TrashGroups": [
+    "trash_residential"
+   ]
+  },
+  {
+   "Id": "SunberryForest_CabinFarm",
+   "Asset": "Maps/Custom_SBV_SunberryForest",
+   "X": 27,
+   "Y": 14,
+   "Tier": "Default",
+   "LootRegion": "Sunberry",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "LootGroups": [
+    "loot_farm"
+   ],
+   "Pool": "None",
+   "TrashGroups": [
+    "trash_farm"
+   ]
+  },
+  {
+   "Id": "Ridgeside_Ridge_Dock",
+   "Asset": "Maps/Custom_Ridgeside_Ridge",
+   "X": 18,
+   "Y": 26,
+   "Tier": "Default",
+   "LootRegion": "Ridgeside",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "LootGroups": [
+    "loot_fishshop"
+   ]
+  },
+  {
+   "Id": "Ridgeside_CableCarBottom",
+   "Asset": "Maps/Custom_Ridgeside_RSVCableCar",
+   "X": 14,
+   "Y": 10,
+   "Tier": "Default",
+   "LootRegion": "Ridgeside",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "LootGroups": [
+    "loot_railroad"
+   ]
+  },
+  {
+   "Id": "Ridgeside_Sewers",
+   "Asset": "Maps/Custom_Ridgeside_RSVSewers",
+   "X": 47,
+   "Y": 22,
+   "Tier": "Radioactive",
+   "LootRegion": "Ridgeside",
+   "Source": "Revamped",
+   "Style": "Metal",
+   "Water": [
+    47,
+    21,
+    2
+   ]
+  },
+  {
+   "Id": "SVE_Beach_Elliot",
+   "Asset": "Maps/Beach",
+   "X": 45,
+   "Y": 10,
+   "Tier": "Default",
+   "LootRegion": "SVE",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "Mods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_house",
+    "loot_elliot"
+   ]
+  },
+  {
+   "Id": "Custom_GrampletonSuburbsTrainStation",
+   "Asset": "Maps/Custom_GrampletonSuburbsTrainStation",
+   "X": 44,
+   "Y": 14,
+   "Tier": "Default",
+   "LootRegion": "SVE",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "LootGroups": [
+    "loot_railroad"
+   ],
+   "Pool": "None",
+   "TrashGroups": [
+    "trash_nature",
+    "trash_consumption"
+   ]
+  },
+  {
+   "Id": "Custom_WoodsCompat",
+   "Asset": "Maps/Custom_WoodsCompat",
+   "X": 39,
+   "Y": 24,
+   "Tier": "Gold",
+   "LootRegion": "SVE",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "LootGroups": [
+    "loot_forest"
+   ]
+  },
+  {
+   "Id": "TownTheaterCC",
+   "Asset": "Maps/Town-TheaterCC",
+   "X": 57,
+   "Y": 20,
+   "Tier": "Default",
+   "LootRegion": "SVE",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "Mods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ]
+  },
+  {
+   "Id": "TownTheater",
+   "Asset": "Maps/Town-Theater",
+   "X": 100,
+   "Y": 51,
+   "Tier": "Default",
+   "LootRegion": "SVE",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "Mods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ]
+  },
+  {
+   "Id": "Town_JojaSign",
+   "Asset": "Maps/Town",
+   "X": 89,
+   "Y": 50,
+   "Tier": "Default",
+   "LootRegion": "SVE",
+   "Source": "Revamped",
+   "Style": "Metal",
+   "Mods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_joja"
+   ]
+  },
+  {
+   "Id": "DTZ.DowntownZuzuCP_MiscOasis",
+   "Asset": "Maps/Custom_DTZ_ZuzuCityOasis1",
+   "X": 9,
+   "Y": 10,
+   "Override": true,
+   "Tier": "Iron",
+   "LootRegion": "[CP] Downtown Zuzu",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "Water": [
+    9,
+    12,
+    5
+   ]
+  },
+  {
+   "Id": "vanilla_Custom_DTZ_ZuzuCity1@[CP] Downtown Zuzu_52_15",
+   "Asset": "Maps/Custom_DTZ_ZuzuCity1",
+   "X": 52,
+   "Y": 15,
+   "Removed": true
+  },
+  {
+   "Id": "vanilla_Custom_DTZ_ZuzuCity1@[CP] Downtown Zuzu_52_19",
+   "Asset": "Maps/Custom_DTZ_ZuzuCity1",
+   "X": 52,
+   "Y": 19,
+   "Removed": true
+  },
+  {
+   "Id": "DTZ.DowntownZuzuCP_Club",
+   "Asset": "Maps/Custom_DTZ_CrossNorth",
+   "X": 35,
+   "Y": 55,
+   "Override": true,
+   "Tier": "Iron",
+   "LootRegion": "[CP] Downtown Zuzu",
+   "Source": "Revamped",
+   "LootGroups": [
+    "loot_club"
+   ]
+  },
+  {
+   "Id": "MiscEast2",
+   "Asset": "Maps/Custom_DTZ_CrossEast",
+   "X": 53,
+   "Y": 16,
+   "Removed": true
+  },
+  {
+   "Id": "DTZ.DowntownZuzuCP_Bakery",
+   "Asset": "Maps/Custom_DTZ_CrossEast",
+   "X": 22,
+   "Y": 18,
+   "Override": true,
+   "Tier": "Copper",
+   "LootRegion": "[CP] Downtown Zuzu",
+   "Source": "Revamped",
+   "LootGroups": [
+    "loot_restaurant"
+   ]
+  },
+  {
+   "Id": "DTZ.DowntownZuzuCP_Joja2",
+   "Asset": "Maps/Custom_DTZ_ZuzuCityCrossroads1",
+   "X": 2,
+   "Y": 16,
+   "Override": true,
+   "Tier": "Default",
+   "LootRegion": "[CP] Downtown Zuzu",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "LootGroups": [
+    "loot_joja"
+   ]
+  },
+  {
+   "Id": "DTZ.DowntownZuzuCP_Club1",
+   "Asset": "Maps/Custom_DTZ_ZuzuCityCrossroads1",
+   "X": 40,
+   "Y": 20,
+   "Removed": true
+  },
+  {
+   "Id": "DTZ.DowntownZuzuCP_Club2",
+   "Asset": "Maps/Custom_DTZ_ZuzuCityCrossroads1",
+   "X": 60,
+   "Y": 20,
+   "Removed": true
+  },
+  {
+   "Id": "DTZ.DowntownZuzuCP_MiscCrossroads",
+   "Asset": "Maps/Custom_DTZ_ZuzuCityCrossroads1",
+   "X": 40,
+   "Y": 25,
+   "Removed": true
+  },
+  {
+   "Id": "DTZ.DowntownZuzuCP_MiscForest",
+   "Asset": "Maps/Custom_DTZ_Forest2",
+   "X": 37,
+   "Y": 83,
+   "Override": true,
+   "Tier": "Default",
+   "LootRegion": "[CP] Downtown Zuzu",
+   "Source": "Revamped",
+   "Style": "Metal"
+  },
+  {
+   "Id": "vanilla_Custom_DTZ_ZuzuCityFreeway1@[CP] Downtown Zuzu_14_5",
+   "Asset": "Maps/Custom_DTZ_ZuzuCityFreeway1",
+   "X": 14,
+   "Y": 5,
+   "Override": true,
+   "Tier": "Copper",
+   "LootRegion": "[CP] Downtown Zuzu",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "LootGroups": [
+    "loot_forest"
+   ],
+   "TrashGroups": [
+    "trash_nature"
+   ]
+  },
+  {
+   "Id": "DTZ.DowntownZuzuCP_Misc",
+   "Asset": "Maps/Custom_DTZ_UniversityExterior",
+   "X": 13,
+   "Y": 28,
+   "Override": true,
+   "Tier": "Default",
+   "LootRegion": "[CP] Downtown Zuzu",
+   "Source": "Revamped",
+   "Style": "Metal"
+  },
+  {
+   "Id": "DTZ.DowntownZuzuCP_MiscWaterway1",
+   "Asset": "Maps/Custom_DTZ_Waterway",
+   "X": 42,
+   "Y": 30,
+   "Override": true,
+   "Tier": "Copper",
+   "LootRegion": "[CP] Downtown Zuzu",
+   "Source": "Revamped"
+  },
+  {
+   "Id": "DTZ.DowntownZuzuCP_MiscWaterway2",
+   "Asset": "Maps/Custom_DTZ_Waterway",
+   "X": 12,
+   "Y": 49,
+   "Removed": true
+  },
+  {
+   "Id": "DTZ.DowntownZuzuCP_JojaStation",
+   "Asset": "Maps/Custom_DTZ_GasStation",
+   "X": 23,
+   "Y": 24,
+   "Removed": true
+  },
+  {
+   "Id": "CC_CreosoteCan",
+   "Asset": "Maps/Canyon_final",
+   "X": 20,
+   "Y": 4,
+   "Override": true,
+   "Tier": "Gold",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "LootGroups": [
+    "loot_desert"
+   ],
+   "Water": [
+    19,
+    4,
+    5
+   ]
+  },
+  {
+   "Id": "Lumisteria.MtVapius_Inn01",
+   "Asset": "Maps/Lumisteria.MtVapius_Hamlet",
+   "X": 44,
+   "Y": 60,
+   "Override": true,
+   "Tier": "Copper",
+   "LootRegion": "Lumisteria - Visit Mount Vapius",
+   "Source": "Revamped",
+   "LootGroups": [
+    "loot_restaurant"
+   ]
+  },
+  {
+   "Id": "Tarniyar.CP.GardenVillage_Trash_Florist",
+   "Asset": "Maps/Tarniyar.CP.GardenVillage_Main_Shops",
+   "X": 12,
+   "Y": 14,
+   "Override": true,
+   "Tier": "Default",
+   "LootRegion": "[CP] Garden Village Redux",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "LootGroups": [
+    "loot_farm"
+   ],
+   "TrashGroups": [
+    "trash_nature"
+   ]
+  },
+  {
+   "Id": "Tarniyar.CP.GardenVillage_Trash_Diner",
+   "Asset": "Maps/Tarniyar.CP.GardenVillage_Main_Shops",
+   "X": 22,
+   "Y": 14,
+   "Override": true,
+   "Tier": "Copper",
+   "LootRegion": "[CP] Garden Village Redux",
+   "Source": "Revamped",
+   "LootGroups": [
+    "loot_restaurant"
+   ],
+   "TrashGroups": [
+    "trash_reseaurant"
+   ]
+  },
+  {
+   "Id": "Tarniyar.CP.GardenVillage_Trash_Bakery",
+   "Asset": "Maps/Tarniyar.CP.GardenVillage_Main_Shops",
+   "X": 32,
+   "Y": 14,
+   "Removed": true
+  },
+  {
+   "Id": "Tarniyar.CP.GardenVillage_Trash_Clothier",
+   "Asset": "Maps/Tarniyar.CP.GardenVillage_Main_Shops",
+   "X": 42,
+   "Y": 14,
+   "Removed": true
+  },
+  {
+   "Id": "Tarniyar.CP.GardenVillage_Trash_Artisanry",
+   "Asset": "Maps/Tarniyar.CP.GardenVillage_Main_Shops",
+   "X": 52,
+   "Y": 14,
+   "Removed": true
+  },
+  {
+   "Id": "MirrorLake.67.33",
+   "Asset": "Maps/Custom_MirrorLake",
+   "X": 67,
+   "Y": 33,
+   "Override": true,
+   "Tier": "Iron",
+   "LootRegion": "Red Panda Bazaar",
+   "Source": "Revamped",
+   "Style": "Metal"
+  },
+  {
+   "Id": "MirrorLake.67.34",
+   "Asset": "Maps/Custom_MirrorLake",
+   "X": 67,
+   "Y": 34,
+   "Override": true,
+   "Tier": "Default",
+   "LootRegion": "Red Panda Bazaar",
+   "Source": "Revamped",
+   "Style": "Wood"
+  },
+  {
+   "Id": "MirrorLake.37.36",
+   "Asset": "Maps/Custom_MirrorLake",
+   "X": 37,
+   "Y": 36,
+   "Override": true,
+   "Tier": "Default",
+   "LootRegion": "Red Panda Bazaar",
+   "Source": "Revamped",
+   "Style": "Wood"
+  },
+  {
+   "Id": "RedPandaBazaar.28.27",
+   "Asset": "Maps/Custom_RedPandaBazaar",
+   "X": 28,
+   "Y": 27,
+   "Override": true,
+   "Tier": "Default",
+   "LootRegion": "Red Panda Bazaar",
+   "Source": "Revamped",
+   "Style": "Metal"
+  },
+  {
+   "Id": "RedPandaBazaar.23.28",
+   "Asset": "Maps/Custom_RedPandaBazaar",
+   "X": 23,
+   "Y": 28,
+   "Override": true,
+   "Tier": "Gold",
+   "LootRegion": "Red Panda Bazaar",
+   "Source": "Revamped",
+   "Style": "Metal"
+  },
+  {
+   "Id": "RedPandaBazaar.23.29",
+   "Asset": "Maps/Custom_RedPandaBazaar",
+   "X": 23,
+   "Y": 29,
+   "Override": true,
+   "Tier": "Copper",
+   "LootRegion": "Red Panda Bazaar",
+   "Source": "Revamped"
+  },
+  {
+   "Id": "RedPandaBazaar.23.31",
+   "Asset": "Maps/Custom_RedPandaBazaar",
+   "X": 23,
+   "Y": 31,
+   "Removed": true
+  },
+  {
+   "Id": "RedPandaBazaar.27.31",
+   "Asset": "Maps/Custom_RedPandaBazaar",
+   "X": 27,
+   "Y": 31,
+   "Removed": true
+  },
+  {
+   "Id": "RedPandaBazaar.28.31",
+   "Asset": "Maps/Custom_RedPandaBazaar",
+   "X": 28,
+   "Y": 31,
+   "Removed": true
+  },
+  {
+   "Id": "RedPandaBazaar.14.40",
+   "Asset": "Maps/Custom_RedPandaBazaar",
+   "X": 14,
+   "Y": 40,
+   "Removed": true
+  },
+  {
+   "Id": "FOS_Beach1",
+   "Asset": "Maps/FOS_Beach1",
+   "X": 89,
+   "Y": 10,
+   "Tier": "Default",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "Style": "Wood"
+  },
+  {
+   "Id": "GardenVillage_Artisanry",
+   "Asset": "Maps/Tarniyar.CP.GardenVillage_Main_Shops",
+   "X": 52,
+   "Y": 13,
+   "Tier": "Iridium",
+   "LootRegion": "[CP] Garden Village Redux",
+   "Source": "Revamped",
+   "Style": "Wood"
+  },
+  {
+   "Id": "GardenVillage_BusStop",
+   "Asset": "Maps/Tarniyar.CP.GardenVillage_Main_Shops",
+   "X": 34,
+   "Y": 14,
+   "Tier": "Default",
+   "LootRegion": "[CP] Garden Village Redux",
+   "Source": "Revamped",
+   "Style": "Metal",
+   "LootGroups": [
+    "loot_railroad"
+   ],
+   "TrashGroups": [
+    "trash_urban"
+   ]
+  },
+  {
+   "Id": "Cove_Kaho",
+   "Asset": "Maps/Cove_Kaho",
+   "X": 19,
+   "Y": 9,
+   "Tier": "Default",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "Water": [
+    18,
+    11,
+    5
+   ]
+  },
+  {
+   "Id": "RedPandaBazaar_TrashCorner",
+   "Asset": "Maps/Custom_RedPandaBazaar",
+   "X": 28,
+   "Y": 30,
+   "Tier": "Default",
+   "LootRegion": "Red Panda Bazaar",
+   "Source": "Revamped",
+   "Style": "Metal"
+  },
+  {
+   "Id": "Custom_RedPandaBazaar_CouponShop",
+   "Asset": "Maps/Custom_RedPandaBazaar",
+   "X": 59,
+   "Y": 53,
+   "Tier": "Copper",
+   "LootRegion": "Red Panda Bazaar",
+   "Source": "Revamped",
+   "Style": "Metal"
+  },
+  {
+   "Id": "RedPandaBazaar_MapleBridge_Joja",
+   "Asset": "Maps/Custom_MapleBridge",
+   "X": 24,
+   "Y": 23,
+   "Tier": "Iridium",
+   "LootRegion": "Red Panda Bazaar",
+   "Source": "Revamped",
+   "Style": "Metal",
+   "LootGroups": [
+    "loot_joja"
+   ]
+  },
+  {
+   "Id": "RedPandaBazaar_MapleBridge_Bank",
+   "Asset": "Maps/Custom_MapleBridge",
+   "X": 53,
+   "Y": 23,
+   "Tier": "Default",
+   "LootRegion": "Red Panda Bazaar",
+   "Source": "Revamped",
+   "Style": "Metal"
+  },
+  {
+   "Id": "LumisteriaMtVapius_Faycombe",
+   "Asset": "Maps/Lumisteria.MtVapius_Faycombe",
+   "X": 8,
+   "Y": 12,
+   "Tier": "Default",
+   "LootRegion": "Lumisteria - Visit Mount Vapius",
+   "Source": "Revamped",
+   "Style": "Wood"
+  },
+  {
+   "Id": "LumisteriaMtVapius_FaycombeOrchard",
+   "Asset": "Maps/Lumisteria.MtVapius_FaycombeOrchard",
+   "X": 13,
+   "Y": 9,
+   "Tier": "Default",
+   "LootRegion": "Lumisteria - Visit Mount Vapius",
+   "Source": "Revamped",
+   "Style": "Metal"
+  },
+  {
+   "Id": "LumisteriaMtVapius_Hamlet_Bench",
+   "Asset": "Maps/Lumisteria.MtVapius_Hamlet",
+   "X": 70,
+   "Y": 62,
+   "Tier": "Default",
+   "LootRegion": "Lumisteria - Visit Mount Vapius",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "LootGroups": [
+    "loot_park"
+   ],
+   "TrashGroups": [
+    "trash_park"
+   ]
+  },
+  {
+   "Id": "LumisteriaMtVapius_NaturalReserve",
+   "Asset": "Maps/Lumisteria.MtVapius_NaturalReserve",
+   "X": 8,
+   "Y": 20,
+   "Tier": "Default",
+   "LootRegion": "Lumisteria - Visit Mount Vapius",
+   "Source": "Revamped",
+   "Style": "Wood"
+  },
+  {
+   "Id": "LumisteriaMtVapius_TrainStation",
+   "Asset": "Maps/Lumisteria.MtVapius_TrainStation",
+   "X": 12,
+   "Y": 15,
+   "Tier": "Default",
+   "LootRegion": "Lumisteria - Visit Mount Vapius",
+   "Source": "Revamped",
+   "Style": "Wood"
+  },
+  {
+   "Id": "Custom_DTZ_Waterway",
+   "Asset": "Maps/Custom_DTZ_Waterway",
+   "X": 38,
+   "Y": 49,
+   "Tier": "Default",
+   "LootRegion": "[CP] Downtown Zuzu",
+   "Source": "Revamped",
+   "Style": "Metal",
+   "Water": [
+    38,
+    47,
+    3
+   ]
+  },
+  {
+   "Id": "Custom_DTZ_UniversityExterior",
+   "Asset": "Maps/Custom_DTZ_UniversityExterior",
+   "X": 47,
+   "Y": 44,
+   "Tier": "Default",
+   "LootRegion": "[CP] Downtown Zuzu",
+   "Source": "Revamped",
+   "Style": "Metal"
+  },
+  {
+   "Id": "Custom_DTZ_ZuzuCity1_Pizzeria2",
+   "Asset": "Maps/Custom_DTZ_ZuzuCity1",
+   "X": 5,
+   "Y": 21,
+   "Tier": "Copper",
+   "LootRegion": "[CP] Downtown Zuzu",
+   "Source": "Revamped",
+   "Style": "Metal",
+   "LootGroups": [
+    "loot_restaurant"
+   ]
+  },
+  {
+   "Id": "Custom_DTZ_ZuzuCityCrossroads",
+   "Asset": "Maps/Custom_DTZ_ZuzuCityCrossroads1",
+   "X": 41,
+   "Y": 33,
+   "Tier": "Default",
+   "LootRegion": "[CP] Downtown Zuzu",
+   "Source": "Revamped",
+   "Style": "Metal"
+  },
+  {
+   "Id": "Custom_DTZ_ZuzuCityCrossroads_Club",
+   "Asset": "Maps/Custom_DTZ_ZuzuCityCrossroads1",
+   "X": 55,
+   "Y": 20,
+   "Tier": "Gold",
+   "LootRegion": "[CP] Downtown Zuzu",
+   "Source": "Revamped",
+   "Style": "Metal",
+   "LootGroups": [
+    "loot_club"
+   ]
+  },
+  {
+   "Id": "Custom_DTZ_ZuzuCityCrossroads_JojaHQ",
+   "Asset": "Maps/Custom_DTZ_ZuzuCityCrossroads1",
+   "X": 14,
+   "Y": 20,
+   "Tier": "Default",
+   "LootRegion": "[CP] Downtown Zuzu",
+   "Source": "Revamped",
+   "Style": "Metal",
+   "LootGroups": [
+    "loot_joja"
+   ]
+  },
+  {
+   "Id": "Custom_DTZ_ZuzuCitySewerTunnel",
+   "Asset": "Maps/Custom_DTZ_ZuzuCitySewerTunnel",
+   "X": 42,
+   "Y": 59,
+   "Tier": "Radioactive",
+   "LootRegion": "[CP] Downtown Zuzu",
+   "Source": "Revamped",
+   "Style": "Metal"
+  },
+  {
+   "Id": "Custom_DTZ_GasStation_Sidewalk",
+   "Asset": "Maps/Custom_DTZ_GasStation",
+   "X": 12,
+   "Y": 25,
+   "Tier": "Default",
+   "LootRegion": "[CP] Downtown Zuzu",
+   "Source": "Revamped",
+   "Style": "Metal"
+  },
+  {
+   "Id": "Custom_DTZ_GasStation_AbandonedHouse",
+   "Asset": "Maps/Custom_DTZ_GasStation",
+   "X": 52,
+   "Y": 4,
+   "Tier": "Default",
+   "LootRegion": "[CP] Downtown Zuzu",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "LootGroups": [
+    "loot_house"
+   ]
+  },
+  {
+   "Id": "Custom_DTZ_GasStation",
+   "Asset": "Maps/Custom_DTZ_GasStation",
+   "X": 23,
+   "Y": 10,
+   "Tier": "Iridium",
+   "LootRegion": "[CP] Downtown Zuzu",
+   "Source": "Revamped",
+   "Style": "Metal",
+   "LootGroups": [
+    "loot_joja"
+   ]
+  },
+  {
+   "Id": "Custom_DTZ_Encampment",
+   "Asset": "Maps/Custom_DTZ_Forest2",
+   "X": 80,
+   "Y": 5,
+   "Tier": "Prismatic",
+   "LootRegion": "[CP] Downtown Zuzu",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "LootGroups": [
+    "loot_house",
+    "loot_forest"
+   ],
+   "Pool": "None",
+   "TrashGroups": [
+    "trash_residential"
+   ]
+  },
+  {
+   "Id": "Custom_DTZ_CrossNorth_AbandonedStore",
+   "Asset": "Maps/Custom_DTZ_CrossNorth",
+   "X": 86,
+   "Y": 25,
+   "Tier": "Default",
+   "LootRegion": "[CP] Downtown Zuzu",
+   "Source": "Revamped",
+   "Style": "Metal"
+  },
+  {
+   "Id": "Custom_DTZ_CrossEast_BackLot",
+   "Asset": "Maps/Custom_DTZ_CrossEast",
+   "X": 61,
+   "Y": 23,
+   "Tier": "Default",
+   "LootRegion": "[CP] Downtown Zuzu",
+   "Source": "Revamped",
+   "Style": "Metal",
+   "LootGroups": [
+    "loot_Robin"
+   ]
+  },
+  {
+   "Id": "Custom_GrampletonSuburbs_Neighbour",
+   "Asset": "Maps/Custom_GrampletonSuburbs",
+   "X": 56,
+   "Y": 29,
+   "Tier": "Copper",
+   "LootRegion": "SVE",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "LootGroups": [
+    "loot_house"
+   ]
+  },
+  {
+   "Id": "CapeStardewBoatShore_Tip",
+   "Asset": "Maps/Custom_CapeStardew",
+   "X": 69,
+   "Y": 81,
+   "Tier": "Gold",
+   "LootRegion": "CapeStardew",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "Water": [
+    71,
+    79,
+    5
+   ]
+  },
+  {
+   "Id": "CapeStardewBoatShore_House",
+   "Asset": "Maps/Custom_CapeStardew",
+   "X": 39,
+   "Y": 13,
+   "Tier": "Default",
+   "LootRegion": "CapeStardew",
+   "Source": "Revamped",
+   "Style": "Metal",
+   "LootGroups": [
+    "loot_house"
+   ],
+   "Pool": "None",
+   "TrashGroups": [
+    "trash_residential"
+   ]
+  },
+  {
+   "Id": "Pathoschild.CentralStation_FoodCourt",
+   "Asset": "Maps/Pathoschild.CentralStation",
+   "X": 21,
+   "Y": 22,
+   "Override": true,
+   "Tier": "Default",
+   "LootRegion": "Central Station content",
+   "Source": "Revamped",
+   "LootGroups": [
+    "loot_restaurant"
+   ],
+   "TrashGroups": [
+    "trash_reseaurant"
+   ]
+  },
+  {
+   "Id": "Pathoschild.CentralStation_GiftShop",
+   "Asset": "Maps/Pathoschild.CentralStation",
+   "X": 71,
+   "Y": 16,
+   "Override": true,
+   "Tier": "Default",
+   "LootRegion": "Central Station content",
+   "Source": "Revamped",
+   "TrashGroups": [
+    "trash_shop"
+   ]
+  },
+  {
+   "Id": "Zuzu_Resort_South",
+   "Asset": "Maps/Custom_DTZ_ResortSouth",
+   "X": 34,
+   "Y": 17,
+   "Tier": "Copper",
+   "LootRegion": "[CP] Downtown Zuzu",
+   "Source": "Revamped",
+   "Style": "Wood"
+  },
+  {
+   "Id": "Zuzu_Resort_Central",
+   "Asset": "Maps/Custom_DTZ_ResortCentral",
+   "X": 23,
+   "Y": 15,
+   "Tier": "Default",
+   "LootRegion": "[CP] Downtown Zuzu",
+   "Source": "Revamped",
+   "Style": "Metal"
+  },
+  {
+   "Id": "Desert_BusStop",
+   "Asset": "Maps/Desert",
+   "X": 30,
+   "Y": 23,
+   "Tier": "Copper",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "NotMods": [
+    "FlashShifter.StardewValleyExpandedCP"
+   ],
+   "LootGroups": [
+    "loot_desert"
+   ],
+   "TrashGroups": [
+    "trash_desolate",
+    "trash_consumption"
+   ]
+  },
+  {
+   "Id": "WitchSwamp",
+   "Asset": "Maps/WitchSwamp",
+   "X": 22,
+   "Y": 21,
+   "Tier": "Radioactive",
+   "LootRegion": "Vanilla",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "LootGroups": [
+    "loot_Wizard"
+   ],
+   "TrashGroups": [
+    "trash_nature"
+   ],
+   "Water": [
+    24,
+    21,
+    5
+   ]
+  },
+  {
+   "Id": "BinningRevamped_CaveHiddenTrash1",
+   "Asset": "Maps/buddy.BinningRevamped_DumpsterCave",
+   "X": 10,
+   "Y": 7,
+   "Tier": "Iron",
+   "LootRegion": "Binning Revamped",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "LootGroups": [
+    "loot_junimo"
+   ]
+  },
+  {
+   "Id": "BinningRevamped_CaveHiddenTrash2",
+   "Asset": "Maps/buddy.BinningRevamped_DumpsterCave",
+   "X": 16,
+   "Y": 8,
+   "Tier": "Radioactive",
+   "LootRegion": "Binning Revamped",
+   "Source": "Revamped",
+   "Style": "Wood",
+   "LootGroups": [
+    "loot_junimo"
+   ]
+  }
+ ]
+}

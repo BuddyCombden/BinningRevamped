@@ -1,0 +1,23 @@
+{
+  "Name": "Binning Revamped",
+  "Author": "BuddyMods",
+  "Version": "0.30.2",
+  "Description": "A rebuilt Binning skill: tiered multi-item trash cans that fill over the day, garbage day, line-of-sight detection, a reworked profession tree and Walk of Life prestige. Built on Binning Skill by drbirbdev, with thanks.",
+  "UniqueID": "buddy.BinningRevamped",
+  "EntryDll": "BinningRevamped.dll",
+  "MinimumApiVersion": "4.1.0",
+  "MinimumGameVersion": "1.6.9",
+  "UpdateKeys": [],
+  "Dependencies": [
+    { "UniqueID": "spacechase0.SpaceCore", "MinimumVersion": "1.26.0" },
+    { "UniqueID": "spacechase0.GenericModConfigMenu", "IsRequired": false },
+    { "UniqueID": "DaLion.Professions", "IsRequired": false },
+    { "UniqueID": "FlashShifter.StardewValleyExpandedCP", "IsRequired": false },
+    { "UniqueID": "Rafseazz.RSVCP", "IsRequired": false },
+    { "UniqueID": "skellady.SBVCP", "IsRequired": false },
+    { "UniqueID": "Lemurkat.EastScarp", "IsRequired": false },
+    { "UniqueID": "dreamygloom.CapeStardewCode", "IsRequired": false },
+    { "UniqueID": "kirbysteaks.JimothyAnimal", "IsRequired": false },
+    { "UniqueID": "DazUki.UIInfoSuite2Alt", "IsRequired": false }
+  ]
+}

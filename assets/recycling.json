@@ -1,0 +1,300 @@
+{
+  // Recycling Machine outputs for this mod's trash items (GI-014). Written by the Binning Revamped editor.
+  // Chance is the absolute percentage for that row; rows in an item must add up to 100.
+  // Mod: the row only exists when that mod is installed; otherwise its chance moves to the row named in ElseTo.
+  "PlasticBag": [
+    { "Id": "Fiber", "Item": "(O)771", "Chance": 50, "Min": 1, "Max": 3 },
+    { "Id": "MixedSeeds_1", "Item": "(O)168", "Chance": 2.7273, "Min": 1, "Max": 2 },
+    { "Id": "MixedSeeds_2", "Item": "(O)172", "Chance": 2.7273, "Min": 1, "Max": 2 },
+    { "Id": "MixedSeeds_3", "Item": "(O){{ModId}}_Wrapper", "Chance": 2.7273, "Min": 1, "Max": 2 },
+    { "Id": "MixedSeeds_4", "Item": "(O){{ModId}}_SixPackRings", "Chance": 2.7273, "Min": 1, "Max": 2 },
+    { "Id": "MixedSeeds_5", "Item": "(O)171", "Chance": 2.7273, "Min": 1, "Max": 2 },
+    { "Id": "MixedSeeds_6", "Item": "(O)170", "Chance": 2.7273, "Min": 1, "Max": 2 },
+    { "Id": "MixedSeeds_7", "Item": "(O){{ModId}}_BlueBottle", "Chance": 2.7273, "Min": 1, "Max": 2 },
+    { "Id": "MixedSeeds_8", "Item": "(O){{ModId}}_GreenBottle", "Chance": 2.7273, "Min": 1, "Max": 2 },
+    { "Id": "MixedSeeds_9", "Item": "(O){{ModId}}_MessyShirt", "Chance": 2.7273, "Min": 1, "Max": 2 },
+    { "Id": "MixedSeeds_10", "Item": "(O){{ModId}}_MessyShorts", "Chance": 2.7273, "Min": 1, "Max": 2 },
+    { "Id": "MixedSeeds_11", "Item": "(O){{ModId}}_AluminumCan", "Chance": 2.7273, "Min": 1, "Max": 2 },
+    { "Id": "Coal", "Item": "(O)382", "Chance": 20, "Min": 1, "Max": 2 }
+  ],
+  "Tire": [
+    { "Id": "Coal_1", "Item": "(O)382", "Chance": 44.5, "Min": 2, "Max": 4 },
+    { "Id": "Coal_2", "Item": "(O)92", "Chance": 44.5, "Min": 2, "Max": 4 },
+    { "Id": "Output4", "Item": "(O)112", "Chance": 5.5 },
+    { "Id": "IronOre", "Item": "(O)380", "Chance": 5, "Min": 1, "Max": 2 },
+    { "Id": "Output4", "Item": "Rubber Boots", "Chance": 0.5 }
+  ],
+  "BlueBottle": [
+    { "Id": "GlassShards_1", "Item": "(O)118", "Chance": 40.75 },
+    { "Id": "GlassShards_2", "Item": "(O)338", "Chance": 40.75 },
+    { "Id": "Seaweed", "Item": "(O)152", "Chance": 10 },
+    { "Id": "AlgaeSoup_1", "Item": "FLAVORED_ITEM Wine (O)258", "Chance": 2.5 },
+    { "Id": "AlgaeSoup_2", "Item": "(O){{ModId}}_ConcentratedCola", "Chance": 2.5 },
+    { "Id": "SeaJelly", "Item": "(O)SeaJelly", "Chance": 3 },
+    { "Id": "HasteElixir", "Item": "(O)FlashShifter.StardewValleyExpandedCP_Haste_Elixir", "Chance": 0.5, "Mod": "FlashShifter.StardewValleyExpandedCP", "ElseTo": "Refined Quartz & Glass Shards" }
+  ],
+  "GreenBottle": [
+    { "Id": "GlassShards_1", "Item": "(O)118", "Chance": 38.25 },
+    { "Id": "GlassShards_2", "Item": "(O)338", "Chance": 38.25 },
+    { "Id": "GreenAlgae_1", "Item": "(O)153", "Chance": 7.5 },
+    { "Id": "GreenAlgae_2", "Item": "(O)152", "Chance": 7.5 },
+    { "Id": "AlgaeSoup_1", "Item": "(O)456", "Chance": 2.5 },
+    { "Id": "AlgaeSoup_2", "Item": "FLAVORED_ITEM Wine (O)90", "Chance": 2.5 },
+    { "Id": "RiverJelly", "Item": "(O)RiverJelly", "Chance": 3 },
+    { "Id": "ArmorElixir", "Item": "(O)FlashShifter.StardewValleyExpandedCP_Armor_Elixir", "Chance": 0.5, "Mod": "FlashShifter.StardewValleyExpandedCP", "ElseTo": "Refined Quartz & Glass Shards" }
+  ],
+  "MessyShirt": [
+    { "Id": "Fiber", "Item": "(O)771", "Chance": 65, "Min": 3, "Max": 5 },
+    { "Id": "Cloth", "Item": "(O)428", "Chance": 20 },
+    { "Id": "Button", "Item": "(O)FlashShifter.StardewValleyExpandedCP_Faded_Button", "Chance": 12.5, "Mod": "FlashShifter.StardewValleyExpandedCP", "ElseTo": "Fiber" },
+    { "Id": "Shirt", "Item": "RANDOM_ITEMS (S)", "Chance": 2.5 }
+  ],
+  "MessyShorts": [
+    { "Id": "Fiber", "Item": "(O)771", "Chance": 65, "Min": 2, "Max": 4 },
+    { "Id": "Cloth", "Item": "(O)428", "Chance": 20 },
+    { "Id": "Button", "Item": "(O)FlashShifter.StardewValleyExpandedCP_Old_Coin", "Chance": 12.5, "Mod": "FlashShifter.StardewValleyExpandedCP", "ElseTo": "Cloth" },
+    { "Id": "Pants", "Item": "RANDOM_ITEMS (P)", "Chance": 2.5 }
+  ],
+  "AluminumCan": [
+    { "Id": "IronOre", "Item": "(O)380", "Chance": 60 },
+    { "Id": "Output5", "Item": "(O)380", "Chance": 17, "Min": 2, "Max": 2 },
+    { "Id": "Output6_1", "Item": "(O)685", "Chance": 4.5, "Min": 2, "Max": 3 },
+    { "Id": "Output6_2", "Item": "(O)DeluxeBait", "Chance": 4.5, "Min": 2, "Max": 3 },
+    { "Id": "JojaCola", "Item": "(O)167", "Chance": 8 },
+    { "Id": "Output6_1", "Item": "(O)DeluxeBait", "Chance": 1.5, "Min": 1, "Max": 2 },
+    { "Id": "Output6_2", "Item": "(O)774", "Chance": 1.5, "Min": 1, "Max": 2 },
+    { "Id": "Output4", "Item": "(O)335", "Chance": 3 }
+  ],
+  "Wrapper": [
+    { "Id": "Fiber", "Item": "(O)771", "Chance": 70, "Min": 1, "Max": 2 },
+    { "Id": "Output4_1", "Item": "(O)382", "Chance": 7.5, "Min": 1, "Max": 2 },
+    { "Id": "Output4_2", "Item": "(O)685", "Chance": 7.5, "Min": 1, "Max": 2 },
+    { "Id": "Trash", "Item": "(O)168", "Chance": 10 },
+    { "Id": "FieldSnack_1", "Item": "(O)403", "Chance": 1.6667 },
+    { "Id": "FieldSnack_2", "Item": "(O)245", "Chance": 1.6667 },
+    { "Id": "FieldSnack_3", "Item": "(O)FlashShifter.StardewValleyExpandedCP_Seed_Cookie", "Chance": 1.6667 }
+  ],
+  "SixPackRings": [
+    { "Id": "Fiber", "Item": "(O)771", "Chance": 50, "Min": 2, "Max": 4 },
+    { "Id": "Coal", "Item": "(O)382", "Chance": 25, "Min": 1, "Max": 2 },
+    { "Id": "Bait", "Item": "(O)685", "Chance": 15, "Min": 2, "Max": 3 },
+    { "Id": "Output4", "Item": "(O)167", "Chance": 7, "Min": 1, "Max": 2 },
+    { "Id": "Output5", "Item": "(O){{ModId}}_DilutedCola", "Chance": 3 }
+  ],
+  "(O)747": [
+    { "Id": "Fiber", "Item": "(O)771", "Chance": 64.5, "Min": 2, "Max": 3 },
+    { "Id": "MixedSeeds", "Item": "(O)770", "Chance": 20 },
+    { "Id": "Output5_1", "Item": "(O)390", "Chance": 3.3333, "Min": 1, "Max": 2 },
+    { "Id": "Output5_2", "Item": "(O)388", "Chance": 3.3333, "Min": 1, "Max": 2 },
+    { "Id": "Output5_3", "Item": "(O)330", "Chance": 3.3333, "Min": 1, "Max": 2 },
+    { "Id": "BasicFertilizer_1", "Item": "(O)368", "Chance": 1.6667 },
+    { "Id": "BasicFertilizer_2", "Item": "(O)370", "Chance": 1.6667 },
+    { "Id": "BasicFertilizer_3", "Item": "(O)465", "Chance": 1.6667 },
+    { "Id": "AncientSeeds", "Item": "(O)114", "Chance": 0.5 }
+  ],
+  "(O)748": [
+    { "Id": "Fiber", "Item": "(O)771", "Chance": 64.5, "Min": 2, "Max": 3 },
+    { "Id": "MixedSeeds", "Item": "(O)MixedFlowerSeeds", "Chance": 20 },
+    { "Id": "Output5_1", "Item": "(O)390", "Chance": 3.3333, "Min": 1, "Max": 2 },
+    { "Id": "Output5_2", "Item": "(O)388", "Chance": 3.3333, "Min": 1, "Max": 2 },
+    { "Id": "Output5_3", "Item": "(O)330", "Chance": 3.3333, "Min": 1, "Max": 2 },
+    { "Id": "BasicFertilizer_1", "Item": "(O)368", "Chance": 1.6667 },
+    { "Id": "BasicFertilizer_2", "Item": "(O)370", "Chance": 1.6667 },
+    { "Id": "BasicFertilizer_3", "Item": "(O)465", "Chance": 1.6667 },
+    { "Id": "AncientSeeds", "Item": "(O)114", "Chance": 0.5 }
+  ],
+  "(O)101": [
+    { "Id": "Output", "Item": "(O)390", "Chance": 85, "Min": 2, "Max": 4 },
+    { "Id": "Output2", "Item": "(O)570", "Chance": 10 },
+    { "Id": "Output3_1", "Item": "(O)553", "Chance": 2.5 },
+    { "Id": "Output3_2", "Item": "(O)539", "Chance": 2.5 }
+  ],
+  "(O)100": [
+    { "Id": "Output", "Item": "(O)330", "Chance": 75, "Min": 2, "Max": 4 },
+    { "Id": "Output3", "Item": "(O)574", "Chance": 20, "Min": 1, "Max": 2 },
+    { "Id": "Output2", "Item": "(O)568", "Chance": 5 }
+  ],
+  "(O)103": [
+    { "Id": "Output", "Item": "(O)771", "Chance": 80, "Min": 2, "Max": 4 },
+    { "Id": "Output3", "Item": "(O)FlashShifter.StardewValleyExpandedCP_Faded_Button", "Chance": 15, "Min": 1, "Max": 2, "Mod": "FlashShifter.StardewValleyExpandedCP", "ElseTo": "Fiber" },
+    { "Id": "Output2", "Item": "(O)428", "Chance": 5 }
+  ],
+  "(O)104": [
+    { "Id": "Output", "Item": "(O)384", "Chance": 65, "Min": 2, "Max": 4 },
+    { "Id": "Output2", "Item": "(O)62", "Chance": 30 },
+    { "Id": "Output3", "Item": "(O)336", "Chance": 5 }
+  ],
+  "(O)105": [
+    { "Id": "Output", "Item": "(O)388", "Chance": 95, "Min": 2, "Max": 4 },
+    { "Id": "Output2", "Item": "(O)709", "Chance": 5, "Min": 1, "Max": 2 }
+  ],
+  "(O)106": [
+    { "Id": "Output", "Item": "(O)388", "Chance": 40, "Min": 1, "Max": 3 },
+    { "Id": "Output2", "Item": "(O)771", "Chance": 40, "Min": 2, "Max": 6 },
+    { "Id": "Output3", "Item": "(O)428", "Chance": 20 }
+  ],
+  "(O)108": [
+    { "Id": "Output4", "Item": "(O)390", "Chance": 67, "Min": 5, "Max": 10 },
+    { "Id": "Output3", "Item": "(O)378", "Chance": 25, "Min": 4, "Max": 6 },
+    { "Id": "Output4_1", "Item": "(O)570", "Chance": 2.5, "Min": 1, "Max": 2 },
+    { "Id": "Output4_2", "Item": "(O)539", "Chance": 2.5, "Min": 1, "Max": 2 },
+    { "Id": "Output", "Item": "(O)528", "Chance": 3 }
+  ],
+  "(O)109": [
+    { "Id": "Output3", "Item": "(O)380", "Chance": 75, "Min": 3, "Max": 5 },
+    { "Id": "Output", "Item": "(O)709", "Chance": 20, "Min": 1, "Max": 2 },
+    { "Id": "Output2", "Item": "(O)335", "Chance": 5 }
+  ],
+  "(O)110": [
+    { "Id": "Output2", "Item": "(O)380", "Chance": 70, "Min": 1, "Max": 2 },
+    { "Id": "Output3", "Item": "(O)378", "Chance": 25, "Min": 1, "Max": 2 },
+    { "Id": "Output", "Item": "(O)335", "Chance": 5 }
+  ],
+  "(O)111": [
+    { "Id": "Output2", "Item": "(O)378", "Chance": 95, "Min": 2, "Max": 3 },
+    { "Id": "Output3", "Item": "(O)334", "Chance": 5 }
+  ],
+  "(O)112": [
+    { "Id": "Output2", "Item": "(O)378", "Chance": 95, "Min": 2, "Max": 3 },
+    { "Id": "Output", "Item": "(O)334", "Chance": 5 }
+  ],
+  "(O)113": [
+    { "Id": "Output3", "Item": "(O)771", "Chance": 80 },
+    { "Id": "Output", "Item": "(O)334", "Chance": 10 },
+    { "Id": "Output2", "Item": "(O)428", "Chance": 10 }
+  ],
+  "(O)115": [
+    { "Id": "Output", "Item": "(O)388", "Chance": 60, "Min": 3, "Max": 5 },
+    { "Id": "Output3", "Item": "(O)390", "Chance": 30, "Min": 2, "Max": 2 },
+    { "Id": "Output2", "Item": "(O)709", "Chance": 10, "Min": 1, "Max": 2 }
+  ],
+  "(O)116": [
+    { "Id": "Output", "Item": "(O)390", "Chance": 65, "Min": 2, "Max": 3 },
+    { "Id": "Output2", "Item": "(O)685", "Chance": 25, "Min": 2, "Max": 3 },
+    { "Id": "Output3", "Item": "(O)DeluxeBait", "Chance": 5, "Min": 1, "Max": 2 },
+    { "Id": "Output4_1", "Item": "(O)774", "Chance": 1.6667, "Min": 1, "Max": 2 },
+    { "Id": "Output4_2", "Item": "(O)908", "Chance": 1.6667, "Min": 1, "Max": 2 },
+    { "Id": "Output4_3", "Item": "(O)ChallengeBait", "Chance": 1.6667, "Min": 1, "Max": 2 }
+  ],
+  "(O)117": [
+    { "Id": "Output2", "Item": "(O)380", "Chance": 50, "Min": 3, "Max": 5 },
+    { "Id": "Output", "Item": "(O)335", "Chance": 30 },
+    { "Id": "Output3", "Item": "(O)685", "Chance": 10, "Min": 2, "Max": 4 },
+    { "Id": "Output4", "Item": "(O)DeluxeBait", "Chance": 5, "Min": 1, "Max": 2 },
+    { "Id": "Output5_1", "Item": "(O)908", "Chance": 1.6667, "Min": 1, "Max": 2 },
+    { "Id": "Output5_2", "Item": "(O)774", "Chance": 1.6667, "Min": 1, "Max": 2 },
+    { "Id": "Output5_3", "Item": "(O)ChallengeBait", "Chance": 1.6667, "Min": 1, "Max": 2 }
+  ],
+  "(O)118": [
+    { "Id": "Output", "Item": "(O)338", "Chance": 35 },
+    { "Id": "Output2", "Item": "(O)390", "Chance": 65, "Min": 2, "Max": 2 }
+  ],
+  "(O)119": [
+    { "Id": "Output", "Item": "(O)881", "Chance": 80, "Min": 2, "Max": 5 },
+    { "Id": "Output2_1", "Item": "(O)583", "Chance": 4 },
+    { "Id": "Output2_2", "Item": "(O)579", "Chance": 4 },
+    { "Id": "Output2_3", "Item": "(O)581", "Chance": 4 },
+    { "Id": "Output2_4", "Item": "(O)580", "Chance": 4 },
+    { "Id": "Output2_5", "Item": "(O)826", "Chance": 4 }
+  ],
+  "(O)120": [
+    { "Id": "Output", "Item": "(O)390", "Chance": 85, "Min": 2, "Max": 4 },
+    { "Id": "Output2", "Item": "(O)570", "Chance": 10 },
+    { "Id": "Output3_1", "Item": "(O)539", "Chance": 2.5 },
+    { "Id": "Output3_2", "Item": "(O)553", "Chance": 2.5 }
+  ],
+  "(O)121": [
+    { "Id": "Output2", "Item": "(O)378", "Chance": 60, "Min": 4, "Max": 8 },
+    { "Id": "Output", "Item": "(O)334", "Chance": 25 },
+    { "Id": "Output3", "Item": "(O)334", "Chance": 15, "Min": 2, "Max": 2 }
+  ],
+  "(O)122": [
+    { "Id": "Output2", "Item": "(O)380", "Chance": 53, "Min": 4, "Max": 8 },
+    { "Id": "Output", "Item": "(O)335", "Chance": 25 },
+    { "Id": "Output4", "Item": "(O)335", "Chance": 15, "Min": 2, "Max": 2 },
+    { "Id": "Output3", "Item": "(O)787", "Chance": 5 },
+    { "Id": "Output5", "Item": "(O)72", "Chance": 2 }
+  ],
+  "(O)123": [
+    { "Id": "Output", "Item": "(O)388", "Chance": 80, "Min": 3, "Max": 6 },
+    { "Id": "Output2", "Item": "(O)428", "Chance": 20 }
+  ],
+  "(O)124": [
+    { "Id": "Output2", "Item": "(O)384", "Chance": 50, "Min": 4, "Max": 8 },
+    { "Id": "Output", "Item": "(O)336", "Chance": 21 },
+    { "Id": "Output3", "Item": "(O)336", "Chance": 15, "Min": 2, "Max": 2 },
+    { "Id": "Output4", "Item": "(O)336", "Chance": 7, "Min": 3, "Max": 3 },
+    { "Id": "Output5", "Item": "(O)336", "Chance": 3, "Min": 4, "Max": 5 },
+    { "Id": "Output6", "Item": "(O)GoldenMysteryBox", "Chance": 3 },
+    { "Id": "Output7", "Item": "(O)373", "Chance": 1 }
+  ],
+  "(O)125": [
+    { "Id": "Output", "Item": "(O)384", "Chance": 56, "Min": 3, "Max": 6 },
+    { "Id": "Output2", "Item": "(O)336", "Chance": 25 },
+    { "Id": "Output3", "Item": "(O)336", "Chance": 15, "Min": 2, "Max": 3 },
+    { "Id": "Output4", "Item": "(O)GoldenMysteryBox", "Chance": 3 },
+    { "Id": "Output5", "Item": "(O)373", "Chance": 1 }
+  ],
+  "(O)126": [
+    { "Id": "Output", "Item": "(O)103", "Chance": 50 },
+    { "Id": "Output6", "Item": "(O)909", "Chance": 25, "Min": 1, "Max": 2 },
+    { "Id": "Output3", "Item": "(O)909", "Chance": 10, "Min": 4, "Max": 6 },
+    { "Id": "Output2", "Item": "(O)910", "Chance": 5 },
+    { "Id": "Output7", "Item": "(O)872", "Chance": 5 },
+    { "Id": "Output5", "Item": "(O)909", "Chance": 3, "Min": 8, "Max": 12 },
+    { "Id": "Output4", "Item": "(O)910", "Chance": 2, "Min": 2, "Max": 2 }
+  ],
+  "(O)127": [
+    { "Id": "Output", "Item": "(O)103", "Chance": 55 },
+    { "Id": "Output2", "Item": "(O)203", "Chance": 25, "Min": 1, "Max": 2 },
+    { "Id": "Output3", "Item": "(O)848", "Chance": 15, "Min": 3, "Max": 5 },
+    { "Id": "Output4", "Item": "(O)872", "Chance": 5 }
+  ],
+  "(O)167": [
+    { "Id": "Output", "Item": "(O)380", "Chance": 60 },
+    { "Id": "Output4", "Item": "(O)380", "Chance": 17, "Min": 2, "Max": 3 },
+    { "Id": "Output5", "Item": "(O){{ModId}}_AluminumCan", "Chance": 10 },
+    { "Id": "Output6", "Item": "(O)245", "Chance": 8 },
+    { "Id": "Output2", "Item": "(O)335", "Chance": 3 },
+    { "Id": "Output3", "Item": "(O)433", "Chance": 2 }
+  ],
+  "(O)168": [
+    { "Id": "(O)382", "Item": "(O)382", "Chance": 35, "Min": 1, "Max": 3 },
+    { "Id": "(O)390", "Item": "(O)390", "Chance": 35, "Min": 1, "Max": 3 },
+    { "Id": "(O)380", "Item": "(O)380", "Chance": 15, "Min": 1, "Max": 2 },
+    { "Id": "Output5_1", "Item": "(O){{ModId}}_Wrapper", "Chance": 3 },
+    { "Id": "Output5_2", "Item": "(O)172", "Chance": 3 },
+    { "Id": "Output5_3", "Item": "(O)171", "Chance": 3 },
+    { "Id": "Output4_1", "Item": "(O)309", "Chance": 1 },
+    { "Id": "Output4_2", "Item": "(O)310", "Chance": 1 },
+    { "Id": "Output4_3", "Item": "(O)292", "Chance": 1 },
+    { "Id": "Output4_4", "Item": "(O)311", "Chance": 1 },
+    { "Id": "Output4_5", "Item": "(O)FlashShifter.StardewValleyExpandedCP_Birch_Seed", "Chance": 1 },
+    { "Id": "Output4_6", "Item": "(O)FlashShifter.StardewValleyExpandedCP_Fir_Cone", "Chance": 1 }
+  ],
+  "(O)169": [
+    { "Id": "(O)388", "Item": "(O)388", "Chance": 77, "Min": 1, "Max": 3 },
+    { "Id": "Output3_1", "Item": "(O)93", "Chance": 7.5, "Min": 1, "Max": 2 },
+    { "Id": "Output3_2", "Item": "(O)382", "Chance": 7.5, "Min": 1, "Max": 2 },
+    { "Id": "Output4", "Item": "(O)709", "Chance": 5 },
+    { "Id": "Output4", "Item": "(O)105", "Chance": 3 }
+  ],
+  "(O)170": [
+    { "Id": "(O)338", "Item": "(O)338", "Chance": 60 },
+    { "Id": "Output2", "Item": "(O)118", "Chance": 40 }
+  ],
+  "(O)171": [
+    { "Id": "(O)338", "Item": "(O)338", "Chance": 55 },
+    { "Id": "Output3", "Item": "(O)118", "Chance": 40 },
+    { "Id": "Output2", "Item": "(O)108", "Chance": 5 }
+  ],
+  "(O)172": [
+    { "Id": "(O)93", "Item": "(O)93", "Chance": 50, "Min": 2, "Max": 3 },
+    { "Id": "Output3", "Item": "(O)771", "Chance": 40, "Min": 2, "Max": 3 },
+    { "Id": "(O)428", "Item": "(O)428", "Chance": 9 },
+    { "Id": "Output4_1", "Item": "(O)96", "Chance": 0.25 },
+    { "Id": "Output4_2", "Item": "(O)97", "Chance": 0.25 },
+    { "Id": "Output4_3", "Item": "(O)98", "Chance": 0.25 },
+    { "Id": "Output4_4", "Item": "(O)99", "Chance": 0.25 }
+  ]
+}

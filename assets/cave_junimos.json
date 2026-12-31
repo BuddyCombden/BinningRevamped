@@ -1,0 +1,199 @@
+{
+ "_comment": "GI-073: the cave Junimos. Each day uses set 1, 2 or 3 in turn. Positions are tiles on the cave map (halves are fine). Steps: see Framework/CaveJunimos.cs.",
+ "Speed": 1.6,
+ "GreetRange": 4,
+ "EnterWaveMs": 1600,
+ "PushThroughMs": 700,
+ "Junimos": [
+  {
+   "Id": "junimo1",
+   "Name": "Tally",
+   "Tint": "#5e4621",
+   "Overlay": "Glasses",
+   "Sets": [
+    {
+     "Start": [
+      14,
+      6
+     ],
+     "Steps": [
+      "greet"
+     ]
+    },
+    {
+     "Start": [
+      16,
+      9.5
+     ],
+     "Steps": [
+      "face L",
+      "walk L 4",
+      "walk U 3.5",
+      "walk L 2",
+      "walk U 0.5",
+      "anim search 3",
+      "carry",
+      "walk D 0.5",
+      "walk R 3",
+      "walk D 3.5",
+      "walk R 2",
+      "walk U 1",
+      "anim search 1",
+      "walk D 1",
+      "walk R 1",
+      "anim rest 4 L"
+     ]
+    },
+    {
+     "Start": [
+      10,
+      8.5
+     ],
+     "Steps": [
+      "walk D 0.5",
+      "walk L 6",
+      "walk D 1",
+      "walk L 1",
+      "walk U 0.5",
+      "anim search 1",
+      "carry",
+      "walk R 1",
+      "walk U 1",
+      "anim search 1",
+      "hold 500",
+      "again 2 1-2",
+      "anim search 2",
+      "carry",
+      "walk R 5",
+      "anim cheer 3",
+      "walk R 1",
+      "anim rest 3 D"
+     ]
+    }
+   ]
+  },
+  {
+   "Id": "junimo2",
+   "Name": "Bungee",
+   "Tint": "#7d65b3",
+   "Overlay": "Glasses",
+   "Sets": [
+    {
+     "Start": [
+      10,
+      7.5
+     ],
+     "Steps": [
+      "anim bounce 2-4",
+      "walk D 1",
+      "walk R 6",
+      "anim bounce 2-4 L",
+      "walk L 5",
+      "walk D 1",
+      "anim bounce 2-4 U",
+      "walk U 1",
+      "walk R 4",
+      "walk U 1",
+      "anim rest 3-5",
+      "walk D 1",
+      "walk L 5",
+      "walk U 1"
+     ]
+    },
+    {
+     "Start": [
+      12,
+      4.5
+     ],
+     "Steps": [
+      "greet"
+     ]
+    },
+    {
+     "Start": [
+      16,
+      9.5
+     ],
+     "Steps": [
+      "face L",
+      "walk L 3",
+      "walk U 3.5",
+      "walk R 2",
+      "walk U 0.5",
+      "walk R 1",
+      "anim search 3",
+      "carry",
+      "walk L 1",
+      "walk D 0.5",
+      "walk L 2",
+      "walk D 3.5",
+      "walk R 2",
+      "walk U 1",
+      "anim search 1",
+      "walk D 1",
+      "walk R 1",
+      "anim rest 4 L"
+     ]
+    }
+   ]
+  },
+  {
+   "Id": "junimo3",
+   "Name": "Clang",
+   "Tint": "#6b6b6b",
+   "Overlay": "Hat",
+   "Sets": [
+    {
+     "Start": [
+      7.5,
+      7.5
+     ],
+     "Steps": [
+      "anim search 3-6",
+      "carry",
+      "walk D 1.5",
+      "walk L 3.5",
+      "walk U 0.5",
+      "anim search 1",
+      "walk D 0.5",
+      "walk R 3.5",
+      "walk U 1.5",
+      "anim rest 3-6"
+     ]
+    },
+    {
+     "Start": [
+      15,
+      9
+     ],
+     "Steps": [
+      "face D",
+      "walk D 0.5",
+      "walk L 3",
+      "walk D 1",
+      "walk L 7",
+      "anim search 3",
+      "carry",
+      "walk R 6",
+      "walk D 1",
+      "drop",
+      "face U",
+      "walk U 2",
+      "walk R 4",
+      "walk U 0.5",
+      "anim rest 3"
+     ]
+    },
+    {
+     "Start": [
+      14,
+      4.5
+     ],
+     "Steps": [
+      "greet"
+     ]
+    }
+   ]
+  }
+ ]
+}

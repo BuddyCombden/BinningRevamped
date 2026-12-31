@@ -1,0 +1,1633 @@
+{
+ "BigCraftables": {
+  "Composter": 0,
+  "TrashBin": 6,
+  "WoodenTrashBin": 7,
+  "RecyclingBin": 4,
+  "AdvancedRecyclingMachine": 3
+ },
+ "Recipes": {
+  "TrashBin": {
+   "Ingredients": "335 30",
+   "RecyclerIngredients": "335 30",
+   "Level": 2,
+   "Profession": "Retrofitter"
+  },
+  "WoodenTrashBin": {
+   "Ingredients": "335 25 388 50",
+   "RecyclerIngredients": "335 25 388 50",
+   "Level": 2,
+   "Profession": "Retrofitter"
+  },
+  "Composter": {
+   "Ingredients": "388 70 92 20 771 30",
+   "RecyclerIngredients": "388 70 92 20 771 30",
+   "Level": 4
+  },
+  "RecyclingBin": {
+   "Ingredients": "335 3 336 2 771 10",
+   "RecyclerIngredients": "335 2 336 1 771 10",
+   "Level": 7
+  },
+  "AdvancedRecyclingMachine": {
+   "Ingredients": "337 5 787 2 338 10",
+   "RecyclerIngredients": "337 3 787 1 338 10",
+   "Level": 9
+  }
+ },
+ "Machines": {
+  "(BC){{ModId}}_Composter": {
+   "OutputRules": [
+    {
+     "Id": "Default_Composter",
+     "Triggers": [
+      {
+       "Id": "ItemPlacedInMachine",
+       "Condition": "ITEM_EDIBILITY Input 1"
+      }
+     ],
+     "DaysUntilReady": 1,
+     "UseFirstValidOutput": true,
+     "OutputItem": [
+      {
+       "Id": "High Quality",
+       "RandomItemId": [
+        "(O)918",
+        "(O)919"
+       ],
+       "Condition": "ITEM_EDIBILITY Input 60",
+       "StackModifierMode": "Stack",
+       "StackModifiers": [
+        {
+         "Id": "HighValue",
+         "Modification": "Add",
+         "Amount": 1,
+         "Condition": "ITEM_PRICE Input 450"
+        },
+        {
+         "Id": "MediumValue",
+         "Modification": "Add",
+         "Amount": 1,
+         "Condition": "ITEM_PRICE Input 300"
+        },
+        {
+         "Id": "LowValue",
+         "Modification": "Add",
+         "Amount": 1,
+         "Condition": "ITEM_PRICE Input 150"
+        },
+        {
+         "Id": "CookedItem",
+         "Modification": "Add",
+         "Amount": 2,
+         "Condition": "ITEM_CONTEXT_TAG Input category_cooking"
+        }
+       ]
+      },
+      {
+       "Id": "Medium Quality#1",
+       "ItemId": "(O)920",
+       "Condition": "ITEM_EDIBILITY Input 48, RANDOM 0.2",
+       "StackModifierMode": "Stack",
+       "StackModifiers": [
+        {
+         "Id": "HighValue",
+         "Modification": "Add",
+         "Amount": 1,
+         "Condition": "ITEM_PRICE Input 450"
+        },
+        {
+         "Id": "MediumValue",
+         "Modification": "Add",
+         "Amount": 1,
+         "Condition": "ITEM_PRICE Input 300"
+        },
+        {
+         "Id": "LowValue",
+         "Modification": "Add",
+         "Amount": 1,
+         "Condition": "ITEM_PRICE Input 150"
+        },
+        {
+         "Id": "CookedItem",
+         "Modification": "Add",
+         "Amount": 2,
+         "Condition": "ITEM_CONTEXT_TAG Input category_cooking"
+        }
+       ]
+      },
+      {
+       "Id": "Medium Quality#2",
+       "ItemId": "(O)369",
+       "Condition": "ITEM_EDIBILITY Input 48, RANDOM 0.5",
+       "StackModifierMode": "Stack",
+       "StackModifiers": [
+        {
+         "Id": "HighValue",
+         "Modification": "Add",
+         "Amount": 1,
+         "Condition": "ITEM_PRICE Input 450"
+        },
+        {
+         "Id": "MediumValue",
+         "Modification": "Add",
+         "Amount": 1,
+         "Condition": "ITEM_PRICE Input 300"
+        },
+        {
+         "Id": "LowValue",
+         "Modification": "Add",
+         "Amount": 1,
+         "Condition": "ITEM_PRICE Input 150"
+        },
+        {
+         "Id": "CookedItem",
+         "Modification": "Add",
+         "Amount": 2,
+         "Condition": "ITEM_CONTEXT_TAG Input category_cooking"
+        }
+       ]
+      },
+      {
+       "Id": "Medium Quality#3",
+       "ItemId": "(O)466",
+       "Condition": "ITEM_EDIBILITY Input 48",
+       "StackModifierMode": "Stack",
+       "StackModifiers": [
+        {
+         "Id": "HighValue",
+         "Modification": "Add",
+         "Amount": 1,
+         "Condition": "ITEM_PRICE Input 450"
+        },
+        {
+         "Id": "MediumValue",
+         "Modification": "Add",
+         "Amount": 1,
+         "Condition": "ITEM_PRICE Input 300"
+        },
+        {
+         "Id": "LowValue",
+         "Modification": "Add",
+         "Amount": 1,
+         "Condition": "ITEM_PRICE Input 150"
+        },
+        {
+         "Id": "CookedItem",
+         "Modification": "Add",
+         "Amount": 2,
+         "Condition": "ITEM_CONTEXT_TAG Input category_cooking"
+        }
+       ]
+      },
+      {
+       "Id": "Low Quality#1",
+       "ItemId": "(O)371",
+       "Condition": "ITEM_EDIBILITY Input 16, RANDOM 0.2",
+       "StackModifierMode": "Stack",
+       "StackModifiers": [
+        {
+         "Id": "HighValue",
+         "Modification": "Add",
+         "Amount": 1,
+         "Condition": "ITEM_PRICE Input 450"
+        },
+        {
+         "Id": "MediumValue",
+         "Modification": "Add",
+         "Amount": 1,
+         "Condition": "ITEM_PRICE Input 300"
+        },
+        {
+         "Id": "LowValue",
+         "Modification": "Add",
+         "Amount": 1,
+         "Condition": "ITEM_PRICE Input 150"
+        },
+        {
+         "Id": "CookedItem",
+         "Modification": "Add",
+         "Amount": 2,
+         "Condition": "ITEM_CONTEXT_TAG Input category_cooking"
+        }
+       ]
+      },
+      {
+       "Id": "Low Quality#2",
+       "ItemId": "(O)368",
+       "Condition": "ITEM_EDIBILITY Input 16, RANDOM 0.5",
+       "StackModifierMode": "Stack",
+       "StackModifiers": [
+        {
+         "Id": "HighValue",
+         "Modification": "Add",
+         "Amount": 1,
+         "Condition": "ITEM_PRICE Input 450"
+        },
+        {
+         "Id": "MediumValue",
+         "Modification": "Add",
+         "Amount": 1,
+         "Condition": "ITEM_PRICE Input 300"
+        },
+        {
+         "Id": "LowValue",
+         "Modification": "Add",
+         "Amount": 1,
+         "Condition": "ITEM_PRICE Input 150"
+        },
+        {
+         "Id": "CookedItem",
+         "Modification": "Add",
+         "Amount": 2,
+         "Condition": "ITEM_CONTEXT_TAG Input category_cooking"
+        }
+       ]
+      },
+      {
+       "Id": "Low Quality#3",
+       "ItemId": "(O)465",
+       "Condition": "ITEM_EDIBILITY Input 16",
+       "StackModifierMode": "Stack",
+       "StackModifiers": [
+        {
+         "Id": "HighValue",
+         "Modification": "Add",
+         "Amount": 1,
+         "Condition": "ITEM_PRICE Input 450"
+        },
+        {
+         "Id": "MediumValue",
+         "Modification": "Add",
+         "Amount": 1,
+         "Condition": "ITEM_PRICE Input 300"
+        },
+        {
+         "Id": "LowValue",
+         "Modification": "Add",
+         "Amount": 1,
+         "Condition": "ITEM_PRICE Input 150"
+        },
+        {
+         "Id": "CookedItem",
+         "Modification": "Add",
+         "Amount": 2,
+         "Condition": "ITEM_CONTEXT_TAG Input category_cooking"
+        }
+       ]
+      },
+      {
+       "Id": "Bottom Tier#1",
+       "ItemId": "(O)370",
+       "Condition": "RANDOM 0.25",
+       "StackModifierMode": "Stack",
+       "StackModifiers": [
+        {
+         "Id": "HighValue",
+         "Modification": "Add",
+         "Amount": 1,
+         "Condition": "ITEM_PRICE Input 450"
+        },
+        {
+         "Id": "MediumValue",
+         "Modification": "Add",
+         "Amount": 1,
+         "Condition": "ITEM_PRICE Input 300"
+        },
+        {
+         "Id": "LowValue",
+         "Modification": "Add",
+         "Amount": 1,
+         "Condition": "ITEM_PRICE Input 150"
+        },
+        {
+         "Id": "CookedItem",
+         "Modification": "Add",
+         "Amount": 2,
+         "Condition": "ITEM_CONTEXT_TAG Input category_cooking"
+        }
+       ]
+      },
+      {
+       "Id": "Bottom Tier#2",
+       "ItemId": "(O)805",
+       "Condition": "RANDOM 0.46667",
+       "StackModifierMode": "Stack",
+       "StackModifiers": [
+        {
+         "Id": "HighValue",
+         "Modification": "Add",
+         "Amount": 1,
+         "Condition": "ITEM_PRICE Input 450"
+        },
+        {
+         "Id": "MediumValue",
+         "Modification": "Add",
+         "Amount": 1,
+         "Condition": "ITEM_PRICE Input 300"
+        },
+        {
+         "Id": "LowValue",
+         "Modification": "Add",
+         "Amount": 1,
+         "Condition": "ITEM_PRICE Input 150"
+        },
+        {
+         "Id": "CookedItem",
+         "Modification": "Add",
+         "Amount": 2,
+         "Condition": "ITEM_CONTEXT_TAG Input category_cooking"
+        }
+       ]
+      },
+      {
+       "Id": "Bottom Tier#3",
+       "ItemId": "(O)368",
+       "StackModifierMode": "Stack",
+       "StackModifiers": [
+        {
+         "Id": "HighValue",
+         "Modification": "Add",
+         "Amount": 1,
+         "Condition": "ITEM_PRICE Input 450"
+        },
+        {
+         "Id": "MediumValue",
+         "Modification": "Add",
+         "Amount": 1,
+         "Condition": "ITEM_PRICE Input 300"
+        },
+        {
+         "Id": "LowValue",
+         "Modification": "Add",
+         "Amount": 1,
+         "Condition": "ITEM_PRICE Input 150"
+        },
+        {
+         "Id": "CookedItem",
+         "Modification": "Add",
+         "Amount": 2,
+         "Condition": "ITEM_CONTEXT_TAG Input category_cooking"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "WobbleWhileWorking": true,
+   "LoadEffects": [
+    {
+     "Sounds": [
+      {
+       "Id": "trashcan"
+      }
+     ]
+    }
+   ],
+   "StatsToIncrementWhenLoaded": [
+    {
+     "StatName": "{{ModId}}_FoodComposted"
+    }
+   ]
+  },
+  "(BC){{ModId}}_RecyclingBin": {
+   "OutputRules": [
+    {
+     "Id": "Default",
+     "Triggers": [
+      {
+       "Id": "DayUpdate",
+       "Trigger": "DayUpdate",
+       "Condition": "LOCATION_IS_OUTDOORS target, !LOCATION_NAME target Farm"
+      }
+     ],
+     "OutputItem": [
+      {
+       "Id": "Random Trash",
+       "Condition": "RANDOM 0.75",
+       "RandomItemId": [
+        "(O)167",
+        "(O)168",
+        "(O)169",
+        "(O)170",
+        "(O)171",
+        "(O)172",
+        "(O){{ModId}}_PlasticBag",
+        "(O){{ModId}}_AluminumCan",
+        "(O){{ModId}}_Wrapper",
+        "(O)747",
+        "(O)748",
+        "(O){{ModId}}_Tire",
+        "(O){{ModId}}_SixPackRings",
+        "(O){{ModId}}_BlueBottle",
+        "(O){{ModId}}_GreenBottle",
+        "(O){{ModId}}_MessyShirt",
+        "(O){{ModId}}_MessyShorts"
+       ]
+      },
+      {
+       "Id": "Base Season Item",
+       "Condition": "RANDOM 0.4",
+       "ItemId": "RANDOM_BASE_SEASON_ITEM"
+      },
+      {
+       "Id": "Dish of the Day",
+       "Condition": "RANDOM 0.33333",
+       "ItemId": "DISH_OF_THE_DAY"
+      },
+      {
+       "Id": "Output5",
+       "Condition": "RANDOM 0.75",
+       "ItemId": "(O)535"
+      },
+      {
+       "Id": "Random Geode",
+       "Condition": "RANDOM 0.8",
+       "ItemId": "(O)749"
+      },
+      {
+       "Id": "Output6",
+       "RandomItemId": [
+        "RANDOM_ITEMS (H)",
+        "RANDOM_ITEMS (S)",
+        "RANDOM_ITEMS (P)",
+        "RANDOM_ITEMS (B)"
+       ]
+      }
+     ],
+     "UseFirstValidOutput": true
+    }
+   ],
+   "StatsToIncrementWhenHarvested": [
+    {
+     "StatName": "{{ModId}}_RecyclingBinsChecked"
+    }
+   ]
+  },
+  "(BC){{ModId}}_AdvancedRecyclingMachine": {
+   "OutputRules": [
+    {
+     "Id": "Recycle_RottenPlant",
+     "Triggers": [
+      {
+       "Id": "ItemPlacedInMachine",
+       "Trigger": "ItemPlacedInMachine",
+       "RequiredItemId": "(O)747",
+       "RequiredCount": 3
+      }
+     ],
+     "UseFirstValidOutput": true,
+     "MinutesUntilReady": 360,
+     "OutputItem": [
+      {
+       "Id": "Fiber",
+       "Condition": "RANDOM 0.48",
+       "ItemId": "(O)771",
+       "MinStack": 8,
+       "MaxStack": 12,
+       "CustomData": {
+        "Chance": "48"
+       }
+      },
+      {
+       "Id": "MixedSeeds",
+       "Condition": "RANDOM 0.48077",
+       "ItemId": "(O)770",
+       "MinStack": 3,
+       "MaxStack": 5,
+       "CustomData": {
+        "Chance": "25"
+       }
+      },
+      {
+       "Id": "BasicFertilizer",
+       "Condition": "RANDOM 0.44444",
+       "RandomItemId": [
+        "(O)368",
+        "(O)370",
+        "(O)465"
+       ],
+       "MinStack": 3,
+       "MaxStack": 5,
+       "CustomData": {
+        "Chance": "12"
+       }
+      },
+      {
+       "Id": "Output6",
+       "Condition": "RANDOM 0.66667",
+       "RandomItemId": [
+        "(O)390",
+        "(O)388",
+        "(O)330"
+       ],
+       "MinStack": 6,
+       "MaxStack": 10,
+       "CustomData": {
+        "Chance": "10"
+       }
+      },
+      {
+       "Id": "QualityFertilizer",
+       "Condition": "RANDOM 0.8",
+       "RandomItemId": [
+        "(O)369",
+        "(O)371",
+        "(O)466"
+       ],
+       "MinStack": 3,
+       "MaxStack": 5,
+       "CustomData": {
+        "Chance": "4"
+       }
+      },
+      {
+       "Id": "AncientSeeds",
+       "ItemId": "(O)114",
+       "MinStack": 2,
+       "MaxStack": 3,
+       "CustomData": {
+        "Chance": "1"
+       }
+      }
+     ]
+    },
+    {
+     "Id": "Recycle_RottenPlant",
+     "Triggers": [
+      {
+       "Id": "ItemPlacedInMachine",
+       "Trigger": "ItemPlacedInMachine",
+       "RequiredItemId": "(O)748",
+       "RequiredCount": 3
+      }
+     ],
+     "UseFirstValidOutput": true,
+     "MinutesUntilReady": 360,
+     "OutputItem": [
+      {
+       "Id": "Fiber",
+       "Condition": "RANDOM 0.48",
+       "ItemId": "(O)771",
+       "MinStack": 6,
+       "MaxStack": 10,
+       "CustomData": {
+        "Chance": "48"
+       }
+      },
+      {
+       "Id": "MixedFlowerSeeds",
+       "Condition": "RANDOM 0.48077",
+       "ItemId": "(O)MixedFlowerSeeds",
+       "MinStack": 3,
+       "MaxStack": 5,
+       "CustomData": {
+        "Chance": "25"
+       }
+      },
+      {
+       "Id": "BasicFertilizer",
+       "Condition": "RANDOM 0.44444",
+       "RandomItemId": [
+        "(O)368",
+        "(O)370",
+        "(O)465"
+       ],
+       "MinStack": 3,
+       "MaxStack": 5,
+       "CustomData": {
+        "Chance": "12"
+       }
+      },
+      {
+       "Id": "MixedSeeds",
+       "Condition": "RANDOM 0.66667",
+       "RandomItemId": [
+        "(O)388",
+        "(O)390",
+        "(O)330"
+       ],
+       "MinStack": 6,
+       "MaxStack": 10,
+       "CustomData": {
+        "Chance": "10"
+       }
+      },
+      {
+       "Id": "QualityFertilizer",
+       "Condition": "RANDOM 0.8",
+       "RandomItemId": [
+        "(O)369",
+        "(O)371",
+        "(O)466"
+       ],
+       "MinStack": 3,
+       "MaxStack": 5,
+       "CustomData": {
+        "Chance": "4"
+       }
+      },
+      {
+       "Id": "AncientSeeds",
+       "ItemId": "(O)114",
+       "MinStack": 2,
+       "MaxStack": 3,
+       "CustomData": {
+        "Chance": "1"
+       }
+      }
+     ]
+    },
+    {
+     "Id": "Default_Trash",
+     "Triggers": [
+      {
+       "Id": "ItemPlacedInMachine",
+       "Trigger": "ItemPlacedInMachine",
+       "RequiredItemId": "(O)168",
+       "RequiredCount": 3
+      }
+     ],
+     "UseFirstValidOutput": true,
+     "OutputItem": [
+      {
+       "Id": "Output5",
+       "Condition": "RANDOM 0.32",
+       "ItemId": "(O)382",
+       "MinStack": 6,
+       "MaxStack": 12,
+       "CustomData": {
+        "Chance": "32"
+       }
+      },
+      {
+       "Id": "Copper Ore",
+       "Condition": "RANDOM 0.41176",
+       "RandomItemId": [
+        "(O)378",
+        "(O)390"
+       ],
+       "MinStack": 6,
+       "MaxStack": 10,
+       "CustomData": {
+        "Chance": "28"
+       }
+      },
+      {
+       "Id": "Gold Ore",
+       "Condition": "RANDOM 0.5",
+       "ItemId": "(O)380",
+       "MinStack": 5,
+       "MaxStack": 8,
+       "CustomData": {
+        "Chance": "20"
+       }
+      },
+      {
+       "Id": "Clay",
+       "Condition": "RANDOM 0.4",
+       "RandomItemId": [
+        "(O){{ModId}}_Wrapper",
+        "(O)172",
+        "(O)171"
+       ],
+       "MinStack": 3,
+       "MaxStack": 3,
+       "CustomData": {
+        "Chance": "8"
+       }
+      },
+      {
+       "Id": "Output4",
+       "Condition": "RANDOM 0.5",
+       "RandomItemId": [
+        "(O)309",
+        "(O)311",
+        "(O)310",
+        "(O)292",
+        "(O)FlashShifter.StardewValleyExpandedCP_Fir_Cone",
+        "(O)FlashShifter.StardewValleyExpandedCP_Birch_Seed"
+       ],
+       "MinStack": 3,
+       "MaxStack": 5,
+       "CustomData": {
+        "Chance": "6"
+       }
+      },
+      {
+       "Id": "Output6",
+       "ItemId": "(O)384",
+       "MinStack": 3,
+       "MaxStack": 3,
+       "CustomData": {
+        "Chance": "6"
+       }
+      }
+     ],
+     "MinutesUntilReady": 360
+    },
+    {
+     "Id": "Default_Driftwood",
+     "Triggers": [
+      {
+       "Id": "ItemPlacedInMachine",
+       "Trigger": "ItemPlacedInMachine",
+       "RequiredItemId": "(O)169",
+       "RequiredCount": 3
+      }
+     ],
+     "UseFirstValidOutput": true,
+     "OutputItem": [
+      {
+       "Id": "Wood",
+       "Condition": "RANDOM 0.5",
+       "ItemId": "(O)388",
+       "MinStack": 10,
+       "MaxStack": 15,
+       "CustomData": {
+        "Chance": "50"
+       }
+      },
+      {
+       "Id": "Hardwood",
+       "Condition": "RANDOM 0.6",
+       "ItemId": "(O)709",
+       "MinStack": 4,
+       "MaxStack": 8,
+       "CustomData": {
+        "Chance": "30"
+       }
+      },
+      {
+       "Id": "Output4",
+       "Condition": "RANDOM 0.85",
+       "RandomItemId": [
+        "(O)382",
+        "(O)93"
+       ],
+       "MinStack": 5,
+       "MaxStack": 10,
+       "CustomData": {
+        "Chance": "17"
+       }
+      },
+      {
+       "Id": "Sap",
+       "ItemId": "(BC)152",
+       "MinStack": 15,
+       "MaxStack": 25,
+       "CustomData": {
+        "Chance": "3"
+       }
+      }
+     ],
+     "MinutesUntilReady": 360
+    },
+    {
+     "Id": "Default_BrokenGlasses",
+     "Triggers": [
+      {
+       "Id": "ItemPlacedInMachine",
+       "Trigger": "ItemPlacedInMachine",
+       "RequiredItemId": "(O)170",
+       "RequiredCount": 3
+      }
+     ],
+     "UseFirstValidOutput": true,
+     "OutputItem": [
+      {
+       "Id": "Output4",
+       "Condition": "RANDOM 0.5",
+       "ItemId": "(O)338",
+       "MinStack": 3,
+       "MaxStack": 5,
+       "CustomData": {
+        "Chance": "50"
+       }
+      },
+      {
+       "Id": "Output5",
+       "Condition": "RANDOM 0.6",
+       "ItemId": "(O)118",
+       "MinStack": 3,
+       "MaxStack": 4,
+       "CustomData": {
+        "Chance": "30"
+       }
+      },
+      {
+       "Id": "Output4",
+       "Condition": "RANDOM 0.75",
+       "ItemId": "(O)380",
+       "MinStack": 2,
+       "MaxStack": 5,
+       "CustomData": {
+        "Chance": "15"
+       }
+      },
+      {
+       "Id": "Iridium Ore",
+       "ItemId": "(O)386",
+       "MinStack": 2,
+       "MaxStack": 2,
+       "CustomData": {
+        "Chance": "5"
+       }
+      }
+     ],
+     "MinutesUntilReady": 540
+    },
+    {
+     "Id": "Default_BrokenCd",
+     "Triggers": [
+      {
+       "Id": "ItemPlacedInMachine",
+       "Trigger": "ItemPlacedInMachine",
+       "RequiredItemId": "(O)171",
+       "RequiredCount": 3
+      }
+     ],
+     "UseFirstValidOutput": true,
+     "OutputItem": [
+      {
+       "Id": "Refined Quartz",
+       "Condition": "RANDOM 0.5",
+       "ItemId": "(O)338",
+       "MinStack": 3,
+       "MaxStack": 5,
+       "CustomData": {
+        "Chance": "50"
+       }
+      },
+      {
+       "Id": "Output4",
+       "Condition": "RANDOM 0.6",
+       "ItemId": "(O)118",
+       "MinStack": 3,
+       "MaxStack": 4,
+       "CustomData": {
+        "Chance": "30"
+       }
+      },
+      {
+       "Id": "Battery Pack",
+       "Condition": "RANDOM 0.75",
+       "RandomItemId": [
+        "(O)787",
+        "(O)108"
+       ],
+       "CustomData": {
+        "Chance": "15"
+       }
+      },
+      {
+       "Id": "Output5",
+       "ItemId": "(O)386",
+       "MinStack": 1,
+       "MaxStack": 3,
+       "CustomData": {
+        "Chance": "5"
+       }
+      }
+     ],
+     "MinutesUntilReady": 720
+    },
+    {
+     "Id": "Default_SoggyNewspaper",
+     "Triggers": [
+      {
+       "Id": "ItemPlacedInMachine",
+       "Trigger": "ItemPlacedInMachine",
+       "RequiredItemId": "(O)172",
+       "RequiredCount": 3
+      }
+     ],
+     "UseFirstValidOutput": true,
+     "OutputItem": [
+      {
+       "Id": "Output5",
+       "Condition": "RANDOM 0.4",
+       "ItemId": "(O)93",
+       "MinStack": 6,
+       "MaxStack": 10,
+       "CustomData": {
+        "Chance": "40"
+       }
+      },
+      {
+       "Id": "Fiber",
+       "Condition": "RANDOM 0.5",
+       "ItemId": "(O)771",
+       "MinStack": 6,
+       "MaxStack": 12,
+       "CustomData": {
+        "Chance": "30"
+       }
+      },
+      {
+       "Id": "Cloth",
+       "Condition": "RANDOM 0.4",
+       "ItemId": "(O)428",
+       "MinStack": 3,
+       "MaxStack": 3,
+       "CustomData": {
+        "Chance": "12"
+       }
+      },
+      {
+       "Id": "Squid Ink",
+       "Condition": "RANDOM 0.55556",
+       "ItemId": "(O)814",
+       "MinStack": 1,
+       "MaxStack": 2,
+       "CustomData": {
+        "Chance": "10"
+       }
+      },
+      {
+       "Id": "Output6",
+       "Condition": "RANDOM 0.75",
+       "ItemId": "(O)94",
+       "MinStack": 6,
+       "MaxStack": 10,
+       "CustomData": {
+        "Chance": "6"
+       }
+      },
+      {
+       "Id": "Output4",
+       "RandomItemId": [
+        "(O)96",
+        "(O)97",
+        "(O)98",
+        "(O)99"
+       ],
+       "MinStack": 3,
+       "MaxStack": 5,
+       "CustomData": {
+        "Chance": "2"
+       }
+      }
+     ],
+     "MinutesUntilReady": 720
+    },
+    {
+     "Id": "Recycle_PlasticBag",
+     "Triggers": [
+      {
+       "Id": "ItemPlacedInMachine",
+       "Trigger": "ItemPlacedInMachine",
+       "RequiredItemId": "(O){{ModId}}_PlasticBag",
+       "RequiredCount": 3
+      }
+     ],
+     "UseFirstValidOutput": true,
+     "MinutesUntilReady": 360,
+     "OutputItem": [
+      {
+       "Id": "Output3",
+       "Condition": "RANDOM 0.4",
+       "ItemId": "(O)771",
+       "MinStack": 6,
+       "MaxStack": 10,
+       "CustomData": {
+        "Chance": "40"
+       }
+      },
+      {
+       "Id": "Output4",
+       "Condition": "RANDOM 0.55",
+       "RandomItemId": [
+        "(O)168",
+        "(O)169",
+        "(O)170",
+        "(O)171",
+        "(O)172",
+        "(O){{ModId}}_Wrapper",
+        "(O){{ModId}}_SixPackRings",
+        "(O)747",
+        "(O)748",
+        "(O){{ModId}}_MessyShirt",
+        "(O){{ModId}}_MessyShorts",
+        "(O){{ModId}}_BlueBottle",
+        "(O){{ModId}}_GreenBottle",
+        "(O){{ModId}}_AluminumCan",
+        "(O)167"
+       ],
+       "MinStack": 4,
+       "MaxStack": 6,
+       "CustomData": {
+        "Chance": "33"
+       }
+      },
+      {
+       "Id": "Output3",
+       "Condition": "RANDOM 0.55556",
+       "ItemId": "(O)382",
+       "MinStack": 4,
+       "MaxStack": 8,
+       "CustomData": {
+        "Chance": "15"
+       }
+      },
+      {
+       "Id": "Output6",
+       "Condition": "RANDOM 0.33333",
+       "ItemId": "(O)848",
+       "MinStack": 2,
+       "MaxStack": 3,
+       "CustomData": {
+        "Chance": "4"
+       }
+      },
+      {
+       "Id": "Output2",
+       "Condition": "RANDOM 0.5",
+       "ItemId": "(O)872",
+       "CustomData": {
+        "Chance": "4"
+       }
+      },
+      {
+       "Id": "Output5",
+       "ItemId": "(O)787",
+       "CustomData": {
+        "Chance": "4"
+       }
+      }
+     ]
+    },
+    {
+     "Id": "Recycle_OldTire",
+     "Triggers": [
+      {
+       "Id": "ItemPlacedInMachine",
+       "Trigger": "ItemPlacedInMachine",
+       "RequiredItemId": "(O){{ModId}}_Tire",
+       "RequiredCount": 3
+      }
+     ],
+     "UseFirstValidOutput": true,
+     "MinutesUntilReady": 540,
+     "OutputItem": [
+      {
+       "Id": "Output1",
+       "Condition": "RANDOM 0.8",
+       "RandomItemId": [
+        "(O)382",
+        "(O)92"
+       ],
+       "MinStack": 8,
+       "MaxStack": 15,
+       "CustomData": {
+        "Chance": "80"
+       }
+      },
+      {
+       "Id": "Output2",
+       "Condition": "RANDOM 0.5",
+       "RandomItemId": [
+        "(O)112",
+        "(O)108"
+       ],
+       "MinStack": 3,
+       "MaxStack": 3,
+       "CustomData": {
+        "Chance": "10"
+       }
+      },
+      {
+       "Id": "Output3",
+       "ItemId": "(O)380",
+       "MinStack": 4,
+       "MaxStack": 8,
+       "CustomData": {
+        "Chance": "10"
+       }
+      }
+     ]
+    },
+    {
+     "Id": "Recycle_BlueBottle",
+     "Triggers": [
+      {
+       "Id": "ItemPlacedInMachine",
+       "Trigger": "ItemPlacedInMachine",
+       "RequiredItemId": "(O){{ModId}}_BlueBottle",
+       "RequiredCount": 3
+      }
+     ],
+     "UseFirstValidOutput": true,
+     "MinutesUntilReady": 720,
+     "OutputItem": [
+      {
+       "Id": "Output",
+       "Condition": "RANDOM 0.8",
+       "RandomItemId": [
+        "(O)338",
+        "(O)118"
+       ],
+       "MinStack": 3,
+       "MaxStack": 5,
+       "CustomData": {
+        "Chance": "80"
+       }
+      },
+      {
+       "Id": "Output2",
+       "Condition": "RANDOM 0.5",
+       "ItemId": "(O)152",
+       "MinStack": 3,
+       "MaxStack": 5,
+       "CustomData": {
+        "Chance": "10"
+       }
+      },
+      {
+       "Id": "Output3",
+       "Condition": "RANDOM 0.5",
+       "RandomItemId": [
+        "(O){{ModId}}_ConcentratedCola",
+        "FLAVORED_ITEM Wine (O)258"
+       ],
+       "MinStack": 3,
+       "MaxStack": 4,
+       "CustomData": {
+        "Chance": "5"
+       }
+      },
+      {
+       "Id": "Output4",
+       "Condition": "RANDOM 0.7",
+       "ItemId": "(O)SeaJelly",
+       "MinStack": 2,
+       "MaxStack": 3,
+       "CustomData": {
+        "Chance": "3.5"
+       }
+      },
+      {
+       "Id": "Output5",
+       "ItemId": "(O)FlashShifter.StardewValleyExpandedCP_Haste_Elixir",
+       "MinStack": 1,
+       "MaxStack": 2,
+       "CustomData": {
+        "Chance": "1.5"
+       }
+      }
+     ]
+    },
+    {
+     "Id": "Recycle_GreenBottle",
+     "Triggers": [
+      {
+       "Id": "ItemPlacedInMachine",
+       "Trigger": "ItemPlacedInMachine",
+       "RequiredItemId": "(O){{ModId}}_GreenBottle",
+       "RequiredCount": 3
+      }
+     ],
+     "UseFirstValidOutput": true,
+     "MinutesUntilReady": 720,
+     "OutputItem": [
+      {
+       "Id": "Output2",
+       "Condition": "RANDOM 0.78",
+       "RandomItemId": [
+        "(O)118",
+        "(O)338"
+       ],
+       "MinStack": 3,
+       "MaxStack": 5,
+       "CustomData": {
+        "Chance": "78"
+       }
+      },
+      {
+       "Id": "Output5",
+       "Condition": "RANDOM 0.54545",
+       "RandomItemId": [
+        "(O)152",
+        "(O)153"
+       ],
+       "MinStack": 3,
+       "MaxStack": 5,
+       "CustomData": {
+        "Chance": "12"
+       }
+      },
+      {
+       "Id": "Output3",
+       "Condition": "RANDOM 0.5",
+       "RandomItemId": [
+        "(O)RiverJelly",
+        "(O)456"
+       ],
+       "MinStack": 3,
+       "MaxStack": 4,
+       "CustomData": {
+        "Chance": "5"
+       }
+      },
+      {
+       "Id": "Output4",
+       "Condition": "RANDOM 0.7",
+       "ItemId": "FLAVORED_ITEM Wine (O)90",
+       "MinStack": 3,
+       "MaxStack": 3,
+       "CustomData": {
+        "Chance": "3.5"
+       }
+      },
+      {
+       "Id": "Output2",
+       "ItemId": "(O)FlashShifter.StardewValleyExpandedCP_Armor_Elixir",
+       "MinStack": 1,
+       "MaxStack": 2,
+       "CustomData": {
+        "Chance": "1.5"
+       }
+      }
+     ]
+    },
+    {
+     "Id": "Recycle_MessyShirt",
+     "Triggers": [
+      {
+       "Id": "ItemPlacedInMachine",
+       "Trigger": "ItemPlacedInMachine",
+       "RequiredItemId": "(O){{ModId}}_MessyShirt",
+       "RequiredCount": 3
+      }
+     ],
+     "UseFirstValidOutput": true,
+     "MinutesUntilReady": 900,
+     "OutputItem": [
+      {
+       "Id": "Output",
+       "Condition": "RANDOM 0.58",
+       "ItemId": "(O)771",
+       "MinStack": 10,
+       "MaxStack": 18,
+       "CustomData": {
+        "Chance": "58"
+       }
+      },
+      {
+       "Id": "Output4",
+       "Condition": "RANDOM 0.47619",
+       "ItemId": "(O)428",
+       "MinStack": 3,
+       "MaxStack": 3,
+       "CustomData": {
+        "Chance": "20"
+       }
+      },
+      {
+       "Id": "Output5",
+       "Condition": "RANDOM 0.54545",
+       "ItemId": "(O)FlashShifter.StardewValleyExpandedCP_Faded_Button",
+       "MinStack": 3,
+       "MaxStack": 5,
+       "CustomData": {
+        "Chance": "12",
+        "Mod": "FlashShifter.StardewValleyExpandedCP"
+       }
+      },
+      {
+       "Id": "Output3",
+       "Condition": "RANDOM 0.4",
+       "ItemId": "(O)62",
+       "MinStack": 1,
+       "MaxStack": 3,
+       "CustomData": {
+        "Chance": "4"
+       }
+      },
+      {
+       "Id": "Output2",
+       "Condition": "RANDOM 0.66667",
+       "ItemId": "RANDOM_ITEMS (S)",
+       "CustomData": {
+        "Chance": "4"
+       }
+      },
+      {
+       "Id": "Output6",
+       "ItemId": "(O)550",
+       "MinStack": 1,
+       "MaxStack": 2,
+       "CustomData": {
+        "Chance": "2"
+       }
+      }
+     ]
+    },
+    {
+     "Id": "Recycle_MessyShorts",
+     "Triggers": [
+      {
+       "Id": "ItemPlacedInMachine",
+       "Trigger": "ItemPlacedInMachine",
+       "RequiredItemId": "(O){{ModId}}_MessyShorts",
+       "RequiredCount": 3
+      }
+     ],
+     "UseFirstValidOutput": true,
+     "MinutesUntilReady": 900,
+     "OutputItem": [
+      {
+       "Id": "Output4",
+       "Condition": "RANDOM 0.58",
+       "ItemId": "(O)771",
+       "MinStack": 10,
+       "MaxStack": 15,
+       "CustomData": {
+        "Chance": "58"
+       }
+      },
+      {
+       "Id": "Output",
+       "Condition": "RANDOM 0.47619",
+       "ItemId": "(O)428",
+       "MinStack": 3,
+       "MaxStack": 3,
+       "CustomData": {
+        "Chance": "20"
+       }
+      },
+      {
+       "Id": "Output5",
+       "Condition": "RANDOM 0.54545",
+       "ItemId": "(O)FlashShifter.StardewValleyExpandedCP_Old_Coin",
+       "MinStack": 3,
+       "MaxStack": 5,
+       "CustomData": {
+        "Chance": "12",
+        "Mod": "FlashShifter.StardewValleyExpandedCP"
+       }
+      },
+      {
+       "Id": "Output2",
+       "Condition": "RANDOM 0.4",
+       "ItemId": "(O)848",
+       "MinStack": 3,
+       "MaxStack": 5,
+       "CustomData": {
+        "Chance": "4"
+       }
+      },
+      {
+       "Id": "Output3",
+       "Condition": "RANDOM 0.66667",
+       "ItemId": "RANDOM_ITEMS (P)",
+       "CustomData": {
+        "Chance": "4"
+       }
+      },
+      {
+       "Id": "Output6",
+       "ItemId": "(O)562",
+       "MinStack": 1,
+       "MaxStack": 2,
+       "CustomData": {
+        "Chance": "2"
+       }
+      }
+     ]
+    },
+    {
+     "Id": "Recycle_AluminumCan",
+     "Triggers": [
+      {
+       "Id": "ItemPlacedInMachine",
+       "Trigger": "ItemPlacedInMachine",
+       "RequiredItemId": "(O){{ModId}}_AluminumCan",
+       "RequiredCount": 3
+      }
+     ],
+     "UseFirstValidOutput": true,
+     "MinutesUntilReady": 360,
+     "OutputItem": [
+      {
+       "Id": "Output2",
+       "Condition": "RANDOM 0.55",
+       "ItemId": "(O)380",
+       "MinStack": 3,
+       "MaxStack": 4,
+       "CustomData": {
+        "Chance": "55"
+       }
+      },
+      {
+       "Id": "Output6",
+       "Condition": "RANDOM 0.4",
+       "ItemId": "(O)380",
+       "MinStack": 6,
+       "MaxStack": 7,
+       "CustomData": {
+        "Chance": "18"
+       }
+      },
+      {
+       "Id": "Output7",
+       "Condition": "RANDOM 0.2963",
+       "RandomItemId": [
+        "(O)DeluxeBait",
+        "(O)774"
+       ],
+       "MinStack": 4,
+       "MaxStack": 8,
+       "CustomData": {
+        "Chance": "8"
+       }
+      },
+      {
+       "Id": "Output3",
+       "Condition": "RANDOM 0.31579",
+       "ItemId": "(O)167",
+       "MinStack": 2,
+       "MaxStack": 3,
+       "CustomData": {
+        "Chance": "6"
+       }
+      },
+      {
+       "Id": "Output",
+       "Condition": "RANDOM 0.38462",
+       "ItemId": "(O)335",
+       "MinStack": 1,
+       "MaxStack": 2,
+       "CustomData": {
+        "Chance": "5"
+       }
+      },
+      {
+       "Id": "Output4",
+       "Condition": "RANDOM 0.5",
+       "ItemId": "(O){{ModId}}_DilutedCola",
+       "CustomData": {
+        "Chance": "4"
+       }
+      },
+      {
+       "Id": "Output7",
+       "RandomItemId": [
+        "(O)908",
+        "(O)ChallengeBait"
+       ],
+       "MinStack": 4,
+       "MaxStack": 8,
+       "CustomData": {
+        "Chance": "4"
+       }
+      }
+     ]
+    },
+    {
+     "Id": "Recycle_Wrapper",
+     "Triggers": [
+      {
+       "Id": "ItemPlacedInMachine",
+       "Trigger": "ItemPlacedInMachine",
+       "RequiredItemId": "(O){{ModId}}_Wrapper",
+       "RequiredCount": 3
+      }
+     ],
+     "UseFirstValidOutput": true,
+     "MinutesUntilReady": 360,
+     "OutputItem": [
+      {
+       "Id": "Output",
+       "Condition": "RANDOM 0.6",
+       "ItemId": "(O)771",
+       "CustomData": {
+        "Chance": "60"
+       }
+      },
+      {
+       "Id": "Output2",
+       "Condition": "RANDOM 0.5",
+       "RandomItemId": [
+        "(O)382",
+        "(O)DeluxeBait"
+       ],
+       "MinStack": 4,
+       "MaxStack": 7,
+       "CustomData": {
+        "Chance": "20"
+       }
+      },
+      {
+       "Id": "Output4",
+       "Condition": "RANDOM 0.5",
+       "ItemId": "(O)168",
+       "MinStack": 3,
+       "MaxStack": 5,
+       "CustomData": {
+        "Chance": "10"
+       }
+      },
+      {
+       "Id": "Output3",
+       "RandomItemId": [
+        "(O)403",
+        "(O)FlashShifter.StardewValleyExpandedCP_Seed_Cookie",
+        "(O)245"
+       ],
+       "MinStack": 3,
+       "MaxStack": 3,
+       "CustomData": {
+        "Chance": "10"
+       }
+      }
+     ]
+    },
+    {
+     "Id": "Recycle_SixPackRings",
+     "Triggers": [
+      {
+       "Id": "ItemPlacedInMachine",
+       "Trigger": "ItemPlacedInMachine",
+       "RequiredItemId": "(O){{ModId}}_SixPackRings",
+       "RequiredCount": 3
+      }
+     ],
+     "UseFirstValidOutput": true,
+     "MinutesUntilReady": 360,
+     "OutputItem": [
+      {
+       "Id": "Output",
+       "Condition": "RANDOM 0.5",
+       "ItemId": "(O)771",
+       "CustomData": {
+        "Chance": "50"
+       }
+      },
+      {
+       "Id": "Output2",
+       "Condition": "RANDOM 0.5",
+       "ItemId": "(O)382",
+       "CustomData": {
+        "Chance": "25"
+       }
+      },
+      {
+       "Id": "Output3",
+       "Condition": "RANDOM 0.4",
+       "RandomItemId": [
+        "(O)685",
+        "(O)DeluxeBait"
+       ],
+       "MinStack": 4,
+       "MaxStack": 8,
+       "CustomData": {
+        "Chance": "10"
+       }
+      },
+      {
+       "Id": "Output4",
+       "Condition": "RANDOM 0.66667",
+       "ItemId": "(O)167",
+       "MinStack": 4,
+       "MaxStack": 5,
+       "CustomData": {
+        "Chance": "10"
+       }
+      },
+      {
+       "Id": "Output5",
+       "ItemId": "(O){{ModId}}_DilutedCola",
+       "MinStack": 1,
+       "MaxStack": 2,
+       "CustomData": {
+        "Chance": "5"
+       }
+      }
+     ]
+    }
+   ],
+   "WobbleWhileWorking": true,
+   "LoadEffects": [
+    {
+     "Sounds": [
+      {
+       "Id": "trashcan"
+      }
+     ]
+    }
+   ],
+   "StatsToIncrementWhenLoaded": [
+    {
+     "StatName": "PiecesOfTrashRecycled"
+    },
+    {
+     "StatName": "PiecesOfTrashRecycled"
+    },
+    {
+     "StatName": "PiecesOfTrashRecycled"
+    }
+   ]
+  }
+ }
+}
